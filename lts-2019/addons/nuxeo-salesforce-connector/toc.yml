@@ -1,0 +1,20 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "nuxeo-salesforce-release-notes/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Nuxeo Salesforce Connector"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Addons"
+  - key: "vrm_release"
+    value: "LTS 2019"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ArchiveStatus"
+    value: "Archived"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_1010_nuxeo-for-salesforce_index"

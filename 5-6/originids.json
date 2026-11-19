@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "version": "5.6",
+  "version-id": "5-6",
+  "documents": [
+    {
+      "path": "nuxeo-platform/what-s-new/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_whats-new-in-nuxeo-platform-56_index",
+      "source": "whats-new-in-nuxeo-platform-56\\index.html"
+    }
+  ]
+}

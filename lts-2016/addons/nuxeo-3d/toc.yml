@@ -1,0 +1,18 @@
+toc:
+  - filepath: "index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Nuxeo 3D"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Addons"
+  - key: "vrm_release"
+    value: "LTS 2016"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ArchiveStatus"
+    value: "Archived"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_810_nuxeo-3d_index"

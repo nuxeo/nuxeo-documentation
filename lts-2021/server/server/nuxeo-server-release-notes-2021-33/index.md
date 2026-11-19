@@ -1,0 +1,47 @@
+---
+"ft:title": "LTS 2021.33 / LTS 2021-HF33"
+"ft:originId": "nuxeo_nxdoc_2021_nuxeo-server-release-notes-2021-33_index"
+---
+<!-- source: nxdoc\2021\nuxeo-server-release-notes-2021-33\index.html -->
+
+## What's New in LTS 2021.33 / LTS 2021-HF33
+
+### Make Thumbnail URL in Suggestion Results Take Into Account the Repository
+
+Thumbnails in quick search suggestions are correctly displayed in a multi-repo configuration.
+
+&#8594; More on JIRA ticket [NXP-31635](https://jira.nuxeo.com/browse/NXP-31635)
+
+### Fix TemplateProcessorComponent to Register the Invalidator After the Cluster Service Has Started
+
+Changes on Templates are distributed to all cluster nodes.
+
+&#8594; More on JIRA ticket [NXP-31623](https://jira.nuxeo.com/browse/NXP-31623)
+
+### Issue when using Repository.PageProvider with IN clause
+
+NXQL page provider now works when org.nuxeo.web.ui.pageprovider.method is set to POST.
+
+&#8594; More on JIRA ticket [NXP-31595](https://jira.nuxeo.com/browse/NXP-31595)
+
+### Add an Event to the Audit Trail When a Proxy Is Removed
+
+A proxyRemoved event is fired on the working copy when a proxy is removed from Nuxeo.
+
+&#8594; More on JIRA ticket [NXP-31575](https://jira.nuxeo.com/browse/NXP-31575)
+
+### Unable to start with GridFS
+
+Nuxeo Stream starts correctly woth GridFS.
+
+&#8594; More on JIRA ticket [NXP-31551](https://jira.nuxeo.com/browse/NXP-31551)
+
+### Create a Management API to Extract Binary Fulltext
+
+There is a new Management endpoint to run binary fulltext extraction.
+
+&#8594; More on JIRA ticket [NXP-31276](https://jira.nuxeo.com/browse/NXP-31276)
+
+## Learn More
+
+[More information about released changes and fixed bugs](https://jira.nuxeo.com/secure/ReleaseNote.jspa?projectId=10011&version=22032) is available in our bug tracking tool.

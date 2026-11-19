@@ -1,0 +1,459 @@
+---
+"ft:title": "Bulk Action Framework"
+"ft:originId": "nuxeo_nxdoc_2023_bulk-action-framework_index"
+---
+<!-- source: nxdoc\2023\bulk-action-framework\index.html -->
+
+The Bulk Action Framework provides a service to be able to run resilient bulk actions on a *possibly large* set of documents.
+
+This framework introduces several notions:
+
+- **document set**: a list of documents from a repository represented as a list of document identifiers.
+- **action**: an operation that can be applied to a document set.
+- **command**: a set of parameters building a request to apply an action on a document set.
+- **bucket**: a portion of a document set that fits into a stream record.
+- **batch**: a smaller (or equals) portion of a bucket where the action is applied within a transaction.
+
+    !!! Note
+        **Requirements:** To work properly, the Bulk Service needs a true KeyValue storage to store the command and its status: the `MongoDBKeyValueStore` if you are using the MongoDB template or the `SQLKeyValueStore` otherwise. You should not rely on the default `MemKeyValueStore` implementation that flushes the data on restart.
+
+
+
+## Bulk Service
+
+This service provides ways to:
+
+- Submit a command to be executed.
+- Get the status of a submitted command.
+- Get the result of a submitted command.
+- Abort a submitted command.
+- Wait for a command to be completely executed.
+- Wait for all running commands to be completely executed (for tests).
+
+The following is an example of bulk service usage:
+
+```
+// build command
+BulkCommand command = new BulkCommand.Builder(SetPropertiesAction.ACTION_NAME,
+        "SELECT * from Document").repository("default")
+                                 .user("Administrator")
+                                 .param("dc:nature", "article")
+                                 .param("dc:subjects", Collections.singletonList("art/architecture"))
+                                 // default is FALSE
+                                 .param(SetPropertiesAction.PARAM_DISABLE_AUDIT, Boolean.TRUE)
+                                 // default is null - only NONE can be set
+                                 .param(SetPropertiesAction.PARAM_VERSIONING_OPTION, "NONE")
+                                 .build();
+
+// run command
+BulkService bulkService = Framework.getService(BulkService.class);
+String commandId = bulkService.submit(command);
+
+// await end of computation
+bulkService.await(commandId, Duration.ofMinutes(1));
+
+// get status
+BulkStatus status = bulkService.getStatus(commandId);
+```
+
+### Execution Flow
+
+![Java Client Request flow](../images/07c0feb4-cba8-45bd-917f-53e2cc090f15.png)
+
+#### BulkService
+
+The entry point is the `BulkService` that takes a bulk command as an input. The service submits this command, meaning it appends the `BulkCommand` to the `command` stream.
+
+The BulkService can also return the status of a command which is internally stored into a KeyValueStore.
+
+#### Scroller Computation
+
+The `command` stream is the input of the `Scroller` computation.
+
+This computation scrolls the database using a cursor to retrieve the document ids matching the NXQL query. The ids are grouped into a bucket that fit into a record.
+
+The `BulkBucket` record is appended to the action's stream.
+
+The scroller sends command status update to inform that the scroll is in progress or terminated and to set the total number of document in the materialized document set.
+
+#### Actions Processors
+
+Each action runs its own stream processor (a topology of computations).
+
+The action processor must respect the following rules:
+
+- action must send a status update containing the number of processed documents since the last update.
+- action must handle possible error, for instance the user that send the command might not have write permission on all documents
+- the total number of processed documents reported must match at some point the number of documents in the document set.
+- action that aggregates bucket records per command must handle interleaved commands. This can be done by maintaining a local state for each command.
+- action that aggregates bucket records per command should checkpoint only when there no other interleaved command in progress. This is to prevent checkpoint while some records are not yet processed resulting in possible loss of record.
+
+An `AbstractBulkComputation` is provided so an action can be implemented easily with a single computation. See `SetPropertiesAction` for a simple example.
+
+See The `CSVExportAction` and particularly the `MakeBlob` computation for an advanced example.
+
+#### Status Computation
+
+This computation reads from the `status` stream and aggregate status update to build the current status of command. The status is saved into a KeyValueStore. When the number of processed document is equals to the number of document in the set, the state is changed to completed. And the computation appends the final status to the `done` stream.
+
+This `done` stream can be used as an input by custom computation to execute other actions once a command is completed.
+
+### Contributing an Action
+
+You need to register a couple action/stream processor:
+
+```
+<extension target="org.nuxeo.ecm.core.bulk" point="actions">
+  <action name="myAction" bucketSize="100" batchSize="20"/>
+</extension>
+
+<extension target="org.nuxeo.runtime.stream.service" point="streamProcessor">
+  <streamProcessor name="myAction" class="org.nuxeo.ecm.core.bulk.actions.MyActionProcessor" logConfig="bulk"
+      defaultConcurrency="2" defaultPartitions="4">
+  </streamProcessor>
+</extension>
+```
+
+If your action have some parameters, you can also validate them by adding a validation class to the action contribution:
+
+```
+<action name="myAction" validationClass="org.nuxeo.myValidationClass"/>
+```
+
+It is possible to add several options to the stream processor to tune the way the documents are processed. Please visit [nuxeo-runtime-stream README](https://github.com/nuxeo/nuxeo/blob/master/modules/runtime/nuxeo-runtime-stream/README.md) for more information.
+
+#### Controlling the Bulk Command Execution
+
+A Bulk command submitted to the Bulk Service contains a query that represents a list of items and an action to apply to this set. The execution of the Bulk command is divided into two parts:
+
+1. The scroll: The Scroll computation reads the submitted bulk command and materializes the query results into the action stream.
+2. The processing: The Action computation reads the action stream and applies the action to process the items.
+
+A Bulk action can be flagged as:
+
+- **Sequential Scroll**: All bulk commands are routed to the same scroll thread, eliminating parallel scrolling. The processing of items in a Bulk command can be concurrent. Multiple Bulk commands may briefly run in parallel, overlapping for a short duration. Examples: Actions like delete, update acl, move: where it is better to avoid parallel command that might conflict.
+
+        <action name="myAction" sequentialScroll="true" ... />
+
+- **Sequential Processing**: All items of a Bulk command are processed sequentially by the same action thread. Multiple Bulk commands can be scrolled and processed in parallel. Example: For a Bulk action that run an automation operation to add docs to a collection, with a sequential processing avoids a concurrent update exception.
+
+        <action name="myAction" sequentialProcessing="true" ... />
+
+- **Exclusive** Only one Bulk command can be submitted and run at a time. Submitting a Bulk command while another one is running results in an immediate error. The processing of items in the Bulk command can be concurrent. The entire execution is sequential. Example: heavy administrative operation like: full GC, migration, full reindex, or periodical tasks that can be skipped if already running (transient GC, workflow escalation, ...)
+
+        <action name="myAction" exclusive="true" ... />
+
+
+Note that it is possible to have Sequential Bulk Command by using sequential Scroll with the bulk action on a stream with a single partition, or simply using an exclusive command.
+
+## Bulk REST API
+
+Bulk Service APIs are accessible with REST API from two places:
+
+- [search endpoint](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_2023_search-endpoints_index) to submit a command
+- dedicated bulk endpoint for others actions
+
+Objects transiting between server and client are parameters of bulk action which is a simple JSON object and depend on action needs, and BulkStatus object whose JSON representation is as below:
+
+```
+{
+  "entity-type": "bulkStatus",
+  "commandId": "00000000-0000-0000-0000-000000000000",
+  "state": "COMPLETED",
+  "action": "myAction",
+  "username": "myUser",
+  "total": 127,
+  "processed": 127,
+  "error": false,
+  "errorCount": 0,
+  "submitted": "2018-06-21T12:37:08.172Z",
+  "scrollStart": "2018-06-21T12:38:08.172Z",
+  "scrollEnd": "2018-06-21T12:39:08.172Z",
+  "processingStart": "2018-06-21T12:39:08.272Z",
+  "processingEnd": "2018-06-21T12:40:08.072Z",
+  "processingMillis": 1234,
+  "completed": "2018-06-21T12:40:08.172Z",
+  "result": {
+    "result1": "o1",
+    "result2": ["o2", "o3"]
+  }
+}
+```
+
+### Submit a Command
+
+You can submit a bulk command through REST by using bulk endpoint leveraging the search endpoint. Thus, you can run your command on a query, page provider or saved search.
+
+<table width="75%" border="1" cellpadding="10" cellspacing="0">
+<thead>
+<tr>
+<th>Description</th>
+<th>HTTP Method</th>
+<th>Path</th>
+<th>Request Body</th>
+<th>Response</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Submit a bulk command on a NXQL query</td>
+<td>POST</td>
+<td><code>/api/v1/search/bulk/{actionId}</code></td>
+<td>Parameters for bulk action as a JSON object</td>
+<td>BulkStatus object</td>
+</tr>
+<tr>
+<td>Submit a bulk command on a page provider</td>
+<td>POST</td>
+<td><code>/api/v1/search/pp/{providerName}/bulk/{actionId}</code></td>
+<td>Parameters for bulk action as a JSON object</td>
+<td>BulkStatus object</td>
+</tr>
+<tr>
+<td>Submit a bulk command on a saved search</td>
+<td>POST</td>
+<td><code>/api/v1/search/saved/{searchId}/bulk/{actionId}</code></td>
+<td>Parameters for bulk action as a JSON object</td>
+<td>BulkStatus object</td>
+</tr>
+</tbody>
+</table>
+
+For instance:
+
+```
+curl -u Administrator:Administrator \
+     -H 'Content-Type: application/json' \
+     -X POST 'http://localhost:8080/nuxeo/api/v1/search/bulk/setProperties?query=SELECT * FROM Document' \
+     -d '{
+           "dc:nature": "article",
+           "dc:subjects": ["art/architecture"],
+           "disableAuditLogger": true,
+           "VersioningOption": "NONE"
+         }'
+```
+
+### Handle Your Bulk Execution
+
+Once you have submitted a bulk command, you can use these REST APIs:
+
+<table width="75%" border="1" cellpadding="10" cellspacing="0">
+<thead>
+<tr>
+<th>Description</th>
+<th>HTTP Method</th>
+<th>Path</th>
+<th>Request Body</th>
+<th>Response</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fetch bulk status</td>
+<td>GET</td>
+<td><code>/api/v1/bulk/{commandId}</code></td>
+<td>/</td>
+<td>BulkStatus</td>
+</tr>
+<tr>
+<td>Abort a bulk execution</td>
+<td>PUT</td>
+<td><code>/api/v1/bulk/{commandId}/abort</code></td>
+<td>/</td>
+<td>BulkStatus</td>
+</tr>
+</tbody>
+</table>
+
+## Bulk Automation Operation
+
+It is possible to submit a command through the [Bulk.RunAction](http://explorer.nuxeo.com/nuxeo/site/distribution/latest/viewOperation/Bulk.RunAction) automation operation.
+
+The following is an example of use of operation:
+
+```
+curl -u Administrator:Administrator \
+     -H 'Content-Type: application/json' \
+     -X POST 'http://localhost:8080/nuxeo/api/v1/automation/Bulk.RunAction' \
+     -d '{"params":{
+            "query":"SELECT * FROM Document",
+            "action":"setProperties",
+            "parameters":"{\"dc:nature\":\"article\",\"dc:subjects\":[\"art\/architecture\"]}"
+          }
+        }'
+```
+
+For testing purpose, it is possible to wait for the end of a bulk action with the [Bulk.WaitForAction](http://explorer.nuxeo.com/nuxeo/site/distribution/latest/viewOperation/Bulk.WaitForAction) automation operation.
+
+## Testing a Bulk Action with REST API
+
+Here is an example on how to launch a bulk command and get status:
+
+```
+## Run a bulk action
+curl -s -X POST 'http://localhost:8080/nuxeo/api/v1/search/bulk/csvExport?query=SELECT%20*%20FROM%20File%20WHERE%20ecm:isVersion=0%20AND%20ecm:isTrashed=0' -u Administrator:Administrator -H ‘content-type: application/json’ -d ‘{}’ | tee /tmp/bulk-command.txt
+# {"commandId":"e8cc059d-6b9d-480b-a6e1-b0edace6d982"}
+
+## Extract the command id from the output
+commandId=$(cat /tmp/bulk-command.txt | jq .[] | tr -d '"')
+
+## Ask for the command status
+curl -s -X GET "http://localhost:8080/nuxeo/api/v1/bulk/$commandId"  -u Administrator:Administrator  -H 'content-type: application/json' | jq .
+# {
+#  "entity-type": "bulkStatus",
+#  "commandId": "e8cc059d-6b9d-480b-a6e1-b0edace6d982",
+#  "state": "RUNNING",
+#  "processed": 0,
+#  "total": 1844,
+#  "submitted": "2018-10-11T13:10:26.825Z",
+#  "scrollStart": "2018-10-11T13:10:26.827Z",
+#  "scrollEnd": "2018-10-11T13:10:26.846Z",
+#  "completed": null
+#}
+
+## Wait for the completion of the command, this is only for testing purpose
+## a normal client should poll the status regularly instead of using this call:
+curl -X POST 'http://localhost:8080/nuxeo/site/automation/Bulk.WaitForAction' -u Administrator:Administrator -H 'content-type: application/json' -d $'{
+  "context": {},
+  "params": {
+    "commandId": "'"$commandId"'",
+    "timeoutSecond": "3600"
+  }
+}'
+# {"entity-type":"boolean","value":true}
+
+## Get the status again:
+curl -s -X GET "http://localhost:8080/nuxeo/api/v1/bulk/$commandId"  -u Administrator:Administrator  -H 'content-type: application/json' | jq .
+#{
+#  "entity-type": "bulkStatus",
+#  "commandId": "e8cc059d-6b9d-480b-a6e1-b0edace6d982",
+#  "state": "COMPLETED",
+#  "processed": 1844,
+#  "total": 1844,
+#  "submitted": "2018-10-11T13:10:26.825Z",
+#  "scrollStart": "2018-10-11T13:10:26.827Z",
+#  "scrollEnd": "2018-10-11T13:10:26.846Z",
+#  "completed": "2018-10-11T13:10:28.243Z"
+#}
+```
+
+It's possible to abort a command, this is useful for long-running command launched by error, or to by pass a command that fails systematically which blocks the entire action processor:
+
+```
+## Abort a command
+curl -s -X PUT "http://localhost:8080/nuxeo/api/v1/bulk/$commandId/abort"  -u Administrator:Administrator  -H 'content-type: application/json' | jq .
+```
+
+## Debugging
+
+All streams used by the bulk service and action can be introspected using the Nuxeo `bin/stream.sh` script.
+
+**To get the latest commands submitted:**
+
+```
+## When using Kafka
+./bin/stream.sh tail -k -l bulk-command --codec avro
+```
+
+<table width="75%" border="1" cellpadding="10" cellspacing="0">
+<thead>
+<tr>
+<th>offset</th>
+<th>watermark</th>
+<th>flag</th>
+<th>key</th>
+<th>length</th>
+<th>data</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bulk-command-01:+2</td>
+<td>2018-10-11 11:18:34.955:0</td>
+<td>[DEFAULT]</td>
+<td>setProperties</td>
+<td>164</td>
+<td>{&quot;id&quot;: &quot;b667b677-d40e-471a-8377-eb16dd301b42&quot;, &quot;action&quot;: &quot;setProperties&quot;, &quot;query&quot;: &quot;Select * from Document&quot;, &quot;username&quot;: &quot;Administrator&quot;, &quot;repository&quot;: &quot;default&quot;, &quot;bucketSize&quot;: 100, &quot;batchSize&quot;: 25, &quot;params&quot;: &quot;{\&quot;dc:description\&quot;:\&quot;a new new testbulk description\&quot;}&quot;}</td>
+</tr>
+<tr>
+<td>bulk-command-00:+2</td>
+<td>2018-10-11 15:10:26.826:0</td>
+<td>[DEFAULT]</td>
+<td>csvExport</td>
+<td>151</td>
+<td>{&quot;id&quot;: &quot;e8cc059d-6b9d-480b-a6e1-b0edace6d982&quot;, &quot;action&quot;: &quot;csvExport&quot;, &quot;query&quot;: &quot;SELECT * FROM File WHERE ecm:isVersion = 0 AND ecm:isTrashed = 0&quot;, &quot;username&quot;: &quot;Administrator&quot;, &quot;repository&quot;: &quot;default&quot;, &quot;bucketSize&quot;: 100, &quot;batchSize&quot;: 50, &quot;params&quot;: null}</td>
+</tr>
+</tbody>
+</table>
+
+**To get the latest commands completed:**
+
+```
+./bin/stream.sh tail -k -l bulk-done --codec avro
+```
+
+<table width="75%" border="1" cellpadding="10" cellspacing="0">
+<thead>
+<tr>
+<th>offset</th>
+<th>watermark</th>
+<th>flag</th>
+<th>key</th>
+<th>length</th>
+<th>data</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bulk-done-00:+4</td>
+<td>2018-10-11 14:23:29.219:0</td>
+<td>[DEFAULT]</td>
+<td>580df47d-dd90-4d16-b23c-0e39ae363e06</td>
+<td>96</td>
+<td>{&quot;commandId&quot;: &quot;580df47d-dd90-4d16-b23c-0e39ae363e06&quot;, &quot;action&quot;: &quot;csvExport&quot;, &quot;delta&quot;: false, &quot;processed&quot;: 3873, &quot;state&quot;: &quot;COMPLETED&quot;, &quot;submitTime&quot;: 1539260607207, &quot;scrollStartTime&quot;: 1539260607275, &quot;scrollEndTime&quot;: 1539260607326, &quot;completedTime&quot;: 1539260609218, &quot;total&quot;: 3873, &quot;result&quot;: null}</td>
+</tr>
+<tr>
+<td>bulk-done-00:+5</td>
+<td>2018-10-11 15:10:28.244:0</td>
+<td>[DEFAULT]</td>
+<td>e8cc059d-6b9d-480b-a6e1-b0edace6d982</td>
+<td>96</td>
+<td>{&quot;commandId&quot;: &quot;e8cc059d-6b9d-480b-a6e1-b0edace6d982&quot;, &quot;action&quot;: &quot;csvExport&quot;, &quot;delta&quot;: false, &quot;processed&quot;: 1844, &quot;state&quot;: &quot;COMPLETED&quot;, &quot;submitTime&quot;: 1539263426825, &quot;scrollStartTime&quot;: 1539263426827, &quot;scrollEndTime&quot;: 1539263426846, &quot;completedTime&quot;: 1539263428243, &quot;total&quot;: 1844, &quot;result&quot;: null}</td>
+</tr>
+</tbody>
+</table>
+
+**To view the BulkBucket message:**
+
+```
+./bin/stream.sh tail -k -l bulk-csvExport --codec avro
+```
+
+<table width="75%" border="1" cellpadding="10" cellspacing="0">
+<thead>
+<tr>
+<th>offset</th>
+<th>watermark</th>
+<th>flag</th>
+<th>key</th>
+<th>length</th>
+<th>data</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bulk-csvExport-01:+48</td>
+<td>2018-10-11 15:10:26.842:0</td>
+<td>[DEFAULT]</td>
+<td>e8cc059d-6b9d-480b-a6e1-b0edace6d982:18</td>
+<td>3750</td>
+<td>{&quot;commandId&quot;: &quot;e8cc059d-6b9d-480b-a6e1-b0edace6d982&quot;, &quot;ids&quot;: [&quot;763135b8-ca49-4eea-9a52-1ceaa227e60a&quot;, ...]}</td>
+</tr>
+</tbody>
+</table>
+
+And check for any lag on any computation, for more information on `stream.sh`:
+
+```
+./bin/stream.sh help
+```

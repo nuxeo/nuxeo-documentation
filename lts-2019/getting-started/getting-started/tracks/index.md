@@ -1,0 +1,26 @@
+---
+"ft:title": "Tutorials"
+"ft:originId": "nuxeo_nxdoc_1010_tracks_index"
+---
+<!-- source: nxdoc\1010\tracks\index.html -->
+
+**1 - Discover**
+
+<br> This tutorial is composed of different steps to guides you on a tour of the Nuxeo Platform and its features through its **APIs**. <br>
+
+<br><br> [Let's go &#8594;](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_1010_discover-nuxeo-platform-apis_index)
+
+**2 - Configure**
+
+<br> This tutorial introduces you to a few important aspects of **Nuxeo Studio** so that you can take advantage of this great product as quickly as possible.<br>
+
+<br> [Let's go &#8594;](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_1010_configure-nuxeo-platform_index)
+
+**3 - Develop**
+
+<br> This tutorial takes a contract's start date and add three months to it, but you can think of integrating any **custom logic in your Java class**.
+
+<br><br> [Let's go &#8594;](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_1010_develop-with-nuxeo-platform_index)
+
+!!! Tip
+    **Learning plan ordering:** These pages follow a specific order, make sure to respect it as some exercises depend on previous configuration.

@@ -1,0 +1,16 @@
+toc:
+  - filepath: "index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Nuxeo Release Notes"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Developer Documentation"
+  - key: "vrm_release"
+    value: "LTS 2025"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_release-notes_index"

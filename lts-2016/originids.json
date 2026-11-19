@@ -1,0 +1,3739 @@
+{
+  "schema_version": 1,
+  "version": "LTS 2016",
+  "version-id": "lts-2016",
+  "documents": [
+    {
+      "path": "addons/addons/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-add-ons_index",
+      "source": "nxdoc\\810\\nuxeo-add-ons\\index.html"
+    },
+    {
+      "path": "addons/amazon-s3-online-storage/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_amazon-s3-online-storage_index",
+      "source": "nxdoc\\810\\amazon-s3-online-storage\\index.html"
+    },
+    {
+      "path": "addons/creating-nuxeo-packages/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_creating-nuxeo-packages_index",
+      "source": "nxdoc\\810\\creating-nuxeo-packages\\index.html"
+    },
+    {
+      "path": "addons/creating-nuxeo-packages/package-manifest/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_package-manifest_index",
+      "source": "nxdoc\\810\\package-manifest\\index.html"
+    },
+    {
+      "path": "addons/creating-nuxeo-packages/packaging-examples/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_packaging-examples_index",
+      "source": "nxdoc\\810\\packaging-examples\\index.html"
+    },
+    {
+      "path": "addons/creating-nuxeo-packages/scripting-commands/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_scripting-commands_index",
+      "source": "nxdoc\\810\\scripting-commands\\index.html"
+    },
+    {
+      "path": "addons/digital-asset-management-dam/alternative-command-parameters-for-prores-codec-users/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_alternative-command-parameters-for-prores-codec-users_index",
+      "source": "nxdoc\\810\\alternative-command-parameters-for-prores-codec-users\\index.html"
+    },
+    {
+      "path": "addons/digital-asset-management-dam/how-to-contribute-a-new-video-conversion/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-contribute-a-new-video-conversion_index",
+      "source": "nxdoc\\810\\how-to-contribute-a-new-video-conversion\\index.html"
+    },
+    {
+      "path": "addons/digital-asset-management-dam/how-to-contribute-picture-conversions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-contribute-picture-conversions_index",
+      "source": "nxdoc\\810\\how-to-contribute-picture-conversions\\index.html"
+    },
+    {
+      "path": "addons/digital-asset-management-dam/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_digital-asset-management-dam_index",
+      "source": "nxdoc\\810\\digital-asset-management-dam\\index.html"
+    },
+    {
+      "path": "addons/digital-asset-management-dam/supported-file-formats/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_supported-file-formats_index",
+      "source": "nxdoc\\810\\supported-file-formats\\index.html"
+    },
+    {
+      "path": "addons/digital-signature/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_digital-signature_index",
+      "source": "nxdoc\\810\\digital-signature\\index.html"
+    },
+    {
+      "path": "addons/easyshare/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_easyshare_index",
+      "source": "nxdoc\\810\\easyshare\\index.html"
+    },
+    {
+      "path": "addons/installing-a-new-package-on-your-instance/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_installing-a-new-package-on-your-instance_index",
+      "source": "nxdoc\\810\\installing-a-new-package-on-your-instance\\index.html"
+    },
+    {
+      "path": "addons/microsoft-azure-online-storage/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_microsoft-azure-online-storage_index",
+      "source": "nxdoc\\810\\microsoft-azure-online-storage\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-3d/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-3d_index",
+      "source": "nxdoc\\810\\nuxeo-3d\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-adobe-cc-connector/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-adobe-cc-connector_index",
+      "source": "nxdoc\\810\\nuxeo-adobe-cc-connector\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-agenda/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-agenda_index",
+      "source": "nxdoc\\810\\nuxeo-agenda\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-bulk-document-importer/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-bulk-document-importer_index",
+      "source": "nxdoc\\810\\nuxeo-bulk-document-importer\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-connect-report-tools-web/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-connect-report-tools_index",
+      "source": "nxdoc\\810\\nuxeo-connect-report-tools\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-csv/how-to-enable-csv-import-on-a-custom-document-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-enable-csv-import-on-a-custom-document-type_index",
+      "source": "nxdoc\\810\\how-to-enable-csv-import-on-a-custom-document-type\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-csv/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-csv_index",
+      "source": "nxdoc\\810\\nuxeo-csv\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-datadog-reporter/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-datadog-reporter_index",
+      "source": "nxdoc\\810\\nuxeo-datadog-reporter\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-diff-pictures/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-diff-pictures_index",
+      "source": "nxdoc\\810\\nuxeo-diff-pictures\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-diff/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-diff_index",
+      "source": "nxdoc\\810\\nuxeo-diff\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-edge-cache/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-edge-cache_index",
+      "source": "nxdoc\\810\\nuxeo-edge-cache\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-file-system-exporter/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-file-system-exporter_index",
+      "source": "nxdoc\\810\\nuxeo-file-system-exporter\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-groups-and-rights-audit/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-groups-and-rights-audit_index",
+      "source": "nxdoc\\810\\nuxeo-groups-and-rights-audit\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-jenkins-report/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-jenkins-report_index",
+      "source": "nxdoc\\810\\nuxeo-jenkins-report\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-jsf-ui/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-jsf-ui_index",
+      "source": "nxdoc\\810\\nuxeo-jsf-ui\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-live-connect/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-live-connect_index",
+      "source": "nxdoc\\810\\nuxeo-live-connect\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-media-publishing/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-media-publishing_index",
+      "source": "nxdoc\\810\\nuxeo-media-publishing\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-multi-tenant/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-multi-tenant_index",
+      "source": "nxdoc\\810\\nuxeo-multi-tenant\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-platform-user-registration/how-to-contribute-a-new-user-registration-request-document-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-contribute-a-new-user-registration-request-document-type_index",
+      "source": "nxdoc\\810\\how-to-contribute-a-new-user-registration-request-document-type\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-platform-user-registration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-platform-user-registration_index",
+      "source": "nxdoc\\810\\nuxeo-platform-user-registration\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-quota/how-to-enable-quotas-on-document-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-enable-quotas-on-document-types_index",
+      "source": "nxdoc\\810\\how-to-enable-quotas-on-document-types\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-quota/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-quota_index",
+      "source": "nxdoc\\810\\nuxeo-quota\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-salesforce-connector/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-for-salesforce_index",
+      "source": "nxdoc\\810\\nuxeo-for-salesforce\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-shibboleth-invitation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-shibboleth-invitation_index",
+      "source": "nxdoc\\810\\nuxeo-shibboleth-invitation\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-spreadsheet/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-spreadsheet_index",
+      "source": "nxdoc\\810\\nuxeo-spreadsheet\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-tree-snapshot/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-tree-snapshot_index",
+      "source": "nxdoc\\810\\nuxeo-tree-snapshot\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-virtual-navigation/how-to-add-a-new-virtual-navigation-entry/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-add-a-new-virtual-navigation-entry_index",
+      "source": "nxdoc\\810\\how-to-add-a-new-virtual-navigation-entry\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-virtual-navigation/how-to-disable-by-coverage-and-by-subjects-virtual-navigations/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-disable-by-coverage-and-by-subjects-virtual-navigations_index",
+      "source": "nxdoc\\810\\how-to-disable-by-coverage-and-by-subjects-virtual-navigations\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-virtual-navigation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-virtual-navigation_index",
+      "source": "nxdoc\\810\\nuxeo-virtual-navigation\\index.html"
+    },
+    {
+      "path": "addons/nuxeo-vision/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-vision_index",
+      "source": "nxdoc\\810\\nuxeo-vision\\index.html"
+    },
+    {
+      "path": "addons/resources-compatibility/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_resources-compatibility_index",
+      "source": "nxdoc\\810\\resources-compatibility\\index.html"
+    },
+    {
+      "path": "addons/scan-documents-importer/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_scan-documents-importer_index",
+      "source": "nxdoc\\810\\scan-documents-importer\\index.html"
+    },
+    {
+      "path": "addons/smart-search/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_smart-search_index",
+      "source": "nxdoc\\810\\smart-search\\index.html"
+    },
+    {
+      "path": "addons/template-rendering-addon/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_template-rendering-addon_index",
+      "source": "nxdoc\\810\\template-rendering-addon\\index.html"
+    },
+    {
+      "path": "client-sdks/android-client/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_android-client_index",
+      "source": "nxdoc\\810\\android-client\\index.html"
+    },
+    {
+      "path": "client-sdks/client-api-test-suite-tck/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_client-api-test-suite-tck_index",
+      "source": "nxdoc\\810\\client-api-test-suite-tck\\index.html"
+    },
+    {
+      "path": "client-sdks/deprecated/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_deprecated_index",
+      "source": "nxdoc\\810\\deprecated\\index.html"
+    },
+    {
+      "path": "client-sdks/deprecated/java-automation-client/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_java-automation-client_index",
+      "source": "nxdoc\\810\\java-automation-client\\index.html"
+    },
+    {
+      "path": "client-sdks/ios-client/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_ios-client_index",
+      "source": "nxdoc\\810\\ios-client\\index.html"
+    },
+    {
+      "path": "client-sdks/javascript-client/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_javascript-client_index",
+      "source": "nxdoc\\810\\javascript-client\\index.html"
+    },
+    {
+      "path": "client-sdks/net-client/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_net-client_index",
+      "source": "nxdoc\\810\\net-client\\index.html"
+    },
+    {
+      "path": "client-sdks/php-automation-client/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_php-automation-client_index",
+      "source": "nxdoc\\810\\php-automation-client\\index.html"
+    },
+    {
+      "path": "client-sdks/python-client/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_python-client_index",
+      "source": "nxdoc\\810\\python-client\\index.html"
+    },
+    {
+      "path": "client-sdks/using-curl/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_using-curl_index",
+      "source": "nxdoc\\810\\using-curl\\index.html"
+    },
+    {
+      "path": "developer-documentation/contributing-to-nuxeo/how-to-submit-a-bug-report/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-submit-a-bug-report_index",
+      "source": "nxdoc\\810\\how-to-submit-a-bug-report\\index.html"
+    },
+    {
+      "path": "developer-documentation/contributing-to-nuxeo/how-to-translate-the-nuxeo-platform/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-translate-the-nuxeo-platform_index",
+      "source": "nxdoc\\810\\how-to-translate-the-nuxeo-platform\\index.html"
+    },
+    {
+      "path": "developer-documentation/contributing-to-nuxeo/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_contributing-to-nuxeo_index",
+      "source": "nxdoc\\810\\contributing-to-nuxeo\\index.html"
+    },
+    {
+      "path": "developer-documentation/contributing-to-nuxeo/is-source-code-needed/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_is-source-code-needed_index",
+      "source": "nxdoc\\810\\is-source-code-needed\\index.html"
+    },
+    {
+      "path": "developer-documentation/desktop-and-mobile/how-to-configure-nuxeo-drive-globally/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-configure-nuxeo-drive-globally_index",
+      "source": "nxdoc\\810\\how-to-configure-nuxeo-drive-globally\\index.html"
+    },
+    {
+      "path": "developer-documentation/desktop-and-mobile/how-to-customize-nuxeo-drive-versioning-policy/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-customize-nuxeo-drive-versioning-policy_index",
+      "source": "nxdoc\\810\\how-to-customize-nuxeo-drive-versioning-policy\\index.html"
+    },
+    {
+      "path": "developer-documentation/desktop-and-mobile/how-to-customize-nuxeo-mobile-metadata-layout/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-customize-nuxeo-mobile-metadata-layout_index",
+      "source": "nxdoc\\810\\how-to-customize-nuxeo-mobile-metadata-layout\\index.html"
+    },
+    {
+      "path": "developer-documentation/desktop-and-mobile/how-to-customize-nuxeo-mobile-themes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-customize-nuxeo-mobile-themes_index",
+      "source": "nxdoc\\810\\how-to-customize-nuxeo-mobile-themes\\index.html"
+    },
+    {
+      "path": "developer-documentation/desktop-and-mobile/how-to-customize-the-drive-metadata-edit-layouts/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-customize-the-drive-metadata-edit-layouts_index",
+      "source": "nxdoc\\810\\how-to-customize-the-drive-metadata-edit-layouts\\index.html"
+    },
+    {
+      "path": "developer-documentation/desktop-and-mobile/how-to-manually-initialize-or-deploy-a-nuxeo-drive-instance/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-manually-initialize-or-deploy-a-nuxeo-drive-instance_index",
+      "source": "nxdoc\\810\\how-to-manually-initialize-or-deploy-a-nuxeo-drive-instance\\index.html"
+    },
+    {
+      "path": "developer-documentation/desktop-and-mobile/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_desktop-and-mobile_index",
+      "source": "nxdoc\\810\\desktop-and-mobile\\index.html"
+    },
+    {
+      "path": "developer-documentation/desktop-and-mobile/nuxeo-drive-core-implementation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-drive-core-implementation_index",
+      "source": "nxdoc\\810\\nuxeo-drive-core-implementation\\index.html"
+    },
+    {
+      "path": "developer-documentation/desktop-and-mobile/nuxeo-drive-faq/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-drive-faq_index",
+      "source": "nxdoc\\810\\nuxeo-drive-faq\\index.html"
+    },
+    {
+      "path": "developer-documentation/desktop-and-mobile/nuxeo-drive-installation-configuration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-drive-installation-configuration_index",
+      "source": "nxdoc\\810\\nuxeo-drive-installation-configuration\\index.html"
+    },
+    {
+      "path": "developer-documentation/desktop-and-mobile/nuxeo-drive-update-site/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-drive-update-site_index",
+      "source": "nxdoc\\810\\nuxeo-drive-update-site\\index.html"
+    },
+    {
+      "path": "developer-documentation/desktop-and-mobile/nuxeo-drive-user-profile-migration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-drive-user-profile-migration_index",
+      "source": "nxdoc\\810\\nuxeo-drive-user-profile-migration\\index.html"
+    },
+    {
+      "path": "developer-documentation/desktop-and-mobile/nuxeo-drive/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-drive_index",
+      "source": "nxdoc\\810\\nuxeo-drive\\index.html"
+    },
+    {
+      "path": "developer-documentation/desktop-and-mobile/nuxeo-mobile/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-mobile_index",
+      "source": "nxdoc\\810\\nuxeo-mobile\\index.html"
+    },
+    {
+      "path": "developer-documentation/developer-documentation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_index",
+      "source": "nxdoc\\810\\index.html"
+    },
+    {
+      "path": "developer-documentation/licenses/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_licenses_index",
+      "source": "nxdoc\\810\\licenses\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/1-creating-the-expense-document-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_1-creating-the-expense-document-type_index",
+      "source": "nxdoc\\810\\1-creating-the-expense-document-type\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/2-creating-the-subworkflows/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_2-creating-the-subworkflows_index",
+      "source": "nxdoc\\810\\2-creating-the-subworkflows\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/3-creating-the-main-workflow/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_3-creating-the-main-workflow_index",
+      "source": "nxdoc\\810\\3-creating-the-main-workflow\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/add-a-news-content-view-on-workspaces/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_add-a-news-content-view-on-workspaces_index",
+      "source": "nxdoc\\810\\add-a-news-content-view-on-workspaces\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/available-variables-in-email-templates/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_available-variables-in-email-templates_index",
+      "source": "nxdoc\\810\\available-variables-in-email-templates\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/bonus-contribute-your-own-enricher/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_bonus-contribute-your-own-enricher_index",
+      "source": "nxdoc\\810\\bonus-contribute-your-own-enricher\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/bootstrap-your-case-management-project/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_bootstrap-your-case-management-project_index",
+      "source": "nxdoc\\810\\bootstrap-your-case-management-project\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/bootstrap-your-document-management-project/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_bootstrap-your-document-management-project_index",
+      "source": "nxdoc\\810\\bootstrap-your-document-management-project\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/choosing-how-to-import-data-in-the-nuxeo-platform/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_choosing-how-to-import-data-in-the-nuxeo-platform_index",
+      "source": "nxdoc\\810\\choosing-how-to-import-data-in-the-nuxeo-platform\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/custom-content-view-for-documentation-items/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_custom-content-view-for-documentation-items_index",
+      "source": "nxdoc\\810\\custom-content-view-for-documentation-items\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/define-a-cors-configuration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_define-a-cors-configuration_index",
+      "source": "nxdoc\\810\\define-a-cors-configuration\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/design-tips/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_design-tips_index",
+      "source": "nxdoc\\810\\design-tips\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/document-locking-right-after-its-creation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_document-locking-right-after-its-creation_index",
+      "source": "nxdoc\\810\\document-locking-right-after-its-creation\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/educational/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_educational_index",
+      "source": "nxdoc\\810\\educational\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/essential-nuxeo-platform-terminology/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_essential-nuxeo-platform-terminology_index",
+      "source": "nxdoc\\810\\essential-nuxeo-platform-terminology\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/execute-business-logic-through-automation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_execute-business-logic-through-automation_index",
+      "source": "nxdoc\\810\\execute-business-logic-through-automation\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/first-steps-with-studio-technical-documentation-tutorial/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_first-steps-with-studio-technical-documentation-tutorial_index",
+      "source": "nxdoc\\810\\first-steps-with-studio-technical-documentation-tutorial\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/from-the-jsf-ui-to-nuxeo-studio/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_from-the-jsf-ui-to-nuxeo-studio_index",
+      "source": "nxdoc\\810\\from-the-jsf-ui-to-nuxeo-studio\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/getting-started-with-nuxeo-cli/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_getting-started-with-nuxeo-cli_index",
+      "source": "nxdoc\\810\\getting-started-with-nuxeo-cli\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/getting-started-with-nuxeo-studio/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_getting-started-with-nuxeo-studio_index",
+      "source": "nxdoc\\810\\getting-started-with-nuxeo-studio\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/getting-started-with-the-nuxeo-platform/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_getting-started-with-the-nuxeo-platform_index",
+      "source": "nxdoc\\810\\getting-started-with-the-nuxeo-platform\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/handling-permissions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_handling-permissions_index",
+      "source": "nxdoc\\810\\handling-permissions\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/how-to-create-an-empty-bundle/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-create-an-empty-bundle_index",
+      "source": "nxdoc\\810\\how-to-create-an-empty-bundle\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/how-to-customize-email-templates/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-customize-email-templates_index",
+      "source": "nxdoc\\810\\how-to-customize-email-templates\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/how-to-define-public-pages-viewable-by-anonymous-users/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-define-public-pages-viewable-by-anonymous-users_index",
+      "source": "nxdoc\\810\\how-to-define-public-pages-viewable-by-anonymous-users\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/how-to-export-data-using-document-template-and-automation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-export-data-using-document-template-and-automation_index",
+      "source": "nxdoc\\810\\how-to-export-data-using-document-template-and-automation\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/how-to-fetch-documents-with-a-query-on-date-parameters/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-fetch-documents-with-a-query-on-date-parameters_index",
+      "source": "nxdoc\\810\\how-to-fetch-documents-with-a-query-on-date-parameters\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/how-to-implement-local-groups-or-roles-using-computed-groups/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-implement-local-groups-or-roles-using-computed-groups_index",
+      "source": "nxdoc\\810\\how-to-implement-local-groups-or-roles-using-computed-groups\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/how-to-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-index_index",
+      "source": "nxdoc\\810\\how-to-index\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/how-to-override-a-seam-component/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-override-a-seam-component_index",
+      "source": "nxdoc\\810\\how-to-override-a-seam-component\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/how-to-publish-a-news-feature-in-workspaces/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-publish-a-news-feature-in-workspaces_index",
+      "source": "nxdoc\\810\\how-to-publish-a-news-feature-in-workspaces\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/how-to-setup-a-test-smtp-server/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-setup-a-test-smtp-server_index",
+      "source": "nxdoc\\810\\how-to-setup-a-test-smtp-server\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/howto-create-custom-dashboards/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_howto-create-custom-dashboards_index",
+      "source": "nxdoc\\810\\howto-create-custom-dashboards\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/implement-the-news-document/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_implement-the-news-document_index",
+      "source": "nxdoc\\810\\implement-the-news-document\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/implement-the-news-publishing-process/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_implement-the-news-publishing-process_index",
+      "source": "nxdoc\\810\\implement-the-news-publishing-process\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/implementing-documentation-items/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_implementing-documentation-items_index",
+      "source": "nxdoc\\810\\implementing-documentation-items\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_tutorials_index",
+      "source": "nxdoc\\810\\tutorials\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/launch-a-workflow/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_launch-a-workflow_index",
+      "source": "nxdoc\\810\\launch-a-workflow\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/learning-rest-api-prerequisites/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_learning-rest-api-prerequisites_index",
+      "source": "nxdoc\\810\\learning-rest-api-prerequisites\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/learning-rest-api/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_learning-rest-api_index",
+      "source": "nxdoc\\810\\learning-rest-api\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/locking-vs-permission-to-restrict-edit-access-to-a-document/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_locking-vs-permission-to-restrict-edit-access-to-a-document_index",
+      "source": "nxdoc\\810\\locking-vs-permission-to-restrict-edit-access-to-a-document\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/log-into-nuxeo-platform/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_log-into-nuxeo-platform_index",
+      "source": "nxdoc\\810\\log-into-nuxeo-platform\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/managing-files/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_managing-files_index",
+      "source": "nxdoc\\810\\managing-files\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/managing-performance/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_managing-performance_index",
+      "source": "nxdoc\\810\\managing-performance\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/manipulate-documents/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_manipulate-documents_index",
+      "source": "nxdoc\\810\\manipulate-documents\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/manipulating-documents/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_manipulating-documents_index",
+      "source": "nxdoc\\810\\manipulating-documents\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/nuxeo-platform-feature-table/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-platform-feature-table_index",
+      "source": "nxdoc\\810\\nuxeo-platform-feature-table\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/platform-as-a-service/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_platform-as-a-service_index",
+      "source": "nxdoc\\810\\platform-as-a-service\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/query-and-search/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_query-and-search_index",
+      "source": "nxdoc\\810\\query-and-search\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/quick-overview/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_quick-overview_index",
+      "source": "nxdoc\\810\\quick-overview\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/quick-start-series/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_quick-start-series_index",
+      "source": "nxdoc\\810\\quick-start-series\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/rest-api-principles/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_rest-api-principles_index",
+      "source": "nxdoc\\810\\rest-api-principles\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/retrieving-audit-log/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_retrieving-audit-log_index",
+      "source": "nxdoc\\810\\retrieving-audit-log\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/setting-up-your-javascript-environment/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_setting-up-your-javascript-environment_index",
+      "source": "nxdoc\\810\\setting-up-your-javascript-environment\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/setting-up-your-nuxeo-environment/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_setting-up-your-nuxeo-environment_index",
+      "source": "nxdoc\\810\\setting-up-your-nuxeo-environment\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/several-document-types-vs-one-document-type-with-a-nature-metadata/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_several-document-types-vs-one-document-type-with-a-nature-metadata_index",
+      "source": "nxdoc\\810\\several-document-types-vs-one-document-type-with-a-nature-metadata\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/simple-workflow-example/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_simple-workflow-example_index",
+      "source": "nxdoc\\810\\simple-workflow-example\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/start-customizing-the-nuxeo-platform/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_start-customizing-the-nuxeo-platform_index",
+      "source": "nxdoc\\810\\start-customizing-the-nuxeo-platform\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/sub-workflow-example/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_sub-workflow-example_index",
+      "source": "nxdoc\\810\\sub-workflow-example\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/tracking-the-performance-of-the-nuxeo-platform/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_tracking-the-performance-of-the-nuxeo-platform_index",
+      "source": "nxdoc\\810\\tracking-the-performance-of-the-nuxeo-platform\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/transversal-how-tos/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_transversal-how-tos_index",
+      "source": "nxdoc\\810\\transversal-how-tos\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/understand-expression-and-scripting-languages-used-in-nuxeo/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_understand-expression-and-scripting-languages-used-in-nuxeo_index",
+      "source": "nxdoc\\810\\understand-expression-and-scripting-languages-used-in-nuxeo\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/using-automation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_using-automation_index",
+      "source": "nxdoc\\810\\using-automation\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/using-renditions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_using-renditions_index",
+      "source": "nxdoc\\810\\using-renditions\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/using-workflows/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_using-workflows_index",
+      "source": "nxdoc\\810\\using-workflows\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/validation-workflow-choosing-the-assignee-based-on-a-metadata/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_validation-workflow-choosing-the-assignee-based-on-a-metadata_index",
+      "source": "nxdoc\\810\\validation-workflow-choosing-the-assignee-based-on-a-metadata\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/workflow-escalation-rules-example/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_workflow-escalation-rules-example_index",
+      "source": "nxdoc\\810\\workflow-escalation-rules-example\\index.html"
+    },
+    {
+      "path": "getting-started/getting-started/workflow-use-cases/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_workflow-use-cases_index",
+      "source": "nxdoc\\810\\workflow-use-cases\\index.html"
+    },
+    {
+      "path": "server/server/NTLM-and-IE-Challenge-Response/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_NTLM-and-IE-Challenge-Response_index",
+      "source": "nxdoc\\810\\NTLM-and-IE-Challenge-Response\\index.html"
+    },
+    {
+      "path": "server/server/about-tasks/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_about-tasks_index",
+      "source": "nxdoc\\810\\about-tasks\\index.html"
+    },
+    {
+      "path": "server/server/acls/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_acls_index",
+      "source": "nxdoc\\810\\acls\\index.html"
+    },
+    {
+      "path": "server/server/action-how-to-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_action-how-to-index_index",
+      "source": "nxdoc\\810\\action-how-to-index\\index.html"
+    },
+    {
+      "path": "server/server/actions-display/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_actions-display_index",
+      "source": "nxdoc\\810\\actions-display\\index.html"
+    },
+    {
+      "path": "server/server/actions-links-buttons-icons-tabs-and-more/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_actions-links-buttons-icons-tabs-and-more_index",
+      "source": "nxdoc\\810\\actions-links-buttons-icons-tabs-and-more\\index.html"
+    },
+    {
+      "path": "server/server/actions-overview/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_actions-overview_index",
+      "source": "nxdoc\\810\\actions-overview\\index.html"
+    },
+    {
+      "path": "server/server/adding-an-antivirus/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_adding-an-antivirus_index",
+      "source": "nxdoc\\810\\adding-an-antivirus\\index.html"
+    },
+    {
+      "path": "server/server/additional-services/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_additional-services_index",
+      "source": "nxdoc\\810\\additional-services\\index.html"
+    },
+    {
+      "path": "server/server/additional-ui-frameworks/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_additional-ui-frameworks_index",
+      "source": "nxdoc\\810\\additional-ui-frameworks\\index.html"
+    },
+    {
+      "path": "server/server/admin-tab-overview/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_admin-tab-overview_index",
+      "source": "nxdoc\\810\\admin-tab-overview\\index.html"
+    },
+    {
+      "path": "server/server/administration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_administration_index",
+      "source": "nxdoc\\810\\administration\\index.html"
+    },
+    {
+      "path": "server/server/advanced-topics/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_advanced-topics_index",
+      "source": "nxdoc\\810\\advanced-topics\\index.html"
+    },
+    {
+      "path": "server/server/advanced-widget-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_advanced-widget-types_index",
+      "source": "nxdoc\\810\\advanced-widget-types\\index.html"
+    },
+    {
+      "path": "server/server/aggregate-widget-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_aggregate-widget-types_index",
+      "source": "nxdoc\\810\\aggregate-widget-types\\index.html"
+    },
+    {
+      "path": "server/server/ajax-forms-and-actions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_ajax-forms-and-actions_index",
+      "source": "nxdoc\\810\\ajax-forms-and-actions\\index.html"
+    },
+    {
+      "path": "server/server/ajax4jsf-best-practices/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_ajax4jsf-best-practices_index",
+      "source": "nxdoc\\810\\ajax4jsf-best-practices\\index.html"
+    },
+    {
+      "path": "server/server/audit/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_audit_index",
+      "source": "nxdoc\\810\\audit\\index.html"
+    },
+    {
+      "path": "server/server/authentication-and-user-management/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_authentication-and-user-management_index",
+      "source": "nxdoc\\810\\authentication-and-user-management\\index.html"
+    },
+    {
+      "path": "server/server/authentication-chain-principles/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_authentication-chain-principles_index",
+      "source": "nxdoc\\810\\authentication-chain-principles\\index.html"
+    },
+    {
+      "path": "server/server/automation-chain-exception/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_automation-chain-exception_index",
+      "source": "nxdoc\\810\\automation-chain-exception\\index.html"
+    },
+    {
+      "path": "server/server/automation-chain/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_automation-chain_index",
+      "source": "nxdoc\\810\\automation-chain\\index.html"
+    },
+    {
+      "path": "server/server/automation-helpers/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_automation-helpers_index",
+      "source": "nxdoc\\810\\automation-helpers\\index.html"
+    },
+    {
+      "path": "server/server/automation-how-to-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_automation-how-to-index_index",
+      "source": "nxdoc\\810\\automation-how-to-index\\index.html"
+    },
+    {
+      "path": "server/server/automation-rest-response/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_automation-rest-response_index",
+      "source": "nxdoc\\810\\automation-rest-response\\index.html"
+    },
+    {
+      "path": "server/server/automation-scripting/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_automation-scripting_index",
+      "source": "nxdoc\\810\\automation-scripting\\index.html"
+    },
+    {
+      "path": "server/server/automation-tracing/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_automation-tracing_index",
+      "source": "nxdoc\\810\\automation-tracing\\index.html"
+    },
+    {
+      "path": "server/server/automation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_automation_index",
+      "source": "nxdoc\\810\\automation\\index.html"
+    },
+    {
+      "path": "server/server/available-facets/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_available-facets_index",
+      "source": "nxdoc\\810\\available-facets\\index.html"
+    },
+    {
+      "path": "server/server/available-installers/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_available-installers_index",
+      "source": "nxdoc\\810\\available-installers\\index.html"
+    },
+    {
+      "path": "server/server/backup-and-restore/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_backup-and-restore_index",
+      "source": "nxdoc\\810\\backup-and-restore\\index.html"
+    },
+    {
+      "path": "server/server/basic-widget-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_basic-widget-types_index",
+      "source": "nxdoc\\810\\basic-widget-types\\index.html"
+    },
+    {
+      "path": "server/server/batch-upload-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_batch-upload-endpoint_index",
+      "source": "nxdoc\\810\\batch-upload-endpoint\\index.html"
+    },
+    {
+      "path": "server/server/binary-metadata/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_binary-metadata_index",
+      "source": "nxdoc\\810\\binary-metadata\\index.html"
+    },
+    {
+      "path": "server/server/built-in-commands/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_built-in-commands_index",
+      "source": "nxdoc\\810\\built-in-commands\\index.html"
+    },
+    {
+      "path": "server/server/calling-automation-from-java/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_calling-automation-from-java_index",
+      "source": "nxdoc\\810\\calling-automation-from-java\\index.html"
+    },
+    {
+      "path": "server/server/cmis/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_cmis_index",
+      "source": "nxdoc\\810\\cmis\\index.html"
+    },
+    {
+      "path": "server/server/collections/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_collections_index",
+      "source": "nxdoc\\810\\collections\\index.html"
+    },
+    {
+      "path": "server/server/command-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_command-endpoint_index",
+      "source": "nxdoc\\810\\command-endpoint\\index.html"
+    },
+    {
+      "path": "server/server/common-events/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_common-events_index",
+      "source": "nxdoc\\810\\common-events\\index.html"
+    },
+    {
+      "path": "server/server/compatibility-matrix/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_compatibility-matrix_index",
+      "source": "nxdoc\\810\\compatibility-matrix\\index.html"
+    },
+    {
+      "path": "server/server/configuration-commands/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_configuration-commands_index",
+      "source": "nxdoc\\810\\configuration-commands\\index.html"
+    },
+    {
+      "path": "server/server/configuration-parameters-index-nuxeoconf/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_configuration-parameters-index-nuxeoconf_index",
+      "source": "nxdoc\\810\\configuration-parameters-index-nuxeoconf\\index.html"
+    },
+    {
+      "path": "server/server/configuration-templates/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_configuration-templates_index",
+      "source": "nxdoc\\810\\configuration-templates\\index.html"
+    },
+    {
+      "path": "server/server/configuration-wizard/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_configuration-wizard_index",
+      "source": "nxdoc\\810\\configuration-wizard\\index.html"
+    },
+    {
+      "path": "server/server/configuring-the-elasticsearch-mapping/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_configuring-the-elasticsearch-mapping_index",
+      "source": "nxdoc\\810\\configuring-the-elasticsearch-mapping\\index.html"
+    },
+    {
+      "path": "server/server/configuring-the-jsf-number-of-views/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_configuring-the-jsf-number-of-views_index",
+      "source": "nxdoc\\810\\configuring-the-jsf-number-of-views\\index.html"
+    },
+    {
+      "path": "server/server/configuring-the-nuxeo-platform-as-a-daemon-with-systemd/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_configuring-the-nuxeo-platform-as-a-daemon-with-systemd_index",
+      "source": "nxdoc\\810\\configuring-the-nuxeo-platform-as-a-daemon-with-systemd\\index.html"
+    },
+    {
+      "path": "server/server/configuring-the-nuxeo-platform-as-a-daemon-with-sysvinit/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_configuring-the-nuxeo-platform-as-a-daemon-with-sysvinit_index",
+      "source": "nxdoc\\810\\configuring-the-nuxeo-platform-as-a-daemon-with-sysvinit\\index.html"
+    },
+    {
+      "path": "server/server/connecting-nuxeo-to-the-database/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_connecting-nuxeo-to-the-database_index",
+      "source": "nxdoc\\810\\connecting-nuxeo-to-the-database\\index.html"
+    },
+    {
+      "path": "server/server/content-automation-concepts/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_content-automation-concepts_index",
+      "source": "nxdoc\\810\\content-automation-concepts\\index.html"
+    },
+    {
+      "path": "server/server/content-enrichers/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_content-enrichers_index",
+      "source": "nxdoc\\810\\content-enrichers\\index.html"
+    },
+    {
+      "path": "server/server/content-repository/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_content-repository_index",
+      "source": "nxdoc\\810\\content-repository\\index.html"
+    },
+    {
+      "path": "server/server/content-view-how-to-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_content-view-how-to-index_index",
+      "source": "nxdoc\\810\\content-view-how-to-index\\index.html"
+    },
+    {
+      "path": "server/server/content-views-display/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_content-views-display_index",
+      "source": "nxdoc\\810\\content-views-display\\index.html"
+    },
+    {
+      "path": "server/server/content-views/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_content-views_index",
+      "source": "nxdoc\\810\\content-views\\index.html"
+    },
+    {
+      "path": "server/server/contributing-a-new-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_contributing-a-new-endpoint_index",
+      "source": "nxdoc\\810\\contributing-a-new-endpoint\\index.html"
+    },
+    {
+      "path": "server/server/contributing-an-operation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_contributing-an-operation_index",
+      "source": "nxdoc\\810\\contributing-an-operation\\index.html"
+    },
+    {
+      "path": "server/server/contributing-new-input-output-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_contributing-new-input-output-types_index",
+      "source": "nxdoc\\810\\contributing-new-input-output-types\\index.html"
+    },
+    {
+      "path": "server/server/conversion-how-to-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_conversion-how-to-index_index",
+      "source": "nxdoc\\810\\conversion-how-to-index\\index.html"
+    },
+    {
+      "path": "server/server/conversion/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_conversion_index",
+      "source": "nxdoc\\810\\conversion\\index.html"
+    },
+    {
+      "path": "server/server/counting-documents/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_counting-documents_index",
+      "source": "nxdoc\\810\\counting-documents\\index.html"
+    },
+    {
+      "path": "server/server/creating-your-own-marshaller/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_creating-your-own-marshaller_index",
+      "source": "nxdoc\\810\\creating-your-own-marshaller\\index.html"
+    },
+    {
+      "path": "server/server/cross-origin-resource-sharing-cors/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_cross-origin-resource-sharing-cors_index",
+      "source": "nxdoc\\810\\cross-origin-resource-sharing-cors\\index.html"
+    },
+    {
+      "path": "server/server/custom-action-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_custom-action-types_index",
+      "source": "nxdoc\\810\\custom-action-types\\index.html"
+    },
+    {
+      "path": "server/server/custom-layout-and-widget-templates/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_custom-layout-and-widget-templates_index",
+      "source": "nxdoc\\810\\custom-layout-and-widget-templates\\index.html"
+    },
+    {
+      "path": "server/server/custom-widget-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_custom-widget-types_index",
+      "source": "nxdoc\\810\\custom-widget-types\\index.html"
+    },
+    {
+      "path": "server/server/data-lists-and-directories/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_data-lists-and-directories_index",
+      "source": "nxdoc\\810\\data-lists-and-directories\\index.html"
+    },
+    {
+      "path": "server/server/data-visualization/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_data-visualization_index",
+      "source": "nxdoc\\810\\data-visualization\\index.html"
+    },
+    {
+      "path": "server/server/database-configuration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_database-configuration_index",
+      "source": "nxdoc\\810\\database-configuration\\index.html"
+    },
+    {
+      "path": "server/server/dbs-cache/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_dbs-cache_index",
+      "source": "nxdoc\\810\\dbs-cache\\index.html"
+    },
+    {
+      "path": "server/server/dbs/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_dbs_index",
+      "source": "nxdoc\\810\\dbs\\index.html"
+    },
+    {
+      "path": "server/server/debugging-automation-chains/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_debugging-automation-chains_index",
+      "source": "nxdoc\\810\\debugging-automation-chains\\index.html"
+    },
+    {
+      "path": "server/server/decoration-widget-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_decoration-widget-types_index",
+      "source": "nxdoc\\810\\decoration-widget-types\\index.html"
+    },
+    {
+      "path": "server/server/default-json-marshallers/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_default-json-marshallers_index",
+      "source": "nxdoc\\810\\default-json-marshallers\\index.html"
+    },
+    {
+      "path": "server/server/default-url-patterns/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_default-url-patterns_index",
+      "source": "nxdoc\\810\\default-url-patterns\\index.html"
+    },
+    {
+      "path": "server/server/default-webengine-applications/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_default-webengine-applications_index",
+      "source": "nxdoc\\810\\default-webengine-applications\\index.html"
+    },
+    {
+      "path": "server/server/default-widget-types-known-limitations/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_default-widget-types-known-limitations_index",
+      "source": "nxdoc\\810\\default-widget-types-known-limitations\\index.html"
+    },
+    {
+      "path": "server/server/deleting-documents/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_deleting-documents_index",
+      "source": "nxdoc\\810\\deleting-documents\\index.html"
+    },
+    {
+      "path": "server/server/deploying-as-a-standard-static-war/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_deploying-as-a-standard-static-war_index",
+      "source": "nxdoc\\810\\deploying-as-a-standard-static-war\\index.html"
+    },
+    {
+      "path": "server/server/deploying-nuxeo-on-amazon-aws/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_deploying-nuxeo-on-amazon-aws_index",
+      "source": "nxdoc\\810\\deploying-nuxeo-on-amazon-aws\\index.html"
+    },
+    {
+      "path": "server/server/deployment-options/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_deployment-options_index",
+      "source": "nxdoc\\810\\deployment-options\\index.html"
+    },
+    {
+      "path": "server/server/directory-and-ui/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_directory-and-ui_index",
+      "source": "nxdoc\\810\\directory-and-ui\\index.html"
+    },
+    {
+      "path": "server/server/directory-and-vocabulary-how-to-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_directory-and-vocabulary-how-to-index_index",
+      "source": "nxdoc\\810\\directory-and-vocabulary-how-to-index\\index.html"
+    },
+    {
+      "path": "server/server/document-content-views/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_document-content-views_index",
+      "source": "nxdoc\\810\\document-content-views\\index.html"
+    },
+    {
+      "path": "server/server/document-json-extended-fields/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_document-json-extended-fields_index",
+      "source": "nxdoc\\810\\document-json-extended-fields\\index.html"
+    },
+    {
+      "path": "server/server/document-layouts/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_document-layouts_index",
+      "source": "nxdoc\\810\\document-layouts\\index.html"
+    },
+    {
+      "path": "server/server/document-list-management/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_document-list-management_index",
+      "source": "nxdoc\\810\\document-list-management\\index.html"
+    },
+    {
+      "path": "server/server/document-resources-endpoints/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_document-resources-endpoints_index",
+      "source": "nxdoc\\810\\document-resources-endpoints\\index.html"
+    },
+    {
+      "path": "server/server/document-templates-and-automation-rendering-service/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_document-templates-and-automation-rendering-service_index",
+      "source": "nxdoc\\810\\document-templates-and-automation-rendering-service\\index.html"
+    },
+    {
+      "path": "server/server/document-type-how-to-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_document-type-how-to-index_index",
+      "source": "nxdoc\\810\\document-type-how-to-index\\index.html"
+    },
+    {
+      "path": "server/server/document-views/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_document-views_index",
+      "source": "nxdoc\\810\\document-views\\index.html"
+    },
+    {
+      "path": "server/server/documents-display-configuration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_documents-display-configuration_index",
+      "source": "nxdoc\\810\\documents-display-configuration\\index.html"
+    },
+    {
+      "path": "server/server/double-click-shield/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_double-click-shield_index",
+      "source": "nxdoc\\810\\double-click-shield\\index.html"
+    },
+    {
+      "path": "server/server/downloading-files/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_downloading-files_index",
+      "source": "nxdoc\\810\\downloading-files\\index.html"
+    },
+    {
+      "path": "server/server/drag-and-drop-service-for-content-capture-html5-based/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_drag-and-drop-service-for-content-capture-html5-based_index",
+      "source": "nxdoc\\810\\drag-and-drop-service-for-content-capture-html5-based\\index.html"
+    },
+    {
+      "path": "server/server/elasticsearch-hints-cheat-sheet/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_elasticsearch-hints-cheat-sheet_index",
+      "source": "nxdoc\\810\\elasticsearch-hints-cheat-sheet\\index.html"
+    },
+    {
+      "path": "server/server/elasticsearch-indexing-logic/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_elasticsearch-indexing-logic_index",
+      "source": "nxdoc\\810\\elasticsearch-indexing-logic\\index.html"
+    },
+    {
+      "path": "server/server/elasticsearch-passthrough/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_elasticsearch-passthrough_index",
+      "source": "nxdoc\\810\\elasticsearch-passthrough\\index.html"
+    },
+    {
+      "path": "server/server/elasticsearch-setup/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_elasticsearch-setup_index",
+      "source": "nxdoc\\810\\elasticsearch-setup\\index.html"
+    },
+    {
+      "path": "server/server/enriching-extending-overriding-marshallers/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_enriching-extending-overriding-marshallers_index",
+      "source": "nxdoc\\810\\enriching-extending-overriding-marshallers\\index.html"
+    },
+    {
+      "path": "server/server/error-handling/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_error-handling_index",
+      "source": "nxdoc\\810\\error-handling\\index.html"
+    },
+    {
+      "path": "server/server/escalation-service/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_escalation-service_index",
+      "source": "nxdoc\\810\\escalation-service\\index.html"
+    },
+    {
+      "path": "server/server/event-and-listener-how-to-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_event-and-listener-how-to-index_index",
+      "source": "nxdoc\\810\\event-and-listener-how-to-index\\index.html"
+    },
+    {
+      "path": "server/server/events-and-listeners/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_events-and-listeners_index",
+      "source": "nxdoc\\810\\events-and-listeners\\index.html"
+    },
+    {
+      "path": "server/server/examples-of-sql-generated-by-vcs/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_examples-of-sql-generated-by-vcs_index",
+      "source": "nxdoc\\810\\examples-of-sql-generated-by-vcs\\index.html"
+    },
+    {
+      "path": "server/server/extending-the-shell/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_extending-the-shell_index",
+      "source": "nxdoc\\810\\extending-the-shell\\index.html"
+    },
+    {
+      "path": "server/server/field-binding-and-expressions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_field-binding-and-expressions_index",
+      "source": "nxdoc\\810\\field-binding-and-expressions\\index.html"
+    },
+    {
+      "path": "server/server/field-constraints-and-validation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_field-constraints-and-validation_index",
+      "source": "nxdoc\\810\\field-constraints-and-validation\\index.html"
+    },
+    {
+      "path": "server/server/file-download-security-policies/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_file-download-security-policies_index",
+      "source": "nxdoc\\810\\file-download-security-policies\\index.html"
+    },
+    {
+      "path": "server/server/file-manager/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_file-manager_index",
+      "source": "nxdoc\\810\\file-manager\\index.html"
+    },
+    {
+      "path": "server/server/file-storage-configuration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_file-storage-configuration_index",
+      "source": "nxdoc\\810\\file-storage-configuration\\index.html"
+    },
+    {
+      "path": "server/server/file-storage/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_file-storage_index",
+      "source": "nxdoc\\810\\file-storage\\index.html"
+    },
+    {
+      "path": "server/server/filesystem-commands/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_filesystem-commands_index",
+      "source": "nxdoc\\810\\filesystem-commands\\index.html"
+    },
+    {
+      "path": "server/server/filtering-exposed-operations/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_filtering-exposed-operations_index",
+      "source": "nxdoc\\810\\filtering-exposed-operations\\index.html"
+    },
+    {
+      "path": "server/server/filters-and-access-controls/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_filters-and-access-controls_index",
+      "source": "nxdoc\\810\\filters-and-access-controls\\index.html"
+    },
+    {
+      "path": "server/server/from-the-old-workflow-system-to-the-new-54-workflow-system/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_from-the-old-workflow-system-to-the-new-54-workflow-system_index",
+      "source": "nxdoc\\810\\from-the-old-workflow-system-to-the-new-54-workflow-system\\index.html"
+    },
+    {
+      "path": "server/server/full-text-queries/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_full-text-queries_index",
+      "source": "nxdoc\\810\\full-text-queries\\index.html"
+    },
+    {
+      "path": "server/server/garbage-collecting-orphaned-binaries/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_garbage-collecting-orphaned-binaries_index",
+      "source": "nxdoc\\810\\garbage-collecting-orphaned-binaries\\index.html"
+    },
+    {
+      "path": "server/server/generic-layout-usage/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_generic-layout-usage_index",
+      "source": "nxdoc\\810\\generic-layout-usage\\index.html"
+    },
+    {
+      "path": "server/server/gwt-integration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_gwt-integration_index",
+      "source": "nxdoc\\810\\gwt-integration\\index.html"
+    },
+    {
+      "path": "server/server/h2-limitations/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_h2-limitations_index",
+      "source": "nxdoc\\810\\h2-limitations\\index.html"
+    },
+    {
+      "path": "server/server/hello-world/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_hello-world_index",
+      "source": "nxdoc\\810\\hello-world\\index.html"
+    },
+    {
+      "path": "server/server/hotfixes-installation-notes-for-nuxeo-platform-lts-2016/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_hotfixes-installation-notes-for-nuxeo-platform-lts-2016_index",
+      "source": "nxdoc\\810\\hotfixes-installation-notes-for-nuxeo-platform-lts-2016\\index.html"
+    },
+    {
+      "path": "server/server/how-to-activate-ui-development-mode/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-activate-ui-development-mode_index",
+      "source": "nxdoc\\810\\how-to-activate-ui-development-mode\\index.html"
+    },
+    {
+      "path": "server/server/how-to-add-a-button-in-the-jsf-ui/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-add-a-button-in-the-jsf-ui_index",
+      "source": "nxdoc\\810\\how-to-add-a-button-in-the-jsf-ui\\index.html"
+    },
+    {
+      "path": "server/server/how-to-add-a-jsf-form-validation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-add-a-jsf-form-validation_index",
+      "source": "nxdoc\\810\\how-to-add-a-jsf-form-validation\\index.html"
+    },
+    {
+      "path": "server/server/how-to-add-a-new-action-category-on-a-document-tab/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-add-a-new-action-category-on-a-document-tab_index",
+      "source": "nxdoc\\810\\how-to-add-a-new-action-category-on-a-document-tab\\index.html"
+    },
+    {
+      "path": "server/server/how-to-add-a-new-vocabulary/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-add-a-new-vocabulary_index",
+      "source": "nxdoc\\810\\how-to-add-a-new-vocabulary\\index.html"
+    },
+    {
+      "path": "server/server/how-to-add-a-new-widget-to-the-default-summary-layout/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-add-a-new-widget-to-the-default-summary-layout_index",
+      "source": "nxdoc\\810\\how-to-add-a-new-widget-to-the-default-summary-layout\\index.html"
+    },
+    {
+      "path": "server/server/how-to-add-complex-fields-on-your-document-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-add-complex-fields-on-your-document-type_index",
+      "source": "nxdoc\\810\\how-to-add-complex-fields-on-your-document-type\\index.html"
+    },
+    {
+      "path": "server/server/how-to-add-custom-ldap-fields-to-the-ui/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-add-custom-ldap-fields-to-the-ui_index",
+      "source": "nxdoc\\810\\how-to-add-custom-ldap-fields-to-the-ui\\index.html"
+    },
+    {
+      "path": "server/server/how-to-add-field-validation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-add-field-validation_index",
+      "source": "nxdoc\\810\\how-to-add-field-validation\\index.html"
+    },
+    {
+      "path": "server/server/how-to-add-new-fields-to-the-user-profile-or-group-profile/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-add-new-fields-to-the-user-profile-or-group-profile_index",
+      "source": "nxdoc\\810\\how-to-add-new-fields-to-the-user-profile-or-group-profile\\index.html"
+    },
+    {
+      "path": "server/server/how-to-automatically-convert-a-document-to-pdf/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-automatically-convert-a-document-to-pdf_index",
+      "source": "nxdoc\\810\\how-to-automatically-convert-a-document-to-pdf\\index.html"
+    },
+    {
+      "path": "server/server/how-to-bubble-errors-from-the-core-layer-in-the-jsf-ui/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-bubble-errors-from-the-core-layer-in-the-jsf-ui_index",
+      "source": "nxdoc\\810\\how-to-bubble-errors-from-the-core-layer-in-the-jsf-ui\\index.html"
+    },
+    {
+      "path": "server/server/how-to-change-context-path/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-change-context-path_index",
+      "source": "nxdoc\\810\\how-to-change-context-path\\index.html"
+    },
+    {
+      "path": "server/server/how-to-change-the-default-document-type-when-importing-a-file-in-the-nuxeo-platform/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-change-the-default-document-type-when-importing-a-file-in-the-nuxeo-platform_index",
+      "source": "nxdoc\\810\\how-to-change-the-default-document-type-when-importing-a-file-in-the-nuxeo-platform\\index.html"
+    },
+    {
+      "path": "server/server/how-to-complete-a-workflow-task-programmatically/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-complete-a-workflow-task-programmatically_index",
+      "source": "nxdoc\\810\\how-to-complete-a-workflow-task-programmatically\\index.html"
+    },
+    {
+      "path": "server/server/how-to-configure-a-multidirectory-for-users-and-groups/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-configure-a-multidirectory-for-users-and-groups_index",
+      "source": "nxdoc\\810\\how-to-configure-a-multidirectory-for-users-and-groups\\index.html"
+    },
+    {
+      "path": "server/server/how-to-configure-a-new-default-search-form-in-the-search-tab/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-configure-a-new-default-search-form-in-the-search-tab_index",
+      "source": "nxdoc\\810\\how-to-configure-a-new-default-search-form-in-the-search-tab\\index.html"
+    },
+    {
+      "path": "server/server/how-to-configure-a-new-directory-cache/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-configure-a-new-directory-cache_index",
+      "source": "nxdoc\\810\\how-to-configure-a-new-directory-cache\\index.html"
+    },
+    {
+      "path": "server/server/how-to-configure-a-search-filter-with-facets-and-other-aggregates/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-configure-a-search-filter-with-facets-and-other-aggregates_index",
+      "source": "nxdoc\\810\\how-to-configure-a-search-filter-with-facets-and-other-aggregates\\index.html"
+    },
+    {
+      "path": "server/server/how-to-contribute-a-command-line-converter/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-contribute-a-command-line-converter_index",
+      "source": "nxdoc\\810\\how-to-contribute-a-command-line-converter\\index.html"
+    },
+    {
+      "path": "server/server/how-to-contribute-to-an-extension/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-contribute-to-an-extension_index",
+      "source": "nxdoc\\810\\how-to-contribute-to-an-extension\\index.html"
+    },
+    {
+      "path": "server/server/how-to-control-the-display-mode-of-a-widget/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-control-the-display-mode-of-a-widget_index",
+      "source": "nxdoc\\810\\how-to-control-the-display-mode-of-a-widget\\index.html"
+    },
+    {
+      "path": "server/server/how-to-create-a-n-level-select-widget/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-create-a-n-level-select-widget_index",
+      "source": "nxdoc\\810\\how-to-create-a-n-level-select-widget\\index.html"
+    },
+    {
+      "path": "server/server/how-to-create-an-automation-chain/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-create-an-automation-chain_index",
+      "source": "nxdoc\\810\\how-to-create-an-automation-chain\\index.html"
+    },
+    {
+      "path": "server/server/how-to-customize-document-validation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-customize-document-validation_index",
+      "source": "nxdoc\\810\\how-to-customize-document-validation\\index.html"
+    },
+    {
+      "path": "server/server/how-to-customize-startup-redirection/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-customize-startup-redirection_index",
+      "source": "nxdoc\\810\\how-to-customize-startup-redirection\\index.html"
+    },
+    {
+      "path": "server/server/how-to-customize-the-bulk-edit-form/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-customize-the-bulk-edit-form_index",
+      "source": "nxdoc\\810\\how-to-customize-the-bulk-edit-form\\index.html"
+    },
+    {
+      "path": "server/server/how-to-customize-the-bulk-import-form/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-customize-the-bulk-import-form_index",
+      "source": "nxdoc\\810\\how-to-customize-the-bulk-import-form\\index.html"
+    },
+    {
+      "path": "server/server/how-to-customize-the-dashboard/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-customize-the-dashboard_index",
+      "source": "nxdoc\\810\\how-to-customize-the-dashboard\\index.html"
+    },
+    {
+      "path": "server/server/how-to-customize-the-default-content-and-trash-listings/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-customize-the-default-content-and-trash-listings_index",
+      "source": "nxdoc\\810\\how-to-customize-the-default-content-and-trash-listings\\index.html"
+    },
+    {
+      "path": "server/server/how-to-customize-the-error-pages/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-customize-the-error-pages_index",
+      "source": "nxdoc\\810\\how-to-customize-the-error-pages\\index.html"
+    },
+    {
+      "path": "server/server/how-to-customize-the-html5-drag-and-drop-import-with-metadata-form/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-customize-the-html5-drag-and-drop-import-with-metadata-form_index",
+      "source": "nxdoc\\810\\how-to-customize-the-html5-drag-and-drop-import-with-metadata-form\\index.html"
+    },
+    {
+      "path": "server/server/how-to-customize-the-info-view-pop-up/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-customize-the-info-view-pop-up_index",
+      "source": "nxdoc\\810\\how-to-customize-the-info-view-pop-up\\index.html"
+    },
+    {
+      "path": "server/server/how-to-customize-the-login-page/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-customize-the-login-page_index",
+      "source": "nxdoc\\810\\how-to-customize-the-login-page\\index.html"
+    },
+    {
+      "path": "server/server/how-to-customize-the-versioning-and-comment-widget-on-document-edit-form/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-customize-the-versioning-and-comment-widget-on-document-edit-form_index",
+      "source": "nxdoc\\810\\how-to-customize-the-versioning-and-comment-widget-on-document-edit-form\\index.html"
+    },
+    {
+      "path": "server/server/how-to-debug-slow-page-rendering/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-debug-slow-page-rendering_index",
+      "source": "nxdoc\\810\\how-to-debug-slow-page-rendering\\index.html"
+    },
+    {
+      "path": "server/server/how-to-declare-the-css-and-javascript-resources-used-in-your-templates/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-declare-the-css-and-javascript-resources-used-in-your-templates_index",
+      "source": "nxdoc\\810\\how-to-declare-the-css-and-javascript-resources-used-in-your-templates\\index.html"
+    },
+    {
+      "path": "server/server/how-to-define-a-document-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-define-a-document-type_index",
+      "source": "nxdoc\\810\\how-to-define-a-document-type\\index.html"
+    },
+    {
+      "path": "server/server/how-to-define-a-new-content-view/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-define-a-new-content-view_index",
+      "source": "nxdoc\\810\\how-to-define-a-new-content-view\\index.html"
+    },
+    {
+      "path": "server/server/how-to-display-a-buttona-tab-only-when-a-workflow-is-started/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-display-a-buttona-tab-only-when-a-workflow-is-started_index",
+      "source": "nxdoc\\810\\how-to-display-a-buttona-tab-only-when-a-workflow-is-started\\index.html"
+    },
+    {
+      "path": "server/server/how-to-display-non-folderish-documents-files-note-in-the-left-tree/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-display-non-folderish-documents-files-note-in-the-left-tree_index",
+      "source": "nxdoc\\810\\how-to-display-non-folderish-documents-files-note-in-the-left-tree\\index.html"
+    },
+    {
+      "path": "server/server/how-to-enable-add-ons-features-on-custom-document-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-enable-add-ons-features-on-custom-document-type_index",
+      "source": "nxdoc\\810\\how-to-enable-add-ons-features-on-custom-document-type\\index.html"
+    },
+    {
+      "path": "server/server/how-to-enable-drag-and-drop-and-new-button-on-a-custom-content-view/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-enable-drag-and-drop-and-new-button-on-a-custom-content-view_index",
+      "source": "nxdoc\\810\\how-to-enable-drag-and-drop-and-new-button-on-a-custom-content-view\\index.html"
+    },
+    {
+      "path": "server/server/how-to-enable-the-trash-feature/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-enable-the-trash-feature_index",
+      "source": "nxdoc\\810\\how-to-enable-the-trash-feature\\index.html"
+    },
+    {
+      "path": "server/server/how-to-estimate-volume-usage/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-estimate-volume-usage_index",
+      "source": "nxdoc\\810\\how-to-estimate-volume-usage\\index.html"
+    },
+    {
+      "path": "server/server/how-to-fetch-a-document-by-its-id-or-path/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-fetch-a-document-by-its-id-or-path_index",
+      "source": "nxdoc\\810\\how-to-fetch-a-document-by-its-id-or-path\\index.html"
+    },
+    {
+      "path": "server/server/how-to-follow-a-transition-if-user-is-member-of-a-group/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-follow-a-transition-if-user-is-member-of-a-group_index",
+      "source": "nxdoc\\810\\how-to-follow-a-transition-if-user-is-member-of-a-group\\index.html"
+    },
+    {
+      "path": "server/server/how-to-force-locale/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-force-locale_index",
+      "source": "nxdoc\\810\\how-to-force-locale\\index.html"
+    },
+    {
+      "path": "server/server/how-to-grant-the-edit-permission-without-the-remove-permission/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-grant-the-edit-permission-without-the-remove-permission_index",
+      "source": "nxdoc\\810\\how-to-grant-the-edit-permission-without-the-remove-permission\\index.html"
+    },
+    {
+      "path": "server/server/how-to-hide-a-tab-a-link-or-a-button-for-a-group-or-a-user/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-hide-a-tab-a-link-or-a-button-for-a-group-or-a-user_index",
+      "source": "nxdoc\\810\\how-to-hide-a-tab-a-link-or-a-button-for-a-group-or-a-user\\index.html"
+    },
+    {
+      "path": "server/server/how-to-impact-another-jsf-component-from-a-command-or-select/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-impact-another-jsf-component-from-a-command-or-select_index",
+      "source": "nxdoc\\810\\how-to-impact-another-jsf-component-from-a-command-or-select\\index.html"
+    },
+    {
+      "path": "server/server/how-to-inherit-metadata-from-a-parent-document/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-inherit-metadata-from-a-parent-document_index",
+      "source": "nxdoc\\810\\how-to-inherit-metadata-from-a-parent-document\\index.html"
+    },
+    {
+      "path": "server/server/how-to-make-a-page-provider-or-content-view-query-elasticsearch-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-make-a-page-provider-or-content-view-query-elasticsearch-index_index",
+      "source": "nxdoc\\810\\how-to-make-a-page-provider-or-content-view-query-elasticsearch-index\\index.html"
+    },
+    {
+      "path": "server/server/how-to-make-a-selection-based-on-the-value-of-another-value-in-a-layout/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-make-a-selection-based-on-the-value-of-another-value-in-a-layout_index",
+      "source": "nxdoc\\810\\how-to-make-a-selection-based-on-the-value-of-another-value-in-a-layout\\index.html"
+    },
+    {
+      "path": "server/server/how-to-make-a-simple-task-assignment-to-one-or-many-users/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-make-a-simple-task-assignment-to-one-or-many-users_index",
+      "source": "nxdoc\\810\\how-to-make-a-simple-task-assignment-to-one-or-many-users\\index.html"
+    },
+    {
+      "path": "server/server/how-to-make-the-new-button-appear-on-a-custom-folderish-document/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-make-the-new-button-appear-on-a-custom-folderish-document_index",
+      "source": "nxdoc\\810\\how-to-make-the-new-button-appear-on-a-custom-folderish-document\\index.html"
+    },
+    {
+      "path": "server/server/how-to-make-web-ui-the-default-ui/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-make-web-ui-the-default-ui_index",
+      "source": "nxdoc\\810\\how-to-make-web-ui-the-default-ui\\index.html"
+    },
+    {
+      "path": "server/server/how-to-modify-a-workflow-variable-outside-of-workflow-context/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-modify-a-workflow-variable-outside-of-workflow-context_index",
+      "source": "nxdoc\\810\\how-to-modify-a-workflow-variable-outside-of-workflow-context\\index.html"
+    },
+    {
+      "path": "server/server/how-to-override-a-default-style/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-override-a-default-style_index",
+      "source": "nxdoc\\810\\how-to-override-a-default-style\\index.html"
+    },
+    {
+      "path": "server/server/how-to-override-a-template/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-override-a-template_index",
+      "source": "nxdoc\\810\\how-to-override-a-template\\index.html"
+    },
+    {
+      "path": "server/server/how-to-override-existing-document-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-override-existing-document-types_index",
+      "source": "nxdoc\\810\\how-to-override-existing-document-types\\index.html"
+    },
+    {
+      "path": "server/server/how-to-override-the-login-page/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-override-the-login-page_index",
+      "source": "nxdoc\\810\\how-to-override-the-login-page\\index.html"
+    },
+    {
+      "path": "server/server/how-to-query-workflow-objects/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-query-workflow-objects_index",
+      "source": "nxdoc\\810\\how-to-query-workflow-objects\\index.html"
+    },
+    {
+      "path": "server/server/how-to-quickly-generate-a-pdf-using-document-template/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-quickly-generate-a-pdf-using-document-template_index",
+      "source": "nxdoc\\810\\how-to-quickly-generate-a-pdf-using-document-template\\index.html"
+    },
+    {
+      "path": "server/server/how-to-refresh-the-task-widget-on-the-summary-tab/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-refresh-the-task-widget-on-the-summary-tab_index",
+      "source": "nxdoc\\810\\how-to-refresh-the-task-widget-on-the-summary-tab\\index.html"
+    },
+    {
+      "path": "server/server/how-to-register-a-jsf-tag-library/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-register-a-jsf-tag-library_index",
+      "source": "nxdoc\\810\\how-to-register-a-jsf-tag-library\\index.html"
+    },
+    {
+      "path": "server/server/how-to-set-a-default-date-on-a-field-at-document-creation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-set-a-default-date-on-a-field-at-document-creation_index",
+      "source": "nxdoc\\810\\how-to-set-a-default-date-on-a-field-at-document-creation\\index.html"
+    },
+    {
+      "path": "server/server/how-to-set-a-default-value-on-a-date-field-of-a-task-form/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-set-a-default-value-on-a-date-field-of-a-task-form_index",
+      "source": "nxdoc\\810\\how-to-set-a-default-value-on-a-date-field-of-a-task-form\\index.html"
+    },
+    {
+      "path": "server/server/how-to-set-up-a-tasks-dashboard/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-set-up-a-tasks-dashboard_index",
+      "source": "nxdoc\\810\\how-to-set-up-a-tasks-dashboard\\index.html"
+    },
+    {
+      "path": "server/server/how-to-translate-a-vocabulary/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-translate-a-vocabulary_index",
+      "source": "nxdoc\\810\\how-to-translate-a-vocabulary\\index.html"
+    },
+    {
+      "path": "server/server/how-to-upgrade-tomcat-on-windows/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-upgrade-tomcat-on-windows_index",
+      "source": "nxdoc\\810\\how-to-upgrade-tomcat-on-windows\\index.html"
+    },
+    {
+      "path": "server/server/how-to-upload-labels-translations-in-nuxeo-studio-i18n/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-upload-labels-translations-in-nuxeo-studio-i18n_index",
+      "source": "nxdoc\\810\\how-to-upload-labels-translations-in-nuxeo-studio-i18n\\index.html"
+    },
+    {
+      "path": "server/server/how-to-use-a-generic-widget-in-layouts/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-use-a-generic-widget-in-layouts_index",
+      "source": "nxdoc\\810\\how-to-use-a-generic-widget-in-layouts\\index.html"
+    },
+    {
+      "path": "server/server/how-to-use-pdf-conversion-operations-with-studio/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-use-pdf-conversion-operations-with-studio_index",
+      "source": "nxdoc\\810\\how-to-use-pdf-conversion-operations-with-studio\\index.html"
+    },
+    {
+      "path": "server/server/how-to-use-plug-ins-in-tinymce-editor/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-use-plug-ins-in-tinymce-editor_index",
+      "source": "nxdoc\\810\\how-to-use-plug-ins-in-tinymce-editor\\index.html"
+    },
+    {
+      "path": "server/server/how-to-write-reusable-automation-chains/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-write-reusable-automation-chains_index",
+      "source": "nxdoc\\810\\how-to-write-reusable-automation-chains\\index.html"
+    },
+    {
+      "path": "server/server/howto-develop-with-angular2/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_howto-develop-with-angular2_index",
+      "source": "nxdoc\\810\\howto-develop-with-angular2\\index.html"
+    },
+    {
+      "path": "server/server/howto-nuxeo-api-playground/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_howto-nuxeo-api-playground_index",
+      "source": "nxdoc\\810\\howto-nuxeo-api-playground\\index.html"
+    },
+    {
+      "path": "server/server/howto-upload-file-nuxeo-using-rest-api/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_howto-upload-file-nuxeo-using-rest-api_index",
+      "source": "nxdoc\\810\\howto-upload-file-nuxeo-using-rest-api\\index.html"
+    },
+    {
+      "path": "server/server/http-and-https-reverse-proxy-configuration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_http-and-https-reverse-proxy-configuration_index",
+      "source": "nxdoc\\810\\http-and-https-reverse-proxy-configuration\\index.html"
+    },
+    {
+      "path": "server/server/implementing-encryption/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_implementing-encryption_index",
+      "source": "nxdoc\\810\\implementing-encryption\\index.html"
+    },
+    {
+      "path": "server/server/incremental-layouts-and-actions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_incremental-layouts-and-actions_index",
+      "source": "nxdoc\\810\\incremental-layouts-and-actions\\index.html"
+    },
+    {
+      "path": "server/server/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-server_index",
+      "source": "nxdoc\\810\\nuxeo-server\\index.html"
+    },
+    {
+      "path": "server/server/indexing-and-query/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_indexing-and-query_index",
+      "source": "nxdoc\\810\\indexing-and-query\\index.html"
+    },
+    {
+      "path": "server/server/indexing-and-querying-how-to-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_indexing-and-querying-how-to-index_index",
+      "source": "nxdoc\\810\\indexing-and-querying-how-to-index\\index.html"
+    },
+    {
+      "path": "server/server/installation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_installation_index",
+      "source": "nxdoc\\810\\installation\\index.html"
+    },
+    {
+      "path": "server/server/installing-and-setting-up-related-software/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_installing-and-setting-up-related-software_index",
+      "source": "nxdoc\\810\\installing-and-setting-up-related-software\\index.html"
+    },
+    {
+      "path": "server/server/installing-the-nuxeo-platform-as-a-windows-service/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_installing-the-nuxeo-platform-as-a-windows-service_index",
+      "source": "nxdoc\\810\\installing-the-nuxeo-platform-as-a-windows-service\\index.html"
+    },
+    {
+      "path": "server/server/installing-the-nuxeo-platform-on-linux/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_installing-the-nuxeo-platform-on-linux_index",
+      "source": "nxdoc\\810\\installing-the-nuxeo-platform-on-linux\\index.html"
+    },
+    {
+      "path": "server/server/installing-the-nuxeo-platform-on-mac-os/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_installing-the-nuxeo-platform-on-mac-os_index",
+      "source": "nxdoc\\810\\installing-the-nuxeo-platform-on-mac-os\\index.html"
+    },
+    {
+      "path": "server/server/installing-the-nuxeo-platform-on-windows/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_installing-the-nuxeo-platform-on-windows_index",
+      "source": "nxdoc\\810\\installing-the-nuxeo-platform-on-windows\\index.html"
+    },
+    {
+      "path": "server/server/integrating-with-jpa/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_integrating-with-jpa_index",
+      "source": "nxdoc\\810\\integrating-with-jpa\\index.html"
+    },
+    {
+      "path": "server/server/internal-vcs-model/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_internal-vcs-model_index",
+      "source": "nxdoc\\810\\internal-vcs-model\\index.html"
+    },
+    {
+      "path": "server/server/internet-information-services-iis/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_internet-information-services-iis_index",
+      "source": "nxdoc\\810\\internet-information-services-iis\\index.html"
+    },
+    {
+      "path": "server/server/java-data-structures-and-caching/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_java-data-structures-and-caching_index",
+      "source": "nxdoc\\810\\java-data-structures-and-caching\\index.html"
+    },
+    {
+      "path": "server/server/jdbc-datasource/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_jdbc-datasource_index",
+      "source": "nxdoc\\810\\jdbc-datasource\\index.html"
+    },
+    {
+      "path": "server/server/jsf-and-ajax-tips-and-how-to-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_jsf-and-ajax-tips-and-how-to-index_index",
+      "source": "nxdoc\\810\\jsf-and-ajax-tips-and-how-to-index\\index.html"
+    },
+    {
+      "path": "server/server/jsf-and-javascript/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_jsf-and-javascript_index",
+      "source": "nxdoc\\810\\jsf-and-javascript\\index.html"
+    },
+    {
+      "path": "server/server/jsf-troubleshoot/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_jsf-troubleshoot_index",
+      "source": "nxdoc\\810\\jsf-troubleshoot\\index.html"
+    },
+    {
+      "path": "server/server/jsf-ui-framework-overview/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_jsf-ui-framework-overview_index",
+      "source": "nxdoc\\810\\jsf-ui-framework-overview\\index.html"
+    },
+    {
+      "path": "server/server/jsf-ui-framework/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_jsf-ui-framework_index",
+      "source": "nxdoc\\810\\jsf-ui-framework\\index.html"
+    },
+    {
+      "path": "server/server/jsf-ui-how-to-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_jsf-ui-how-to-index_index",
+      "source": "nxdoc\\810\\jsf-ui-how-to-index\\index.html"
+    },
+    {
+      "path": "server/server/json-marshalling/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_json-marshalling_index",
+      "source": "nxdoc\\810\\json-marshalling\\index.html"
+    },
+    {
+      "path": "server/server/kerberos-authentication/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_kerberos-authentication_index",
+      "source": "nxdoc\\810\\kerberos-authentication\\index.html"
+    },
+    {
+      "path": "server/server/labels-and-translations-management/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_labels-and-translations-management_index",
+      "source": "nxdoc\\810\\labels-and-translations-management\\index.html"
+    },
+    {
+      "path": "server/server/layout-and-widget-definitions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_layout-and-widget-definitions_index",
+      "source": "nxdoc\\810\\layout-and-widget-definitions\\index.html"
+    },
+    {
+      "path": "server/server/layout-and-widget-display/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_layout-and-widget-display_index",
+      "source": "nxdoc\\810\\layout-and-widget-display\\index.html"
+    },
+    {
+      "path": "server/server/layout-and-widget-how-to-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_layout-and-widget-how-to-index_index",
+      "source": "nxdoc\\810\\layout-and-widget-how-to-index\\index.html"
+    },
+    {
+      "path": "server/server/layout-and-widget-modes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_layout-and-widget-modes_index",
+      "source": "nxdoc\\810\\layout-and-widget-modes\\index.html"
+    },
+    {
+      "path": "server/server/layout-definitions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_layout-definitions_index",
+      "source": "nxdoc\\810\\layout-definitions\\index.html"
+    },
+    {
+      "path": "server/server/layouts-and-widgets-forms-listings-grids/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_layouts-and-widgets-forms-listings-grids_index",
+      "source": "nxdoc\\810\\layouts-and-widgets-forms-listings-grids\\index.html"
+    },
+    {
+      "path": "server/server/listing-widget-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_listing-widget-types_index",
+      "source": "nxdoc\\810\\listing-widget-types\\index.html"
+    },
+    {
+      "path": "server/server/localization-and-translation-how-to-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_localization-and-translation-how-to-index_index",
+      "source": "nxdoc\\810\\localization-and-translation-how-to-index\\index.html"
+    },
+    {
+      "path": "server/server/logs-analysis/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_logs-analysis_index",
+      "source": "nxdoc\\810\\logs-analysis\\index.html"
+    },
+    {
+      "path": "server/server/mariadb/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_mariadb_index",
+      "source": "nxdoc\\810\\mariadb\\index.html"
+    },
+    {
+      "path": "server/server/marklogic/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_marklogic_index",
+      "source": "nxdoc\\810\\marklogic\\index.html"
+    },
+    {
+      "path": "server/server/metrics-and-monitoring/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_metrics-and-monitoring_index",
+      "source": "nxdoc\\810\\metrics-and-monitoring\\index.html"
+    },
+    {
+      "path": "server/server/microsoft-sql-server/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_microsoft-sql-server_index",
+      "source": "nxdoc\\810\\microsoft-sql-server\\index.html"
+    },
+    {
+      "path": "server/server/module-extensibility/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_module-extensibility_index",
+      "source": "nxdoc\\810\\module-extensibility\\index.html"
+    },
+    {
+      "path": "server/server/mongodb/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_mongodb_index",
+      "source": "nxdoc\\810\\mongodb\\index.html"
+    },
+    {
+      "path": "server/server/monitoring-and-maintenance/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_monitoring-and-maintenance_index",
+      "source": "nxdoc\\810\\monitoring-and-maintenance\\index.html"
+    },
+    {
+      "path": "server/server/monitoring-slow-nxql-queries/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_monitoring-slow-nxql-queries_index",
+      "source": "nxdoc\\810\\monitoring-slow-nxql-queries\\index.html"
+    },
+    {
+      "path": "server/server/moving-load-from-database-to-elasticsearch/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_moving-load-from-database-to-elasticsearch_index",
+      "source": "nxdoc\\810\\moving-load-from-database-to-elasticsearch\\index.html"
+    },
+    {
+      "path": "server/server/multiple-repositories-configuration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_multiple-repositories-configuration_index",
+      "source": "nxdoc\\810\\multiple-repositories-configuration\\index.html"
+    },
+    {
+      "path": "server/server/mysql/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_mysql_index",
+      "source": "nxdoc\\810\\mysql\\index.html"
+    },
+    {
+      "path": "server/server/navigation-urls/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_navigation-urls_index",
+      "source": "nxdoc\\810\\navigation-urls\\index.html"
+    },
+    {
+      "path": "server/server/nuxeo-and-redis/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-and-redis_index",
+      "source": "nxdoc\\810\\nuxeo-and-redis\\index.html"
+    },
+    {
+      "path": "server/server/nuxeo-automation-commands/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-automation-commands_index",
+      "source": "nxdoc\\810\\nuxeo-automation-commands\\index.html"
+    },
+    {
+      "path": "server/server/nuxeo-clustering-configuration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-clustering-configuration_index",
+      "source": "nxdoc\\810\\nuxeo-clustering-configuration\\index.html"
+    },
+    {
+      "path": "server/server/nuxeo-core-import-export-api/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-core-import-export-api_index",
+      "source": "nxdoc\\810\\nuxeo-core-import-export-api\\index.html"
+    },
+    {
+      "path": "server/server/nuxeo-distributions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-distributions_index",
+      "source": "nxdoc\\810\\nuxeo-distributions\\index.html"
+    },
+    {
+      "path": "server/server/nuxeo-duoweb-two-factor-authentication/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-duoweb-two-factor-authentication_index",
+      "source": "nxdoc\\810\\nuxeo-duoweb-two-factor-authentication\\index.html"
+    },
+    {
+      "path": "server/server/nuxeo-platform-60-packaging-changes-and-deprecations/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-platform-60-packaging-changes-and-deprecations_index",
+      "source": "nxdoc\\810\\nuxeo-platform-60-packaging-changes-and-deprecations\\index.html"
+    },
+    {
+      "path": "server/server/nuxeo-security-system/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-security-system_index",
+      "source": "nxdoc\\810\\nuxeo-security-system\\index.html"
+    },
+    {
+      "path": "server/server/nuxeo-server-commands/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-server-commands_index",
+      "source": "nxdoc\\810\\nuxeo-server-commands\\index.html"
+    },
+    {
+      "path": "server/server/nuxeo-shell-batch-mode/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-shell-batch-mode_index",
+      "source": "nxdoc\\810\\nuxeo-shell-batch-mode\\index.html"
+    },
+    {
+      "path": "server/server/nuxeo-shell-command-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-shell-command-index_index",
+      "source": "nxdoc\\810\\nuxeo-shell-command-index\\index.html"
+    },
+    {
+      "path": "server/server/nuxeo-shell/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-shell_index",
+      "source": "nxdoc\\810\\nuxeo-shell\\index.html"
+    },
+    {
+      "path": "server/server/nuxeoctl-and-control-panel-usage/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeoctl-and-control-panel-usage_index",
+      "source": "nxdoc\\810\\nuxeoctl-and-control-panel-usage\\index.html"
+    },
+    {
+      "path": "server/server/nxql/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nxql_index",
+      "source": "nxdoc\\810\\nxql\\index.html"
+    },
+    {
+      "path": "server/server/oauth2-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_oauth2-endpoint_index",
+      "source": "nxdoc\\810\\oauth2-endpoint\\index.html"
+    },
+    {
+      "path": "server/server/operations-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_operations-index_index",
+      "source": "nxdoc\\810\\operations-index\\index.html"
+    },
+    {
+      "path": "server/server/oracle/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_oracle_index",
+      "source": "nxdoc\\810\\oracle\\index.html"
+    },
+    {
+      "path": "server/server/page-provider-aggregates/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_page-provider-aggregates_index",
+      "source": "nxdoc\\810\\page-provider-aggregates\\index.html"
+    },
+    {
+      "path": "server/server/page-providers/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_page-providers_index",
+      "source": "nxdoc\\810\\page-providers\\index.html"
+    },
+    {
+      "path": "server/server/parameterizing-reusing-marshallers/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_parameterizing-reusing-marshallers_index",
+      "source": "nxdoc\\810\\parameterizing-reusing-marshallers\\index.html"
+    },
+    {
+      "path": "server/server/performance-recommendations/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_performance-recommendations_index",
+      "source": "nxdoc\\810\\performance-recommendations\\index.html"
+    },
+    {
+      "path": "server/server/persistence-architecture/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_persistence-architecture_index",
+      "source": "nxdoc\\810\\persistence-architecture\\index.html"
+    },
+    {
+      "path": "server/server/ports-usage-and-firewall-considerations/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_ports-usage-and-firewall-considerations_index",
+      "source": "nxdoc\\810\\ports-usage-and-firewall-considerations\\index.html"
+    },
+    {
+      "path": "server/server/postgresql/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_postgresql_index",
+      "source": "nxdoc\\810\\postgresql\\index.html"
+    },
+    {
+      "path": "server/server/preview/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_preview_index",
+      "source": "nxdoc\\810\\preview\\index.html"
+    },
+    {
+      "path": "server/server/publisher/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_publisher_index",
+      "source": "nxdoc\\810\\publisher\\index.html"
+    },
+    {
+      "path": "server/server/purging-audit-logs-nxp_logs/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_purging-audit-logs-nxp_logs_index",
+      "source": "nxdoc\\810\\purging-audit-logs-nxp_logs\\index.html"
+    },
+    {
+      "path": "server/server/query-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_query-endpoint_index",
+      "source": "nxdoc\\810\\query-endpoint\\index.html"
+    },
+    {
+      "path": "server/server/query-models-and-result-providers-migration-to-content-views-and-page-providers/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_query-models-and-result-providers-migration-to-content-views-and-page-providers_index",
+      "source": "nxdoc\\810\\query-models-and-result-providers-migration-to-content-views-and-page-providers\\index.html"
+    },
+    {
+      "path": "server/server/quick-search/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_quick-search_index",
+      "source": "nxdoc\\810\\quick-search\\index.html"
+    },
+    {
+      "path": "server/server/read-acls/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_read-acls_index",
+      "source": "nxdoc\\810\\read-acls\\index.html"
+    },
+    {
+      "path": "server/server/redis-configuration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_redis-configuration_index",
+      "source": "nxdoc\\810\\redis-configuration\\index.html"
+    },
+    {
+      "path": "server/server/registering-your-nuxeo-instance/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_registering-your-nuxeo-instance_index",
+      "source": "nxdoc\\810\\registering-your-nuxeo-instance\\index.html"
+    },
+    {
+      "path": "server/server/remote-monitoring-through-a-ssh-tunnel/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_remote-monitoring-through-a-ssh-tunnel_index",
+      "source": "nxdoc\\810\\remote-monitoring-through-a-ssh-tunnel\\index.html"
+    },
+    {
+      "path": "server/server/remote-monitoring-through-https/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_remote-monitoring-through-https_index",
+      "source": "nxdoc\\810\\remote-monitoring-through-https\\index.html"
+    },
+    {
+      "path": "server/server/renditions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_renditions_index",
+      "source": "nxdoc\\810\\renditions\\index.html"
+    },
+    {
+      "path": "server/server/reporting-problems/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_reporting-problems_index",
+      "source": "nxdoc\\810\\reporting-problems\\index.html"
+    },
+    {
+      "path": "server/server/repository-concepts/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_repository-concepts_index",
+      "source": "nxdoc\\810\\repository-concepts\\index.html"
+    },
+    {
+      "path": "server/server/repository-configuration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_repository-configuration_index",
+      "source": "nxdoc\\810\\repository-configuration\\index.html"
+    },
+    {
+      "path": "server/server/request-authentication/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_request-authentication_index",
+      "source": "nxdoc\\810\\request-authentication\\index.html"
+    },
+    {
+      "path": "server/server/rest-api-endpoints/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_rest-api-endpoints_index",
+      "source": "nxdoc\\810\\rest-api-endpoints\\index.html"
+    },
+    {
+      "path": "server/server/rest-api-entity-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_rest-api-entity-types_index",
+      "source": "nxdoc\\810\\rest-api-entity-types\\index.html"
+    },
+    {
+      "path": "server/server/rest-api-howtos/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_rest-api-howtos_index",
+      "source": "nxdoc\\810\\rest-api-howtos\\index.html"
+    },
+    {
+      "path": "server/server/rest-api-web-adapters/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_rest-api-web-adapters_index",
+      "source": "nxdoc\\810\\rest-api-web-adapters\\index.html"
+    },
+    {
+      "path": "server/server/rest-api/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_rest-api_index",
+      "source": "nxdoc\\810\\rest-api\\index.html"
+    },
+    {
+      "path": "server/server/returning-a-custom-result-with-automation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_returning-a-custom-result-with-automation_index",
+      "source": "nxdoc\\810\\returning-a-custom-result-with-automation\\index.html"
+    },
+    {
+      "path": "server/server/running-multiple-server-instances-in-windows/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_running-multiple-server-instances-in-windows_index",
+      "source": "nxdoc\\810\\running-multiple-server-instances-in-windows\\index.html"
+    },
+    {
+      "path": "server/server/runtime-and-component-model/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_runtime-and-component-model_index",
+      "source": "nxdoc\\810\\runtime-and-component-model\\index.html"
+    },
+    {
+      "path": "server/server/runtime-instantiation-and-execution-logic/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_runtime-instantiation-and-execution-logic_index",
+      "source": "nxdoc\\810\\runtime-instantiation-and-execution-logic\\index.html"
+    },
+    {
+      "path": "server/server/saml-20-authentication/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_saml-20-authentication_index",
+      "source": "nxdoc\\810\\saml-20-authentication\\index.html"
+    },
+    {
+      "path": "server/server/scheduling-periodic-events/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_scheduling-periodic-events_index",
+      "source": "nxdoc\\810\\scheduling-periodic-events\\index.html"
+    },
+    {
+      "path": "server/server/schema-fields/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_schema-fields_index",
+      "source": "nxdoc\\810\\schema-fields\\index.html"
+    },
+    {
+      "path": "server/server/search-endpoints/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_search-endpoints_index",
+      "source": "nxdoc\\810\\search-endpoints\\index.html"
+    },
+    {
+      "path": "server/server/security-policy-service/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_security-policy-service_index",
+      "source": "nxdoc\\810\\security-policy-service\\index.html"
+    },
+    {
+      "path": "server/server/security-recommendations/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_security-recommendations_index",
+      "source": "nxdoc\\810\\security-recommendations\\index.html"
+    },
+    {
+      "path": "server/server/security/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_security_index",
+      "source": "nxdoc\\810\\security\\index.html"
+    },
+    {
+      "path": "server/server/sensitive-configuration-data-encryption/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_sensitive-configuration-data-encryption_index",
+      "source": "nxdoc\\810\\sensitive-configuration-data-encryption\\index.html"
+    },
+    {
+      "path": "server/server/server-start-and-stop/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_server-start-and-stop_index",
+      "source": "nxdoc\\810\\server-start-and-stop\\index.html"
+    },
+    {
+      "path": "server/server/session-and-transaction-management/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_session-and-transaction-management_index",
+      "source": "nxdoc\\810\\session-and-transaction-management\\index.html"
+    },
+    {
+      "path": "server/server/set-up-email-notification/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_set-up-email-notification_index",
+      "source": "nxdoc\\810\\set-up-email-notification\\index.html"
+    },
+    {
+      "path": "server/server/setting-up-a-ha-configuration-using-the-nuxeo-platform-and-postgresql/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_setting-up-a-ha-configuration-using-the-nuxeo-platform-and-postgresql_index",
+      "source": "nxdoc\\810\\setting-up-a-ha-configuration-using-the-nuxeo-platform-and-postgresql\\index.html"
+    },
+    {
+      "path": "server/server/setup-best-practices/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_setup-best-practices_index",
+      "source": "nxdoc\\810\\setup-best-practices\\index.html"
+    },
+    {
+      "path": "server/server/shell-commands/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_shell-commands_index",
+      "source": "nxdoc\\810\\shell-commands\\index.html"
+    },
+    {
+      "path": "server/server/shell-documentation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_shell-documentation_index",
+      "source": "nxdoc\\810\\shell-documentation\\index.html"
+    },
+    {
+      "path": "server/server/shell-features/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_shell-features_index",
+      "source": "nxdoc\\810\\shell-features\\index.html"
+    },
+    {
+      "path": "server/server/shell-namespaces/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_shell-namespaces_index",
+      "source": "nxdoc\\810\\shell-namespaces\\index.html"
+    },
+    {
+      "path": "server/server/shibboleth-authentication/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_shibboleth-authentication_index",
+      "source": "nxdoc\\810\\shibboleth-authentication\\index.html"
+    },
+    {
+      "path": "server/server/special-http-headers/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_special-http-headers_index",
+      "source": "nxdoc\\810\\special-http-headers\\index.html"
+    },
+    {
+      "path": "server/server/standard-action-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_standard-action-types_index",
+      "source": "nxdoc\\810\\standard-action-types\\index.html"
+    },
+    {
+      "path": "server/server/standard-layout-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_standard-layout-types_index",
+      "source": "nxdoc\\810\\standard-layout-types\\index.html"
+    },
+    {
+      "path": "server/server/standard-widget-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_standard-widget-types_index",
+      "source": "nxdoc\\810\\standard-widget-types\\index.html"
+    },
+    {
+      "path": "server/server/suggestion-widget-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_suggestion-widget-types_index",
+      "source": "nxdoc\\810\\suggestion-widget-types\\index.html"
+    },
+    {
+      "path": "server/server/summary-widget-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_summary-widget-types_index",
+      "source": "nxdoc\\810\\summary-widget-types\\index.html"
+    },
+    {
+      "path": "server/server/tab-designer-widget-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_tab-designer-widget-types_index",
+      "source": "nxdoc\\810\\tab-designer-widget-types\\index.html"
+    },
+    {
+      "path": "server/server/tagging/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_tagging_index",
+      "source": "nxdoc\\810\\tagging\\index.html"
+    },
+    {
+      "path": "server/server/testing-json-data/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_testing-json-data_index",
+      "source": "nxdoc\\810\\testing-json-data\\index.html"
+    },
+    {
+      "path": "server/server/theme-how-to-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_theme-how-to-index_index",
+      "source": "nxdoc\\810\\theme-how-to-index\\index.html"
+    },
+    {
+      "path": "server/server/theme/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_theme_index",
+      "source": "nxdoc\\810\\theme\\index.html"
+    },
+    {
+      "path": "server/server/thumbnail/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_thumbnail_index",
+      "source": "nxdoc\\810\\thumbnail\\index.html"
+    },
+    {
+      "path": "server/server/transactions-and-connections/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_transactions-and-connections_index",
+      "source": "nxdoc\\810\\transactions-and-connections\\index.html"
+    },
+    {
+      "path": "server/server/transient-store/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_transient-store_index",
+      "source": "nxdoc\\810\\transient-store\\index.html"
+    },
+    {
+      "path": "server/server/trust-store-and-key-store-configuration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_trust-store-and-key-store-configuration_index",
+      "source": "nxdoc\\810\\trust-store-and-key-store-configuration\\index.html"
+    },
+    {
+      "path": "server/server/understanding-bundles-deployment/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_understanding-bundles-deployment_index",
+      "source": "nxdoc\\810\\understanding-bundles-deployment\\index.html"
+    },
+    {
+      "path": "server/server/upgrade-from-512-to-513/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_upgrade-from-512-to-513_index",
+      "source": "nxdoc\\810\\upgrade-from-512-to-513\\index.html"
+    },
+    {
+      "path": "server/server/upgrade-from-516-with-jcr-postgresql-to-520/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_upgrade-from-516-with-jcr-postgresql-to-520_index",
+      "source": "nxdoc\\810\\upgrade-from-516-with-jcr-postgresql-to-520\\index.html"
+    },
+    {
+      "path": "server/server/upgrade-from-530-to-531/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_upgrade-from-530-to-531_index",
+      "source": "nxdoc\\810\\upgrade-from-530-to-531\\index.html"
+    },
+    {
+      "path": "server/server/upgrade-from-531-to-532/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_upgrade-from-531-to-532_index",
+      "source": "nxdoc\\810\\upgrade-from-531-to-532\\index.html"
+    },
+    {
+      "path": "server/server/upgrade-from-531-with-mysql-to-532/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_upgrade-from-531-with-mysql-to-532_index",
+      "source": "nxdoc\\810\\upgrade-from-531-with-mysql-to-532\\index.html"
+    },
+    {
+      "path": "server/server/upgrade-from-532-to-540/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_upgrade-from-532-to-540_index",
+      "source": "nxdoc\\810\\upgrade-from-532-to-540\\index.html"
+    },
+    {
+      "path": "server/server/upgrade-from-541-to-542-with-oracle/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_upgrade-from-541-to-542-with-oracle_index",
+      "source": "nxdoc\\810\\upgrade-from-541-to-542-with-oracle\\index.html"
+    },
+    {
+      "path": "server/server/upgrade-from-542-to-55/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_upgrade-from-542-to-55_index",
+      "source": "nxdoc\\810\\upgrade-from-542-to-55\\index.html"
+    },
+    {
+      "path": "server/server/upgrade-from-55-to-56/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_upgrade-from-55-to-56_index",
+      "source": "nxdoc\\810\\upgrade-from-55-to-56\\index.html"
+    },
+    {
+      "path": "server/server/upgrade-from-56-to-58/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_upgrade-from-56-to-58_index",
+      "source": "nxdoc\\810\\upgrade-from-56-to-58\\index.html"
+    },
+    {
+      "path": "server/server/upgrade-from-58-to-60/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_upgrade-from-58-to-60_index",
+      "source": "nxdoc\\810\\upgrade-from-58-to-60\\index.html"
+    },
+    {
+      "path": "server/server/upgrade-from-60-to-lts-2015/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_upgrade-from-60-to-lts-2015_index",
+      "source": "nxdoc\\810\\upgrade-from-60-to-lts-2015\\index.html"
+    },
+    {
+      "path": "server/server/upgrade-from-lts-2015-following-fast-tracks/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_upgrade-from-lts-2015-following-fast-tracks_index",
+      "source": "nxdoc\\810\\upgrade-from-lts-2015-following-fast-tracks\\index.html"
+    },
+    {
+      "path": "server/server/upgrade-from-lts-2015-to-lts-2016/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_upgrade-from-lts-2015-to-lts-2016_index",
+      "source": "nxdoc\\810\\upgrade-from-lts-2015-to-lts-2016\\index.html"
+    },
+    {
+      "path": "server/server/upgrade-to-54-and-jboss-5/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_upgrade-to-54-and-jboss-5_index",
+      "source": "nxdoc\\810\\upgrade-to-54-and-jboss-5\\index.html"
+    },
+    {
+      "path": "server/server/upgrade-to-jsf2/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_upgrade-to-jsf2_index",
+      "source": "nxdoc\\810\\upgrade-to-jsf2\\index.html"
+    },
+    {
+      "path": "server/server/upgrading-the-nuxeo-platform/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_upgrading-the-nuxeo-platform_index",
+      "source": "nxdoc\\810\\upgrading-the-nuxeo-platform\\index.html"
+    },
+    {
+      "path": "server/server/urls-for-files/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_urls-for-files_index",
+      "source": "nxdoc\\810\\urls-for-files\\index.html"
+    },
+    {
+      "path": "server/server/use-of-mvel-in-automation-chains/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_use-of-mvel-in-automation-chains_index",
+      "source": "nxdoc\\810\\use-of-mvel-in-automation-chains\\index.html"
+    },
+    {
+      "path": "server/server/useful-definitions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_useful-definitions_index",
+      "source": "nxdoc\\810\\useful-definitions\\index.html"
+    },
+    {
+      "path": "server/server/using-a-ldap-directory/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_using-a-ldap-directory_index",
+      "source": "nxdoc\\810\\using-a-ldap-directory\\index.html"
+    },
+    {
+      "path": "server/server/using-anonymous-authentication/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_using-anonymous-authentication_index",
+      "source": "nxdoc\\810\\using-anonymous-authentication\\index.html"
+    },
+    {
+      "path": "server/server/using-basic-http-authentication/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_using-basic-http-authentication_index",
+      "source": "nxdoc\\810\\using-basic-http-authentication\\index.html"
+    },
+    {
+      "path": "server/server/using-cas2-authentication/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_using-cas2-authentication_index",
+      "source": "nxdoc\\810\\using-cas2-authentication\\index.html"
+    },
+    {
+      "path": "server/server/using-cmisql-from-java/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_using-cmisql-from-java_index",
+      "source": "nxdoc\\810\\using-cmisql-from-java\\index.html"
+    },
+    {
+      "path": "server/server/using-form-based-authentication/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_using-form-based-authentication_index",
+      "source": "nxdoc\\810\\using-form-based-authentication\\index.html"
+    },
+    {
+      "path": "server/server/using-freemarker-template-language-ftl/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_using-freemarker-template-language-ftl_index",
+      "source": "nxdoc\\810\\using-freemarker-template-language-ftl\\index.html"
+    },
+    {
+      "path": "server/server/using-generic-sso-authentication/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_using-generic-sso-authentication_index",
+      "source": "nxdoc\\810\\using-generic-sso-authentication\\index.html"
+    },
+    {
+      "path": "server/server/using-oauth2/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_using-oauth2_index",
+      "source": "nxdoc\\810\\using-oauth2\\index.html"
+    },
+    {
+      "path": "server/server/using-openid-oauth2-in-login-screen/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_using-openid-oauth2-in-login-screen_index",
+      "source": "nxdoc\\810\\using-openid-oauth2-in-login-screen\\index.html"
+    },
+    {
+      "path": "server/server/using-sso-portals/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_using-sso-portals_index",
+      "source": "nxdoc\\810\\using-sso-portals\\index.html"
+    },
+    {
+      "path": "server/server/using-the-java-api-server-side/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_using-the-java-api-server-side_index",
+      "source": "nxdoc\\810\\using-the-java-api-server-side\\index.html"
+    },
+    {
+      "path": "server/server/variables-available-in-the-automation-context/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_variables-available-in-the-automation-context_index",
+      "source": "nxdoc\\810\\variables-available-in-the-automation-context\\index.html"
+    },
+    {
+      "path": "server/server/vcs-tables/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_vcs-tables_index",
+      "source": "nxdoc\\810\\vcs-tables\\index.html"
+    },
+    {
+      "path": "server/server/vcs/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_vcs_index",
+      "source": "nxdoc\\810\\vcs\\index.html"
+    },
+    {
+      "path": "server/server/versioning/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_versioning_index",
+      "source": "nxdoc\\810\\versioning\\index.html"
+    },
+    {
+      "path": "server/server/web-object-model/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_web-object-model_index",
+      "source": "nxdoc\\810\\web-object-model\\index.html"
+    },
+    {
+      "path": "server/server/webdav/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_webdav_index",
+      "source": "nxdoc\\810\\webdav\\index.html"
+    },
+    {
+      "path": "server/server/webengine-jax-rs/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_webengine-jax-rs_index",
+      "source": "nxdoc\\810\\webengine-jax-rs\\index.html"
+    },
+    {
+      "path": "server/server/webengine-tutorials/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_webengine-tutorials_index",
+      "source": "nxdoc\\810\\webengine-tutorials\\index.html"
+    },
+    {
+      "path": "server/server/widget-definitions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_widget-definitions_index",
+      "source": "nxdoc\\810\\widget-definitions\\index.html"
+    },
+    {
+      "path": "server/server/work-and-workmanager/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_work-and-workmanager_index",
+      "source": "nxdoc\\810\\work-and-workmanager\\index.html"
+    },
+    {
+      "path": "server/server/workflow-apis/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_workflow-apis_index",
+      "source": "nxdoc\\810\\workflow-apis\\index.html"
+    },
+    {
+      "path": "server/server/workflow-audit-log/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_workflow-audit-log_index",
+      "source": "nxdoc\\810\\workflow-audit-log\\index.html"
+    },
+    {
+      "path": "server/server/workflow-engine-faq/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_workflow-engine-faq_index",
+      "source": "nxdoc\\810\\workflow-engine-faq\\index.html"
+    },
+    {
+      "path": "server/server/workflow-how-to-index/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_workflow-how-to-index_index",
+      "source": "nxdoc\\810\\workflow-how-to-index\\index.html"
+    },
+    {
+      "path": "server/server/workflow-instance-properties/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_workflow-instance-properties_index",
+      "source": "nxdoc\\810\\workflow-instance-properties\\index.html"
+    },
+    {
+      "path": "server/server/workflow-models-packaging/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_workflow-models-packaging_index",
+      "source": "nxdoc\\810\\workflow-models-packaging\\index.html"
+    },
+    {
+      "path": "server/server/workflow-naming-conventions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_workflow-naming-conventions_index",
+      "source": "nxdoc\\810\\workflow-naming-conventions\\index.html"
+    },
+    {
+      "path": "server/server/workflow-node-properties/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_workflow-node-properties_index",
+      "source": "nxdoc\\810\\workflow-node-properties\\index.html"
+    },
+    {
+      "path": "server/server/workflow-task-endpoints/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_workflow-task-endpoints_index",
+      "source": "nxdoc\\810\\workflow-task-endpoints\\index.html"
+    },
+    {
+      "path": "server/server/workflow/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_workflow_index",
+      "source": "nxdoc\\810\\workflow\\index.html"
+    },
+    {
+      "path": "server/server/working-with-documents/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_working-with-documents_index",
+      "source": "nxdoc\\810\\working-with-documents\\index.html"
+    },
+    {
+      "path": "server/server/writing-a-bundle-manifest/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_writing-a-bundle-manifest_index",
+      "source": "nxdoc\\810\\writing-a-bundle-manifest\\index.html"
+    },
+    {
+      "path": "tools-for-the-nuxeo-platform/discover-nuxeo-cli-by-example/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_discover-nuxeo-cli-by-example_index",
+      "source": "nxdoc\\810\\discover-nuxeo-cli-by-example\\index.html"
+    },
+    {
+      "path": "tools-for-the-nuxeo-platform/nuxeo-cli/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-cli_index",
+      "source": "nxdoc\\810\\nuxeo-cli\\index.html"
+    },
+    {
+      "path": "tools-for-the-nuxeo-platform/nuxeo-dev-tools-extension/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-dev-tools-extension_index",
+      "source": "nxdoc\\810\\nuxeo-dev-tools-extension\\index.html"
+    },
+    {
+      "path": "tools-for-the-nuxeo-platform/tools-for-the-nuxeo-platform/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-tools_index",
+      "source": "nxdoc\\810\\nuxeo-tools\\index.html"
+    },
+    {
+      "path": "user-documentation/adding-features/digital-signature/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_digital-signature_index",
+      "source": "userdoc\\810\\digital-signature\\index.html"
+    },
+    {
+      "path": "user-documentation/adding-features/easyshare/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_easyshare_index",
+      "source": "userdoc\\810\\easyshare\\index.html"
+    },
+    {
+      "path": "user-documentation/adding-features/forums/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_forums_index",
+      "source": "userdoc\\810\\forums\\index.html"
+    },
+    {
+      "path": "user-documentation/adding-features/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_adding-features_index",
+      "source": "userdoc\\810\\adding-features\\index.html"
+    },
+    {
+      "path": "user-documentation/adding-features/managing-topics/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_managing-topics_index",
+      "source": "userdoc\\810\\managing-topics\\index.html"
+    },
+    {
+      "path": "user-documentation/adding-features/nuxeo-agenda/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_nuxeo-agenda_index",
+      "source": "userdoc\\810\\nuxeo-agenda\\index.html"
+    },
+    {
+      "path": "user-documentation/adding-features/nuxeo-diff/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_nuxeo-diff_index",
+      "source": "userdoc\\810\\nuxeo-diff\\index.html"
+    },
+    {
+      "path": "user-documentation/adding-features/nuxeo-drive-mobile-edition/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_nuxeo-drive-mobile-edition_index",
+      "source": "userdoc\\810\\nuxeo-drive-mobile-edition\\index.html"
+    },
+    {
+      "path": "user-documentation/adding-features/nuxeo-groups-and-rights-audit/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_nuxeo-groups-and-rights-audit_index",
+      "source": "userdoc\\810\\nuxeo-groups-and-rights-audit\\index.html"
+    },
+    {
+      "path": "user-documentation/adding-features/nuxeo-imap-connector/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_nuxeo-imap-connector_index",
+      "source": "userdoc\\810\\nuxeo-imap-connector\\index.html"
+    },
+    {
+      "path": "user-documentation/adding-features/nuxeo-jenkins-report/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_nuxeo-jenkins-report_index",
+      "source": "userdoc\\810\\nuxeo-jenkins-report\\index.html"
+    },
+    {
+      "path": "user-documentation/adding-features/nuxeo-multi-tenant/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_nuxeo-multi-tenant_index",
+      "source": "userdoc\\810\\nuxeo-multi-tenant\\index.html"
+    },
+    {
+      "path": "user-documentation/adding-features/participating-to-a-topic/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_participating-to-a-topic_index",
+      "source": "userdoc\\810\\participating-to-a-topic\\index.html"
+    },
+    {
+      "path": "user-documentation/adding-features/smart-search/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_smart-search_index",
+      "source": "userdoc\\810\\smart-search\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/abandoning-a-workflow/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_abandoning-a-workflow_index",
+      "source": "userdoc\\810\\abandoning-a-workflow\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/attachments-pages/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_attachments_index",
+      "source": "userdoc\\810\\attachments\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/browsing-content/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_browsing-content_index",
+      "source": "userdoc\\810\\browsing-content\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/case-management-with-the-nuxeo-platform/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_case-management-with-the-nuxeo-platform_index",
+      "source": "userdoc\\810\\case-management-with-the-nuxeo-platform\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/collaborative-features/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_collaborative-features_index",
+      "source": "userdoc\\810\\collaborative-features\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/collections/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_collections_index",
+      "source": "userdoc\\810\\collections\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/creating-content/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_creating-content_index",
+      "source": "userdoc\\810\\creating-content\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/default-search/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_default-search_index",
+      "source": "userdoc\\810\\default-search\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/delegating-a-task/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_delegating-a-task_index",
+      "source": "userdoc\\810\\delegating-a-task\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/deleting-content/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_deleting-content_index",
+      "source": "userdoc\\810\\deleting-content\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/digital-asset-management-with-the-nuxeo-platform/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_digital-asset-management-with-the-nuxeo-platform_index",
+      "source": "userdoc\\810\\digital-asset-management-with-the-nuxeo-platform\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/document-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_document-types_index",
+      "source": "userdoc\\810\\document-types\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/editing-content/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_editing-content_index",
+      "source": "userdoc\\810\\editing-content\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/exporting-documents/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_exporting-documents_index",
+      "source": "userdoc\\810\\exporting-documents\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/how-to-add-new-relation-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_how-to-add-new-relation-types_index",
+      "source": "userdoc\\810\\how-to-add-new-relation-types\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_jsf-ui_index",
+      "source": "userdoc\\810\\jsf-ui\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/local-configuration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_local-configuration_index",
+      "source": "userdoc\\810\\local-configuration\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/managing-permissions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_managing-permissions_index",
+      "source": "userdoc\\810\\managing-permissions\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/managing-users-and-groups/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_managing-users-and-groups_index",
+      "source": "userdoc\\810\\managing-users-and-groups\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/managing-vocabularies/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_managing-vocabularies_index",
+      "source": "userdoc\\810\\managing-vocabularies\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/managing-your-nuxeo-application/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_managing-your-nuxeo-application_index",
+      "source": "userdoc\\810\\managing-your-nuxeo-application\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/nuxeo-platform-concepts/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_nuxeo-platform-concepts_index",
+      "source": "userdoc\\810\\nuxeo-platform-concepts\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/parallel-document-workflow/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_parallel-document-workflow_index",
+      "source": "userdoc\\810\\parallel-document-workflow\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/preview/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_preview_index",
+      "source": "userdoc\\810\\preview\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/publishing-content/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_publishing-content_index",
+      "source": "userdoc\\810\\publishing-content\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/quick-search/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_quick-search_index",
+      "source": "userdoc\\810\\quick-search\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/reassigning-a-task/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_reassigning-a-task_index",
+      "source": "userdoc\\810\\reassigning-a-task\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/saved-searches/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_saved-searches_index",
+      "source": "userdoc\\810\\saved-searches\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/searching-the-nuxeo-platform/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_searching-the-nuxeo-platform_index",
+      "source": "userdoc\\810\\searching-the-nuxeo-platform\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/serial-document-workflow/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_serial-document-workflow_index",
+      "source": "userdoc\\810\\serial-document-workflow\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/tags/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_tags_index",
+      "source": "userdoc\\810\\tags\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/traceability/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_traceability_index",
+      "source": "userdoc\\810\\traceability\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/user-home/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_user-home_index",
+      "source": "userdoc\\810\\user-home\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/user-preferences/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_user-preferences_index",
+      "source": "userdoc\\810\\user-preferences\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/using-workspace-templates/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_using-workspace-templates_index",
+      "source": "userdoc\\810\\using-workspace-templates\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/workflows/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_workflows_index",
+      "source": "userdoc\\810\\workflows\\index.html"
+    },
+    {
+      "path": "user-documentation/jsf-ui/working-with-webdav/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_working-with-webdav_index",
+      "source": "userdoc\\810\\working-with-webdav\\index.html"
+    },
+    {
+      "path": "user-documentation/user-documentation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_index",
+      "source": "userdoc\\810\\index.html"
+    },
+    {
+      "path": "user-documentation/web-ui/administration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_administration_index",
+      "source": "userdoc\\810\\administration\\index.html"
+    },
+    {
+      "path": "user-documentation/web-ui/browse/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_browse_index",
+      "source": "userdoc\\810\\browse\\index.html"
+    },
+    {
+      "path": "user-documentation/web-ui/collections-web-ui/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_collections-web-ui_index",
+      "source": "userdoc\\810\\collections-web-ui\\index.html"
+    },
+    {
+      "path": "user-documentation/web-ui/document-types-in-web-ui/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_document-types-in-web-ui_index",
+      "source": "userdoc\\810\\document-types-in-web-ui\\index.html"
+    },
+    {
+      "path": "user-documentation/web-ui/favorites/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_favorites_index",
+      "source": "userdoc\\810\\favorites\\index.html"
+    },
+    {
+      "path": "user-documentation/web-ui/history/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_history_index",
+      "source": "userdoc\\810\\history\\index.html"
+    },
+    {
+      "path": "user-documentation/web-ui/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_web-ui_index",
+      "source": "userdoc\\810\\web-ui\\index.html"
+    },
+    {
+      "path": "user-documentation/web-ui/permissions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_permissions_index",
+      "source": "userdoc\\810\\permissions\\index.html"
+    },
+    {
+      "path": "user-documentation/web-ui/personal-space/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_personal-space_index",
+      "source": "userdoc\\810\\personal-space\\index.html"
+    },
+    {
+      "path": "user-documentation/web-ui/search/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_search_index",
+      "source": "userdoc\\810\\search\\index.html"
+    },
+    {
+      "path": "user-documentation/web-ui/task/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_task_index",
+      "source": "userdoc\\810\\task\\index.html"
+    },
+    {
+      "path": "user-documentation/web-ui/user-settings/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_userdoc_810_user-settings_index",
+      "source": "userdoc\\810\\user-settings\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/how-to-create-and-reuse-custom-element/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-create-and-reuse-custom-element_index",
+      "source": "nxdoc\\810\\how-to-create-and-reuse-custom-element\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/how-to-insert-user-action/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-insert-user-action_index",
+      "source": "nxdoc\\810\\how-to-insert-user-action\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/how-to-new-tab/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_how-to-new-tab_index",
+      "source": "nxdoc\\810\\how-to-new-tab\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_web-ui_index",
+      "source": "nxdoc\\810\\web-ui\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/nuxeo-elements-tutorial/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-elements-tutorial_index",
+      "source": "nxdoc\\810\\nuxeo-elements-tutorial\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/nuxeo-elements/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_nuxeo-elements_index",
+      "source": "nxdoc\\810\\nuxeo-elements\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/polymer-guide/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_polymer-guide_index",
+      "source": "nxdoc\\810\\polymer-guide\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/quality-assurance/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_quality-assurance_index",
+      "source": "nxdoc\\810\\quality-assurance\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/web-ui-customization-tutorial/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_web-ui-customization-tutorial_index",
+      "source": "nxdoc\\810\\web-ui-customization-tutorial\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/web-ui-dashboard/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_web-ui-dashboard_index",
+      "source": "nxdoc\\810\\web-ui-dashboard\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/web-ui-deployment/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_web-ui-deployment_index",
+      "source": "nxdoc\\810\\web-ui-deployment\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/web-ui-document-layouts/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_web-ui-document-layouts_index",
+      "source": "nxdoc\\810\\web-ui-document-layouts\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/web-ui-layouts/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_web-ui-layouts_index",
+      "source": "nxdoc\\810\\web-ui-layouts\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/web-ui-managing-translations/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_web-ui-managing-translations_index",
+      "source": "nxdoc\\810\\web-ui-managing-translations\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/web-ui-routing/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_web-ui-routing_index",
+      "source": "nxdoc\\810\\web-ui-routing\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/web-ui-search/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_web-ui-search_index",
+      "source": "nxdoc\\810\\web-ui-search\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/web-ui-slots/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_web-ui-slots_index",
+      "source": "nxdoc\\810\\web-ui-slots\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/web-ui-theme-customization/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_web-ui-theme-customization_index",
+      "source": "nxdoc\\810\\web-ui-theme-customization\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/web-ui-tutorials/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_web-ui-tutorials_index",
+      "source": "nxdoc\\810\\web-ui-tutorials\\index.html"
+    },
+    {
+      "path": "web-ui/web-ui/web-ui-workflow-tasks/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_web-ui-workflow-tasks_index",
+      "source": "nxdoc\\810\\web-ui-workflow-tasks\\index.html"
+    }
+  ]
+}

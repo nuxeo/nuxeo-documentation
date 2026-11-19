@@ -1,0 +1,21 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "how-to-add-a-new-virtual-navigation-entry/index.md"
+      - filepath: "how-to-disable-by-coverage-and-by-subjects-virtual-navigations/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Nuxeo Virtual Navigation"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Addons"
+  - key: "vrm_release"
+    value: "LTS 2019"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ArchiveStatus"
+    value: "Archived"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_1010_nuxeo-virtual-navigation_index"

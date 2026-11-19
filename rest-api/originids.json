@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "product": "REST API",
+  "product-id": "rest-api",
+  "documents": [
+    {
+      "path": "1/acls-entity-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_acls-entity-type_index",
+      "source": "rest-api\\1\\acls-entity-type\\index.html"
+    },
+    {
+      "path": "1/advanced/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_advanced_index",
+      "source": "rest-api\\1\\advanced\\index.html"
+    },
+    {
+      "path": "1/audit-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_audit-endpoint_index",
+      "source": "rest-api\\1\\audit-endpoint\\index.html"
+    },
+    {
+      "path": "1/authentication/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_authentication_index",
+      "source": "rest-api\\1\\authentication\\index.html"
+    },
+    {
+      "path": "1/automation-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_automation-endpoint_index",
+      "source": "rest-api\\1\\automation-endpoint\\index.html"
+    },
+    {
+      "path": "1/binaries-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_binaries-endpoint_index",
+      "source": "rest-api\\1\\binaries-endpoint\\index.html"
+    },
+    {
+      "path": "1/blobs-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_blobs-endpoint_index",
+      "source": "rest-api\\1\\blobs-endpoint\\index.html"
+    },
+    {
+      "path": "1/bulk-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_bulk-endpoint_index",
+      "source": "rest-api\\1\\bulk-endpoint\\index.html"
+    },
+    {
+      "path": "1/bulk-status-entity-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_bulk-status-entity-type_index",
+      "source": "rest-api\\1\\bulk-status-entity-type\\index.html"
+    },
+    {
+      "path": "1/capabilities-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_capabilities-endpoint_index",
+      "source": "rest-api\\1\\capabilities-endpoint\\index.html"
+    },
+    {
+      "path": "1/configuration-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_configuration-endpoint_index",
+      "source": "rest-api\\1\\configuration-endpoint\\index.html"
+    },
+    {
+      "path": "1/connect-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_connect-endpoint_index",
+      "source": "rest-api\\1\\connect-endpoint\\index.html"
+    },
+    {
+      "path": "1/data-model-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_data-model-endpoint_index",
+      "source": "rest-api\\1\\data-model-endpoint\\index.html"
+    },
+    {
+      "path": "1/directory-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_directory-endpoint_index",
+      "source": "rest-api\\1\\directory-endpoint\\index.html"
+    },
+    {
+      "path": "1/directory-entity-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_directory-entity-type_index",
+      "source": "rest-api\\1\\directory-entity-type\\index.html"
+    },
+    {
+      "path": "1/directory-entry-entity-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_directory-entry-entity-type_index",
+      "source": "rest-api\\1\\directory-entry-entity-type\\index.html"
+    },
+    {
+      "path": "1/directory-entry-fetch-properties/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_directory-entry-fetch-properties_index",
+      "source": "rest-api\\1\\directory-entry-fetch-properties\\index.html"
+    },
+    {
+      "path": "1/directory-entry-translated-properties/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_directory-entry-translated-properties_index",
+      "source": "rest-api\\1\\directory-entry-translated-properties\\index.html"
+    },
+    {
+      "path": "1/distribution-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_distribution-endpoint_index",
+      "source": "rest-api\\1\\distribution-endpoint\\index.html"
+    },
+    {
+      "path": "1/document-enrichers/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_document-enrichers_index",
+      "source": "rest-api\\1\\document-enrichers\\index.html"
+    },
+    {
+      "path": "1/document-entity-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_document-entity-type_index",
+      "source": "rest-api\\1\\document-entity-type\\index.html"
+    },
+    {
+      "path": "1/document-fetch-properties/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_document-fetch-properties_index",
+      "source": "rest-api\\1\\document-fetch-properties\\index.html"
+    },
+    {
+      "path": "1/document-id-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_document-id-endpoint_index",
+      "source": "rest-api\\1\\document-id-endpoint\\index.html"
+    },
+    {
+      "path": "1/document-path-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_document-path-endpoint_index",
+      "source": "rest-api\\1\\document-path-endpoint\\index.html"
+    },
+    {
+      "path": "1/elasticsearch-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_elasticsearch-endpoint_index",
+      "source": "rest-api\\1\\elasticsearch-endpoint\\index.html"
+    },
+    {
+      "path": "1/endpoints/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_endpoints_index",
+      "source": "rest-api\\1\\endpoints\\index.html"
+    },
+    {
+      "path": "1/entity-types/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_entity-types_index",
+      "source": "rest-api\\1\\entity-types\\index.html"
+    },
+    {
+      "path": "1/fulltext-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_fulltext-endpoint_index",
+      "source": "rest-api\\1\\fulltext-endpoint\\index.html"
+    },
+    {
+      "path": "1/group-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_group-endpoint_index",
+      "source": "rest-api\\1\\group-endpoint\\index.html"
+    },
+    {
+      "path": "1/group-entity-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_group-entity-type_index",
+      "source": "rest-api\\1\\group-entity-type\\index.html"
+    },
+    {
+      "path": "1/group-fetch-properties/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_group-fetch-properties_index",
+      "source": "rest-api\\1\\group-fetch-properties\\index.html"
+    },
+    {
+      "path": "1/how-to-contribute-to-the-rest-api/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_how-to-contribute-to-the-rest-api_index",
+      "source": "rest-api\\1\\how-to-contribute-to-the-rest-api\\index.html"
+    },
+    {
+      "path": "1/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_index",
+      "source": "rest-api\\1\\index.html"
+    },
+    {
+      "path": "1/log-entry-entity-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_log-entry-entity-type_index",
+      "source": "rest-api\\1\\log-entry-entity-type\\index.html"
+    },
+    {
+      "path": "1/management-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_management-endpoint_index",
+      "source": "rest-api\\1\\management-endpoint\\index.html"
+    },
+    {
+      "path": "1/migration-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_migration-endpoint_index",
+      "source": "rest-api\\1\\migration-endpoint\\index.html"
+    },
+    {
+      "path": "1/oauth2-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_oauth2-endpoint_index",
+      "source": "rest-api\\1\\oauth2-endpoint\\index.html"
+    },
+    {
+      "path": "1/page-providers-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_page-providers-endpoint_index",
+      "source": "rest-api\\1\\page-providers-endpoint\\index.html"
+    },
+    {
+      "path": "1/pictures-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_pictures-endpoint_index",
+      "source": "rest-api\\1\\pictures-endpoint\\index.html"
+    },
+    {
+      "path": "1/probes-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_probes-endpoint_index",
+      "source": "rest-api\\1\\probes-endpoint\\index.html"
+    },
+    {
+      "path": "1/scheduler-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_scheduler-endpoint_index",
+      "source": "rest-api\\1\\scheduler-endpoint\\index.html"
+    },
+    {
+      "path": "1/search-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_search-endpoint_index",
+      "source": "rest-api\\1\\search-endpoint\\index.html"
+    },
+    {
+      "path": "1/sequencers-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_sequencers-endpoint_index",
+      "source": "rest-api\\1\\sequencers-endpoint\\index.html"
+    },
+    {
+      "path": "1/special-http-headers/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_special-http-headers_index",
+      "source": "rest-api\\1\\special-http-headers\\index.html"
+    },
+    {
+      "path": "1/stream-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_stream-endpoint_index",
+      "source": "rest-api\\1\\stream-endpoint\\index.html"
+    },
+    {
+      "path": "1/task-entity-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_task-entity-type_index",
+      "source": "rest-api\\1\\task-entity-type\\index.html"
+    },
+    {
+      "path": "1/task-fetch-properties/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_task-fetch-properties_index",
+      "source": "rest-api\\1\\task-fetch-properties\\index.html"
+    },
+    {
+      "path": "1/thumbnails-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_thumbnails-endpoint_index",
+      "source": "rest-api\\1\\thumbnails-endpoint\\index.html"
+    },
+    {
+      "path": "1/user-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_user-endpoint_index",
+      "source": "rest-api\\1\\user-endpoint\\index.html"
+    },
+    {
+      "path": "1/user-enrichers/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_user-enrichers_index",
+      "source": "rest-api\\1\\user-enrichers\\index.html"
+    },
+    {
+      "path": "1/user-entity-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_user-entity-type_index",
+      "source": "rest-api\\1\\user-entity-type\\index.html"
+    },
+    {
+      "path": "1/versions-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_versions-endpoint_index",
+      "source": "rest-api\\1\\versions-endpoint\\index.html"
+    },
+    {
+      "path": "1/videos-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_videos-endpoint_index",
+      "source": "rest-api\\1\\videos-endpoint\\index.html"
+    },
+    {
+      "path": "1/workflow-entity-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_workflow-entity-type_index",
+      "source": "rest-api\\1\\workflow-entity-type\\index.html"
+    },
+    {
+      "path": "1/workflow-fetch-properties/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_workflow-fetch-properties_index",
+      "source": "rest-api\\1\\workflow-fetch-properties\\index.html"
+    },
+    {
+      "path": "1/workflows-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_workflows-endpoint_index",
+      "source": "rest-api\\1\\workflows-endpoint\\index.html"
+    },
+    {
+      "path": "1/workmanager-endpoint/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_rest-api_1_workmanager-endpoint_index",
+      "source": "rest-api\\1\\workmanager-endpoint\\index.html"
+    }
+  ]
+}

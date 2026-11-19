@@ -1,0 +1,34 @@
+---
+"ft:title": "Version 3.1.9"
+"ft:originId": "nuxeo_nxdoc_2023_web-ui-release-notes-3-1-9_index"
+---
+<!-- source: nxdoc\2023\web-ui-release-notes-3-1-9\index.html -->
+
+!!! Tip
+    **Release Notes:** This page mentions what's new. Refer to the [upgrade notes](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_2023_web-ui-upgrade-notes_index) to transition to this version.
+
+
+## What’s New in Web UI for LTS 2023 (Version 3.1.9)
+
+#### Security Fixes
+
+- Fixed a XSS security issue.<br>[[WEBUI-1510](https://jira.nuxeo.com/browse/WEBUI-1510)]
+
+#### Fallback for Two-letter Locales
+
+- Added fallback to two-letter locale for Swedish.<br>[[WEBUI-1494](https://jira.nuxeo.com/browse/WEBUI-1494)]
+- Added fallback to French (fr) from fr-CA locale.<br>[[WEBUI-697](https://jira.nuxeo.com/browse/WEBUI-697)]
+
+### Other Noteworthy Changes
+
+- Office files will now be previewed in attachments using pdf.js.<br>[[ELEMENTS-1722](https://jira.nuxeo.com/browse/ELEMENTS-1722)]
+- User name in document comment section, having long text will have ellipsis & on mouse over, a tooltip consisting of the full text will be shown.<br>[[ELEMENTS-1691](https://jira.nuxeo.com/browse/ELEMENTS-1691)]
+- User name in activity section in the header, having long text will have ellipsis & on mouse over, a tooltip consisting of the full text will be shown.<br>[[ELEMENTS-1731](https://jira.nuxeo.com/browse/ELEMENTS-1731)]
+- Added HTML Escape to Collection label to prevent security issues.<br>[[ELEMENTS-1740](https://jira.nuxeo.com/browse/ELEMENTS-1740)]
+- Collection label will show correct collection name in right panel as eneterd by user.<br>[[ELEMENTS-1744](https://jira.nuxeo.com/browse/ELEMENTS-1744)]
+- WebUI data table & justified grid thumbnail interaction will show a view instead of a download in history tab.<br>[[ELEMENTS-1738](https://jira.nuxeo.com/browse/ELEMENTS-1738)]
+- WebUI search results grid view & list view thumbnail interaction will show a view instead of a download in history tab.<br>[[WEBUI-1501](https://jira.nuxeo.com/browse/WEBUI-1501)]
+
+## Learn More
+
+[More information about released changes and fixed bugs](https://jira.nuxeo.com/issues/?jql=project IN %28%27WEBUI%27%2C %27ELEMENTS%27%29 AND fixVersion IN %28%273.1.9%27%29 ORDER BY 'Epic Link' ASC%2C type DESC%2C 'Backlog priority' DESC%2C component DESC%2C priority DESC) is available in our bug tracking tool.

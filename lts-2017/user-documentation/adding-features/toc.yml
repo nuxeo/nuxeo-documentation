@@ -1,0 +1,33 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "digital-signature/index.md"
+      - filepath: "easyshare/index.md"
+      - filepath: "nuxeo-agenda/index.md"
+      - filepath: "nuxeo-diff/index.md"
+      - filepath: "nuxeo-drive-mobile-edition/index.md"
+      - filepath: "forums/index.md"
+        children:
+          - filepath: "managing-topics/index.md"
+          - filepath: "participating-to-a-topic/index.md"
+      - filepath: "nuxeo-groups-and-rights-audit/index.md"
+      - filepath: "nuxeo-imap-connector/index.md"
+      - filepath: "nuxeo-jenkins-report/index.md"
+      - filepath: "nuxeo-multi-tenant/index.md"
+      - filepath: "smart-search/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Adding Features"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "User Documentation"
+  - key: "vrm_release"
+    value: "LTS 2017"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ArchiveStatus"
+    value: "Archived"
+  - key: "ft:originId"
+    value: "nuxeo_userdoc_910_adding-features_index"

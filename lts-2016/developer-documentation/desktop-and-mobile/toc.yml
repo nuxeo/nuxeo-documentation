@@ -1,0 +1,34 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "nuxeo-drive/index.md"
+        children:
+          - filepath: "nuxeo-drive-installation-configuration/index.md"
+          - filepath: "nuxeo-drive-core-implementation/index.md"
+          - filepath: "how-to-configure-nuxeo-drive-globally/index.md"
+          - filepath: "nuxeo-drive-update-site/index.md"
+          - filepath: "nuxeo-drive-user-profile-migration/index.md"
+          - filepath: "how-to-customize-nuxeo-drive-versioning-policy/index.md"
+          - filepath: "how-to-customize-the-drive-metadata-edit-layouts/index.md"
+          - filepath: "how-to-manually-initialize-or-deploy-a-nuxeo-drive-instance/index.md"
+          - filepath: "nuxeo-drive-faq/index.md"
+      - filepath: "nuxeo-mobile/index.md"
+        children:
+          - filepath: "how-to-customize-nuxeo-mobile-metadata-layout/index.md"
+          - filepath: "how-to-customize-nuxeo-mobile-themes/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Desktop and Mobile"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Developer Documentation"
+  - key: "vrm_release"
+    value: "LTS 2016"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ArchiveStatus"
+    value: "Archived"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_810_desktop-and-mobile_index"

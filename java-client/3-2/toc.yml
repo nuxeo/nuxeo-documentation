@@ -1,0 +1,26 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "authentication/index.md"
+      - filepath: "configuration/index.md"
+      - filepath: "document/index.md"
+      - filepath: "blob/index.md"
+      - filepath: "user-group/index.md"
+      - filepath: "directory/index.md"
+      - filepath: "workflow/index.md"
+      - filepath: "automation/index.md"
+      - filepath: "advanced-usage/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Java Client"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Client SDKs"
+  - key: "vrm_release"
+    value: "3.2"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ft:originId"
+    value: "nuxeo_client-java_3.2_index"

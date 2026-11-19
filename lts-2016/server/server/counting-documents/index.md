@@ -1,0 +1,16 @@
+---
+"ft:title": "Counting Documents"
+"ft:originId": "nuxeo_nxdoc_810_counting-documents_index"
+---
+<!-- source: nxdoc\810\counting-documents\index.html -->
+
+If you want to know how many documents you have in your repository, you can go to the **Admin** tab, and check the **Repository Analytics** subtab in the **Activity** tab.
+
+You can filter the statistics on a specific time period.
+
+<img src="../images/admin_repository_analytics_tab.png" alt="image" width="600">
+
+**Related Documentation**
+
+- [Admin Tab Overview](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_810_admin-tab-overview_index)
+- [Metrics and Monitoring](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_810_metrics-and-monitoring_index)

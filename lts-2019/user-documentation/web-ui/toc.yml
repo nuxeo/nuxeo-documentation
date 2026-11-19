@@ -1,0 +1,48 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "browse/index.md"
+      - filepath: "managing-content/index.md"
+        children:
+          - filepath: "content-create/index.md"
+          - filepath: "content-lock/index.md"
+          - filepath: "content-edit/index.md"
+          - filepath: "content-delete/index.md"
+          - filepath: "version/index.md"
+          - filepath: "history/index.md"
+      - filepath: "organizing-content/index.md"
+        children:
+          - filepath: "document-types-in-web-ui/index.md"
+          - filepath: "collections-web-ui/index.md"
+          - filepath: "favorites/index.md"
+          - filepath: "permissions/index.md"
+          - filepath: "search/index.md"
+          - filepath: "compare/index.md"
+          - filepath: "share/index.md"
+          - filepath: "task/index.md"
+            children:
+              - filepath: "document-workflow/index.md"
+              - filepath: "handling-tasks/index.md"
+              - filepath: "delegating-task/index.md"
+              - filepath: "reassigning-task/index.md"
+          - filepath: "alerts/index.md"
+      - filepath: "managing-accounts/index.md"
+        children:
+          - filepath: "administration/index.md"
+          - filepath: "user-settings/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Web UI"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "User Documentation"
+  - key: "vrm_release"
+    value: "LTS 2019"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ArchiveStatus"
+    value: "Archived"
+  - key: "ft:originId"
+    value: "nuxeo_userdoc_1010_web-ui_index"

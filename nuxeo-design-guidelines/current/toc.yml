@@ -1,0 +1,56 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "visual-design-guidelines/index.md"
+        children:
+          - filepath: "spacing/index.md"
+          - filepath: "color/index.md"
+            children:
+              - filepath: "default-theme/index.md"
+              - filepath: "dark-theme/index.md"
+              - filepath: "light-theme/index.md"
+          - filepath: "typography/index.md"
+          - filepath: "icons/index.md"
+      - filepath: "components/index.md"
+        children:
+          - filepath: "form/index.md"
+          - filepath: "modal-dialogs/index.md"
+            children:
+              - filepath: "style-modal-dialogs/index.md"
+          - filepath: "card/index.md"
+            children:
+              - filepath: "style-card/index.md"
+          - filepath: "buttons/index.md"
+            children:
+              - filepath: "style-buttons/index.md"
+              - filepath: "default-theme-buttons/index.md"
+              - filepath: "dark-theme-buttons/index.md"
+          - filepath: "file-uploader/index.md"
+            children:
+              - filepath: "dropzone/index.md"
+                children:
+                  - filepath: "style-dropzone/index.md"
+          - filepath: "notification/index.md"
+            children:
+              - filepath: "style-notification/index.md"
+              - filepath: "default-theme-notification/index.md"
+              - filepath: "dark-theme-notification/index.md"
+          - filepath: "checkboxes/index.md"
+          - filepath: "radio-button/index.md"
+          - filepath: "toggle/index.md"
+          - filepath: "select/index.md"
+          - filepath: "selectivity/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Nuxeo Design Guidelines"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Nuxeo Design Guidelines"
+  - key: "vrm_release"
+    value: "Current"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ft:originId"
+    value: "nuxeo_design_index"

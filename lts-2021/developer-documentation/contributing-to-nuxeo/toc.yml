@@ -1,0 +1,22 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "is-source-code-needed/index.md"
+      - filepath: "how-to-translate-the-nuxeo-platform/index.md"
+      - filepath: "how-to-submit-a-bug-report/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Contributing to Nuxeo"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Developer Documentation"
+  - key: "vrm_release"
+    value: "LTS 2021"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ArchiveStatus"
+    value: "Archived"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_2021_contributing-to-nuxeo_index"

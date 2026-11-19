@@ -1,0 +1,20 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "amazon-cloudfront-distribution/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Amazon S3 Online Storage"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Addons"
+  - key: "vrm_release"
+    value: "LTS 2021"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ArchiveStatus"
+    value: "Archived"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_2021_amazon-s3-online-storage_index"

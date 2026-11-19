@@ -1,0 +1,25 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "what-is-nuxeo-cloud/index.md"
+      - filepath: "new-to-nuxeo-cloud/index.md"
+      - filepath: "day-to-day/index.md"
+        children:
+          - filepath: "deployment/index.md"
+          - filepath: "support/index.md"
+      - filepath: "nuxeo-cloud-customer-console/index.md"
+      - filepath: "nuxeo-cloud-addons/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Nuxeo Cloud"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Nuxeo Cloud"
+  - key: "vrm_release"
+    value: "Current"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ft:originId"
+    value: "nuxeo_nuxeo-cloud_index"

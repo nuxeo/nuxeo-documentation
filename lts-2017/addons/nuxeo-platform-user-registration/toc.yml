@@ -1,0 +1,20 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "how-to-contribute-a-new-user-registration-request-document-type/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Nuxeo Platform User Registration"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Addons"
+  - key: "vrm_release"
+    value: "LTS 2017"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ArchiveStatus"
+    value: "Archived"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_910_nuxeo-platform-user-registration_index"

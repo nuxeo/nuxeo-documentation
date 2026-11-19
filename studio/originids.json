@@ -1,0 +1,1195 @@
+{
+  "schema_version": 1,
+  "product": "Studio",
+  "product-id": "studio",
+  "documents": [
+    {
+      "path": "current/1-creating-the-expense-document-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_1-creating-the-expense-document-type_index",
+      "source": "studio\\1-creating-the-expense-document-type\\index.html"
+    },
+    {
+      "path": "current/2-creating-the-subworkflows/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2-creating-the-subworkflows_index",
+      "source": "studio\\2-creating-the-subworkflows\\index.html"
+    },
+    {
+      "path": "current/2017-08-08-studio-66/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2017-08-08-studio-66_index",
+      "source": "studio\\2017-08-08-studio-66\\index.html"
+    },
+    {
+      "path": "current/2017-08-17-studio-67/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2017-08-17-studio-67_index",
+      "source": "studio\\2017-08-17-studio-67\\index.html"
+    },
+    {
+      "path": "current/2017-08-29-studio-68-1/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2017-08-29-studio-68-1_index",
+      "source": "studio\\2017-08-29-studio-68-1\\index.html"
+    },
+    {
+      "path": "current/2017-09-04-studio-69/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2017-09-04-studio-69_index",
+      "source": "studio\\2017-09-04-studio-69\\index.html"
+    },
+    {
+      "path": "current/2017-10-02-studio-70/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2017-10-02-studio-70_index",
+      "source": "studio\\2017-10-02-studio-70\\index.html"
+    },
+    {
+      "path": "current/2017-10-10-studio-71/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2017-10-10-studio-71_index",
+      "source": "studio\\2017-10-10-studio-71\\index.html"
+    },
+    {
+      "path": "current/2017-11-05-studio-73/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2017-11-05-studio-73_index",
+      "source": "studio\\2017-11-05-studio-73\\index.html"
+    },
+    {
+      "path": "current/2017-11-28-studio-73-1/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2017-11-28-studio-73-1_index",
+      "source": "studio\\2017-11-28-studio-73-1\\index.html"
+    },
+    {
+      "path": "current/2018-01-03-studio-73-4/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2018-01-03-studio-73-4_index",
+      "source": "studio\\2018-01-03-studio-73-4\\index.html"
+    },
+    {
+      "path": "current/2018-02-07-studio-73-6/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2018-02-07-studio-73-6_index",
+      "source": "studio\\2018-02-07-studio-73-6\\index.html"
+    },
+    {
+      "path": "current/2018-03-05-studio-73-8/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2018-03-05-studio-73-8_index",
+      "source": "studio\\2018-03-05-studio-73-8\\index.html"
+    },
+    {
+      "path": "current/2018-04-02-studio-73-9/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2018-04-02-studio-73-9_index",
+      "source": "studio\\2018-04-02-studio-73-9\\index.html"
+    },
+    {
+      "path": "current/2018-04-17-studio-73-11-1/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2018-04-17-studio-73-11-1_index",
+      "source": "studio\\2018-04-17-studio-73-11-1\\index.html"
+    },
+    {
+      "path": "current/2018-05-28-studio-73-13/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2018-05-28-studio-73-13_index",
+      "source": "studio\\2018-05-28-studio-73-13\\index.html"
+    },
+    {
+      "path": "current/2018-06-11-studio-73-14/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2018-06-11-studio-73-14_index",
+      "source": "studio\\2018-06-11-studio-73-14\\index.html"
+    },
+    {
+      "path": "current/2018-09-17-studio-73-21-1/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2018-09-17-studio-73-21-1_index",
+      "source": "studio\\2018-09-17-studio-73-21-1\\index.html"
+    },
+    {
+      "path": "current/2018-10-29-studio-73-24/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2018-10-29-studio-73-24_index",
+      "source": "studio\\2018-10-29-studio-73-24\\index.html"
+    },
+    {
+      "path": "current/2018-11-26-studio-3-1-0/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2018-11-26-studio-3-1-0_index",
+      "source": "studio\\2018-11-26-studio-3-1-0\\index.html"
+    },
+    {
+      "path": "current/2018-12-12-studio-3-2-0/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_2018-12-12-studio-3-2-0_index",
+      "source": "studio\\2018-12-12-studio-3-2-0\\index.html"
+    },
+    {
+      "path": "current/3-creating-the-main-workflow/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_3-creating-the-main-workflow_index",
+      "source": "studio\\3-creating-the-main-workflow\\index.html"
+    },
+    {
+      "path": "current/Overview-of-Account-Management-Changes-with-2023.1-Release/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_Overview-of-Account-Management-Changes-with-2023.1-Release_index",
+      "source": "studio\\Overview-of-Account-Management-Changes-with-2023.1-Release\\index.html"
+    },
+    {
+      "path": "current/Studio-Features-Overview/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_Studio-Features-Overview_index",
+      "source": "studio\\Studio-Features-Overview\\index.html"
+    },
+    {
+      "path": "current/account-management/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_account-management_index",
+      "source": "studio\\account-management\\index.html"
+    },
+    {
+      "path": "current/activation-tab/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_activation-tab_index",
+      "source": "studio\\activation-tab\\index.html"
+    },
+    {
+      "path": "current/add-a-new-permission-in-the-ui/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_add-a-new-permission-in-the-ui_index",
+      "source": "studio\\add-a-new-permission-in-the-ui\\index.html"
+    },
+    {
+      "path": "current/add-predefined-users-and-groups/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_add-predefined-users-and-groups_index",
+      "source": "studio\\add-predefined-users-and-groups\\index.html"
+    },
+    {
+      "path": "current/administering-your-project/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_administering-your-project_index",
+      "source": "studio\\administering-your-project\\index.html"
+    },
+    {
+      "path": "current/advanced-settings/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_advanced-settings_index",
+      "source": "studio\\advanced-settings\\index.html"
+    },
+    {
+      "path": "current/application-definition/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_application-definition_index",
+      "source": "studio\\application-definition\\index.html"
+    },
+    {
+      "path": "current/application-information/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_application-information_index",
+      "source": "studio\\application-information\\index.html"
+    },
+    {
+      "path": "current/automated-renaming/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_automated-renaming_index",
+      "source": "studio\\automated-renaming\\index.html"
+    },
+    {
+      "path": "current/automated-validation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_automated-validation_index",
+      "source": "studio\\automated-validation\\index.html"
+    },
+    {
+      "path": "current/automation-chains/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_automation-chains_index",
+      "source": "studio\\automation-chains\\index.html"
+    },
+    {
+      "path": "current/automation-scripting/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_automation-scripting_index",
+      "source": "studio\\automation-scripting\\index.html"
+    },
+    {
+      "path": "current/automation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_automation_index",
+      "source": "studio\\automation\\index.html"
+    },
+    {
+      "path": "current/available-variables-in-email-templates/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_available-variables-in-email-templates_index",
+      "source": "studio\\available-variables-in-email-templates\\index.html"
+    },
+    {
+      "path": "current/best-practices/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_best-practices_index",
+      "source": "studio\\best-practices\\index.html"
+    },
+    {
+      "path": "current/branch-management/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_branch-management_index",
+      "source": "studio\\branch-management\\index.html"
+    },
+    {
+      "path": "current/branding/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_branding_index",
+      "source": "studio\\branding\\index.html"
+    },
+    {
+      "path": "current/comment-interagir-avec-un-ticket/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_comment-interagir-avec-un-ticket_index",
+      "source": "studio\\comment-interagir-avec-un-ticket\\index.html"
+    },
+    {
+      "path": "current/comment-remplir-un-ticket-jira/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_comment-remplir-un-ticket-jira_index",
+      "source": "studio\\comment-remplir-un-ticket-jira\\index.html"
+    },
+    {
+      "path": "current/commit-preferences/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_commit-preferences_index",
+      "source": "studio\\commit-preferences\\index.html"
+    },
+    {
+      "path": "current/content-model/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_content-model_index",
+      "source": "studio\\content-model\\index.html"
+    },
+    {
+      "path": "current/content-view-enablement/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_content-view-enablement_index",
+      "source": "studio\\content-view-enablement\\index.html"
+    },
+    {
+      "path": "current/content-view-query-and-form-tab/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_content-view-query-and-form-tab_index",
+      "source": "studio\\content-view-query-and-form-tab\\index.html"
+    },
+    {
+      "path": "current/content-view-results/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_content-view-results_index",
+      "source": "studio\\content-view-results\\index.html"
+    },
+    {
+      "path": "current/content-views/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_content-views_index",
+      "source": "studio\\content-views\\index.html"
+    },
+    {
+      "path": "current/default-configuration-templates/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_default-configuration-templates_index",
+      "source": "studio\\default-configuration-templates\\index.html"
+    },
+    {
+      "path": "current/definition-tab/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_definition-tab_index",
+      "source": "studio\\definition-tab\\index.html"
+    },
+    {
+      "path": "current/delivering-a-customization-package-through-the-nuxeo-marketplace/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_delivering-a-customization-package-through-the-nuxeo-marketplace_index",
+      "source": "studio\\delivering-a-customization-package-through-the-nuxeo-marketplace\\index.html"
+    },
+    {
+      "path": "current/deploying-your-project-in-dev-mode/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_deploying-your-project-in-dev-mode_index",
+      "source": "studio\\deploying-your-project-in-dev-mode\\index.html"
+    },
+    {
+      "path": "current/direct-git-access/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_direct-git-access_index",
+      "source": "studio\\direct-git-access\\index.html"
+    },
+    {
+      "path": "current/documents/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_documents_index",
+      "source": "studio\\documents\\index.html"
+    },
+    {
+      "path": "current/early-access-program/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_early-access-program_index",
+      "source": "studio\\early-access-program\\index.html"
+    },
+    {
+      "path": "current/eclipse-export/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_eclipse-export_index",
+      "source": "studio\\eclipse-export\\index.html"
+    },
+    {
+      "path": "current/event-handlers/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_event-handlers_index",
+      "source": "studio\\event-handlers\\index.html"
+    },
+    {
+      "path": "current/external-source-repository/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_external-source-repository_index",
+      "source": "studio\\external-source-repository\\index.html"
+    },
+    {
+      "path": "current/external-templates/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_external-templates_index",
+      "source": "studio\\external-templates\\index.html"
+    },
+    {
+      "path": "current/facets/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_facets_index",
+      "source": "studio\\facets\\index.html"
+    },
+    {
+      "path": "current/filtering-options-reference-page/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_filtering-options-reference-page_index",
+      "source": "studio\\filtering-options-reference-page\\index.html"
+    },
+    {
+      "path": "current/form-layouts/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_form-layouts_index",
+      "source": "studio\\form-layouts\\index.html"
+    },
+    {
+      "path": "current/french-support-documentation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_french-support-documentation_index",
+      "source": "studio\\french-support-documentation\\index.html"
+    },
+    {
+      "path": "current/gerer-vos-tickets-de-support/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_gerer-vos-tickets-de-support_index",
+      "source": "studio\\gerer-vos-tickets-de-support\\index.html"
+    },
+    {
+      "path": "current/graph-tab/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_graph-tab_index",
+      "source": "studio\\graph-tab\\index.html"
+    },
+    {
+      "path": "current/how-to-collaborate-on-a-studio-project/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_how-to-collaborate-on-a-studio-project_index",
+      "source": "studio\\how-to-collaborate-on-a-studio-project\\index.html"
+    },
+    {
+      "path": "current/how-to-configure-studio-for-using-knowledge-enrichement/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_how-to-configure-studio-for-using-knowledge-enrichement_index",
+      "source": "studio\\how-to-configure-studio-for-using-knowledge-enrichement\\index.html"
+    },
+    {
+      "path": "current/how-to-create-and-use-document-facets/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_how-to-create-and-use-document-facets_index",
+      "source": "studio\\how-to-create-and-use-document-facets\\index.html"
+    },
+    {
+      "path": "current/how-to-customize-theme-studio/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_how-to-customize-theme-studio_index",
+      "source": "studio\\how-to-customize-theme-studio\\index.html"
+    },
+    {
+      "path": "current/how-to-enable-package-specific-features-in-studio-for-dam-or-virtual-navigation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_how-to-enable-package-specific-features-in-studio-for-dam-or-virtual-navigation_index",
+      "source": "studio\\how-to-enable-package-specific-features-in-studio-for-dam-or-virtual-navigation\\index.html"
+    },
+    {
+      "path": "current/how-to-fill-a-jira-ticket/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_how-to-fill-a-jira-ticket_index",
+      "source": "studio\\how-to-fill-a-jira-ticket\\index.html"
+    },
+    {
+      "path": "current/how-to-implement-features-using-branches/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_how-to-implement-features-using-branches_index",
+      "source": "studio\\how-to-implement-features-using-branches\\index.html"
+    },
+    {
+      "path": "current/how-to-override-default-contributions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_how-to-override-default-contributions_index",
+      "source": "studio\\how-to-override-default-contributions\\index.html"
+    },
+    {
+      "path": "current/how-to-prepopulate-metadata-creation-document/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_how-to-prepopulate-metadata-creation-document_index",
+      "source": "studio\\how-to-prepopulate-metadata-creation-document\\index.html"
+    },
+    {
+      "path": "current/how-to-review-nuxeo-studio-configuration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_how-to-review-nuxeo-studio-configuration_index",
+      "source": "studio\\how-to-review-nuxeo-studio-configuration\\index.html"
+    },
+    {
+      "path": "current/how-to-tag-or-release-your-nuxeo-studio-project/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_how-to-tag-or-release-your-nuxeo-studio-project_index",
+      "source": "studio\\how-to-tag-or-release-your-nuxeo-studio-project\\index.html"
+    },
+    {
+      "path": "current/how-to-unit-test-a-studio-bundle/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_how-to-unit-test-a-studio-bundle_index",
+      "source": "studio\\how-to-unit-test-a-studio-bundle\\index.html"
+    },
+    {
+      "path": "current/how-to-work-with-git-and-studio-project/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_how-to-work-with-git-and-studio-project_index",
+      "source": "studio\\how-to-work-with-git-and-studio-project\\index.html"
+    },
+    {
+      "path": "current/how-to-work-with-maintenance-branches/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_how-to-work-with-maintenance-branches_index",
+      "source": "studio\\how-to-work-with-maintenance-branches\\index.html"
+    },
+    {
+      "path": "current/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_index",
+      "source": "studio\\index.html"
+    },
+    {
+      "path": "current/installing-the-studio-jar-manually/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_installing-the-studio-jar-manually_index",
+      "source": "studio\\installing-the-studio-jar-manually\\index.html"
+    },
+    {
+      "path": "current/javascript-expression-examples/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_javascript-expression-examples_index",
+      "source": "studio\\javascript-expression-examples\\index.html"
+    },
+    {
+      "path": "current/jira-tickets-workflow/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_jira-tickets-workflow_index",
+      "source": "studio\\jira-tickets-workflow\\index.html"
+    },
+    {
+      "path": "current/jsf-ui-migration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_jsf-ui-migration_index",
+      "source": "studio\\jsf-ui-migration\\index.html"
+    },
+    {
+      "path": "current/life-cycle/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_life-cycle_index",
+      "source": "studio\\life-cycle\\index.html"
+    },
+    {
+      "path": "current/listings-and-views/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_listings-and-views_index",
+      "source": "studio\\listings-and-views\\index.html"
+    },
+    {
+      "path": "current/locking-vs-permission-to-restrict-edit-access-to-a-document/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_locking-vs-permission-to-restrict-edit-access-to-a-document_index",
+      "source": "studio\\locking-vs-permission-to-restrict-edit-access-to-a-document\\index.html"
+    },
+    {
+      "path": "current/main-view/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_main-view_index",
+      "source": "studio\\main-view\\index.html"
+    },
+    {
+      "path": "current/maven-integration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_maven-integration_index",
+      "source": "studio\\maven-integration\\index.html"
+    },
+    {
+      "path": "current/migration-services/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_migration-services_index",
+      "source": "studio\\migration-services\\index.html"
+    },
+    {
+      "path": "current/naming-conventions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_naming-conventions_index",
+      "source": "studio\\naming-conventions\\index.html"
+    },
+    {
+      "path": "current/node-escalation-rules-tab/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_node-escalation-rules-tab_index",
+      "source": "studio\\node-escalation-rules-tab\\index.html"
+    },
+    {
+      "path": "current/node-form-tab/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_node-form-tab_index",
+      "source": "studio\\node-form-tab\\index.html"
+    },
+    {
+      "path": "current/node-general-tab/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_node-general-tab_index",
+      "source": "studio\\node-general-tab\\index.html"
+    },
+    {
+      "path": "current/node-popup/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_node-popup_index",
+      "source": "studio\\node-popup\\index.html"
+    },
+    {
+      "path": "current/node-resolution-actions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_node-resolution-actions_index",
+      "source": "studio\\node-resolution-actions\\index.html"
+    },
+    {
+      "path": "current/node-transitions-tab/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_node-transitions-tab_index",
+      "source": "studio\\node-transitions-tab\\index.html"
+    },
+    {
+      "path": "current/node-variables-tab/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_node-variables-tab_index",
+      "source": "studio\\node-variables-tab\\index.html"
+    },
+    {
+      "path": "current/nuxeo-marketplace/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_nuxeo-marketplace_index",
+      "source": "studio\\nuxeo-marketplace\\index.html"
+    },
+    {
+      "path": "current/nuxeo-online-services-portal/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_nuxeo-online-services-portal_index",
+      "source": "studio\\nuxeo-online-services-portal\\index.html"
+    },
+    {
+      "path": "current/nuxeo-studio-community-cookbook/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_nuxeo-studio-community-cookbook_index",
+      "source": "studio\\nuxeo-studio-community-cookbook\\index.html"
+    },
+    {
+      "path": "current/nuxeo-studio-designer-git-access/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_nuxeo-studio-designer-git-access_index",
+      "source": "studio\\nuxeo-studio-designer-git-access\\index.html"
+    },
+    {
+      "path": "current/nuxeo-studio-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_nuxeo-studio-release-notes_index",
+      "source": "studio\\nuxeo-studio-release-notes\\index.html"
+    },
+    {
+      "path": "current/nuxeo-studio/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_nuxeo-studio_index",
+      "source": "studio\\nuxeo-studio\\index.html"
+    },
+    {
+      "path": "current/page-providers/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_page-providers_index",
+      "source": "studio\\page-providers\\index.html"
+    },
+    {
+      "path": "current/partner-certified-addons/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_partner-certified-addons_index",
+      "source": "studio\\partner-certified-addons\\index.html"
+    },
+    {
+      "path": "current/project-inheritance-multi-layer/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_project-inheritance-multi-layer_index",
+      "source": "studio\\project-inheritance-multi-layer\\index.html"
+    },
+    {
+      "path": "current/properties-catalog/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_properties-catalog_index",
+      "source": "studio\\properties-catalog\\index.html"
+    },
+    {
+      "path": "current/referencing-an-externally-defined-operation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_referencing-an-externally-defined-operation_index",
+      "source": "studio\\referencing-an-externally-defined-operation\\index.html"
+    },
+    {
+      "path": "current/referencing-an-externally-defined-type/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_referencing-an-externally-defined-type_index",
+      "source": "studio\\referencing-an-externally-defined-type\\index.html"
+    },
+    {
+      "path": "current/registries/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_registries_index",
+      "source": "studio\\registries\\index.html"
+    },
+    {
+      "path": "current/releases-and-tags/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_releases-and-tags_index",
+      "source": "studio\\releases-and-tags\\index.html"
+    },
+    {
+      "path": "current/reserved-words/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_reserved-words_index",
+      "source": "studio\\reserved-words\\index.html"
+    },
+    {
+      "path": "current/resources-designer/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_resources-designer_index",
+      "source": "studio\\resources-designer\\index.html"
+    },
+    {
+      "path": "current/resources/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_resources_index",
+      "source": "studio\\resources\\index.html"
+    },
+    {
+      "path": "current/roles-and-permissions-section/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_roles-and-permissions-section_index",
+      "source": "studio\\roles-and-permissions-section\\index.html"
+    },
+    {
+      "path": "current/scheduling-periodic-events/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_scheduling-periodic-events_index",
+      "source": "studio\\scheduling-periodic-events\\index.html"
+    },
+    {
+      "path": "current/schemas/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_schemas_index",
+      "source": "studio\\schemas\\index.html"
+    },
+    {
+      "path": "current/search-advanced-search/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_search-advanced-search_index",
+      "source": "studio\\search-advanced-search\\index.html"
+    },
+    {
+      "path": "current/search-mapping/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_search-mapping_index",
+      "source": "studio\\search-mapping\\index.html"
+    },
+    {
+      "path": "current/search/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_search_index",
+      "source": "studio\\search\\index.html"
+    },
+    {
+      "path": "current/section-508-compliance-vpat/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_section-508-compliance-vpat_index",
+      "source": "studio\\section-508-compliance-vpat\\index.html"
+    },
+    {
+      "path": "current/security-improvements-faq/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_security-improvements-faq_index",
+      "source": "studio\\security-improvements-faq\\index.html"
+    },
+    {
+      "path": "current/several-document-types-vs-one-document-type-with-a-nature-metadata/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_several-document-types-vs-one-document-type-with-a-nature-metadata_index",
+      "source": "studio\\several-document-types-vs-one-document-type-with-a-nature-metadata\\index.html"
+    },
+    {
+      "path": "current/simple-workflow-example/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_simple-workflow-example_index",
+      "source": "studio\\simple-workflow-example\\index.html"
+    },
+    {
+      "path": "current/specific-upgrade-instructions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_specific-upgrade-instructions_index",
+      "source": "studio\\specific-upgrade-instructions\\index.html"
+    },
+    {
+      "path": "current/structure-templates/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_structure-templates_index",
+      "source": "studio\\structure-templates\\index.html"
+    },
+    {
+      "path": "current/studio-overview-and-concepts/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-overview-and-concepts_index",
+      "source": "studio\\studio-overview-and-concepts\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2019-01/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2019-01_index",
+      "source": "studio\\studio-updates-2019-01\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2019-02/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2019-02_index",
+      "source": "studio\\studio-updates-2019-02\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2019-03/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2019-03_index",
+      "source": "studio\\studio-updates-2019-03\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2019-04/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2019-04_index",
+      "source": "studio\\studio-updates-2019-04\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2019-05-and-06/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2019-05-and-06_index",
+      "source": "studio\\studio-updates-2019-05-and-06\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2019-07/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2019-07_index",
+      "source": "studio\\studio-updates-2019-07\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2019-09/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2019-09_index",
+      "source": "studio\\studio-updates-2019-09\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2019-10-11/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2019-10-11_index",
+      "source": "studio\\studio-updates-2019-10-11\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2019-12/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2019-12_index",
+      "source": "studio\\studio-updates-2019-12\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2020-01/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2020-01_index",
+      "source": "studio\\studio-updates-2020-01\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2020-02-03/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2020-02-03_index",
+      "source": "studio\\studio-updates-2020-02-03\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2020-04/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2020-04_index",
+      "source": "studio\\studio-updates-2020-04\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2020-05/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2020-05_index",
+      "source": "studio\\studio-updates-2020-05\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2020-06/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2020-06_index",
+      "source": "studio\\studio-updates-2020-06\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2020-07-08-09/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2020-07-08-09_index",
+      "source": "studio\\studio-updates-2020-07-08-09\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2021-01-02/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2021-01-02_index",
+      "source": "studio\\studio-updates-2021-01-02\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2021-03/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2021-03_index",
+      "source": "studio\\studio-updates-2021-03\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2021-04/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2021-04_index",
+      "source": "studio\\studio-updates-2021-04\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2021-05/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2021-05_index",
+      "source": "studio\\studio-updates-2021-05\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2021-06/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2021-06_index",
+      "source": "studio\\studio-updates-2021-06\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2021-07/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2021-07_index",
+      "source": "studio\\studio-updates-2021-07\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2021-08/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2021-08_index",
+      "source": "studio\\studio-updates-2021-08\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2021-09/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2021-09_index",
+      "source": "studio\\studio-updates-2021-09\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2021-11/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2021-11_index",
+      "source": "studio\\studio-updates-2021-11\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2021-12/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2021-12_index",
+      "source": "studio\\studio-updates-2021-12\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2022-02/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2022-02_index",
+      "source": "studio\\studio-updates-2022-02\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2022-03/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2022-03_index",
+      "source": "studio\\studio-updates-2022-03\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2022-05/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2022-05_index",
+      "source": "studio\\studio-updates-2022-05\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2022-07/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2022-07_index",
+      "source": "studio\\studio-updates-2022-07\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2023-02/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2023-02_index",
+      "source": "studio\\studio-updates-2023-02\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2023-04/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2023-04_index",
+      "source": "studio\\studio-updates-2023-04\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2023-07/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2023-07_index",
+      "source": "studio\\studio-updates-2023-07\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2024-01/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2024-01_index",
+      "source": "studio\\studio-updates-2024-01\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2025-07/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2025-07_index",
+      "source": "studio\\studio-updates-2025-07\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2025-09/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2025-09_index",
+      "source": "studio\\studio-updates-2025-09\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2025-10/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2025-10_index",
+      "source": "studio\\studio-updates-2025-10\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2025-11/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2025-11_index",
+      "source": "studio\\studio-updates-2025-11\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2026-01/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2026-01_index",
+      "source": "studio\\studio-updates-2026-01\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2026-02/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2026-02_index",
+      "source": "studio\\studio-updates-2026-02\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2026-03/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2026-03_index",
+      "source": "studio\\studio-updates-2026-03\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2026-04/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2026-04_index",
+      "source": "studio\\studio-updates-2026-04\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2026-05/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2026-05_index",
+      "source": "studio\\studio-updates-2026-05\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2026-06/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2026-06_index",
+      "source": "studio\\studio-updates-2026-06\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2026-08/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2026-08_index",
+      "source": "studio\\studio-updates-2026-08\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2026-09/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2026-09_index",
+      "source": "studio\\studio-updates-2026-09\\index.html"
+    },
+    {
+      "path": "current/studio-updates-2026-10/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_studio-updates-2026-10_index",
+      "source": "studio\\studio-updates-2026-10\\index.html"
+    },
+    {
+      "path": "current/sub-workflow-example/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_sub-workflow-example_index",
+      "source": "studio\\sub-workflow-example\\index.html"
+    },
+    {
+      "path": "current/suivi-des-tickets-client/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_suivi-des-tickets-client_index",
+      "source": "studio\\suivi-des-tickets-client\\index.html"
+    },
+    {
+      "path": "current/support-jira/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_support-jira_index",
+      "source": "studio\\support-jira\\index.html"
+    },
+    {
+      "path": "current/tabs/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_tabs_index",
+      "source": "studio\\tabs\\index.html"
+    },
+    {
+      "path": "current/templates/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_templates_index",
+      "source": "studio\\templates\\index.html"
+    },
+    {
+      "path": "current/ticket-follow-up/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_ticket-follow-up_index",
+      "source": "studio\\ticket-follow-up\\index.html"
+    },
+    {
+      "path": "current/token-management/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_token-management_index",
+      "source": "studio\\token-management\\index.html"
+    },
+    {
+      "path": "current/tutorials/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_tutorials_index",
+      "source": "studio\\tutorials\\index.html"
+    },
+    {
+      "path": "current/ui-designer/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_ui-designer_index",
+      "source": "studio\\ui-designer\\index.html"
+    },
+    {
+      "path": "current/update-the-version-of-your-target-platform/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_update-the-version-of-your-target-platform_index",
+      "source": "studio\\update-the-version-of-your-target-platform\\index.html"
+    },
+    {
+      "path": "current/user-actions-categories/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_user-actions-categories_index",
+      "source": "studio\\user-actions-categories\\index.html"
+    },
+    {
+      "path": "current/user-actions/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_user-actions_index",
+      "source": "studio\\user-actions\\index.html"
+    },
+    {
+      "path": "current/using-application-templates/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_using-application-templates_index",
+      "source": "studio\\using-application-templates\\index.html"
+    },
+    {
+      "path": "current/variables-tab/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_variables-tab_index",
+      "source": "studio\\variables-tab\\index.html"
+    },
+    {
+      "path": "current/virtual-navigations/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_virtual-navigations_index",
+      "source": "studio\\virtual-navigations\\index.html"
+    },
+    {
+      "path": "current/vocabularies/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_vocabularies_index",
+      "source": "studio\\vocabularies\\index.html"
+    },
+    {
+      "path": "current/workflow-creation-form/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_workflow-creation-form_index",
+      "source": "studio\\workflow-creation-form\\index.html"
+    },
+    {
+      "path": "current/workflow-escalation-rules-example/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_workflow-escalation-rules-example_index",
+      "source": "studio\\workflow-escalation-rules-example\\index.html"
+    },
+    {
+      "path": "current/workflow-screens/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_workflow-screens_index",
+      "source": "studio\\workflow-screens\\index.html"
+    },
+    {
+      "path": "current/workflow-tutorials/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_workflow-tutorials_index",
+      "source": "studio\\workflow-tutorials\\index.html"
+    },
+    {
+      "path": "current/workflow/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_workflow_index",
+      "source": "studio\\workflow\\index.html"
+    },
+    {
+      "path": "current/working-in-studio/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_working-in-studio_index",
+      "source": "studio\\working-in-studio\\index.html"
+    },
+    {
+      "path": "current/working-in-view-designer/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_studio_working-in-view-designer_index",
+      "source": "studio\\working-in-view-designer\\index.html"
+    }
+  ]
+}

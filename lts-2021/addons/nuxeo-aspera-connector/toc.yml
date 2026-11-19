@@ -1,0 +1,27 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "nuxeo-aspera-release-notes/index.md"
+        children:
+          - filepath: "nuxeo-aspera-connector-2021-3-8/index.md"
+          - filepath: "nuxeo-aspera-connector-2021-3-6/index.md"
+          - filepath: "nuxeo-aspera-connector-2021-3-4/index.md"
+          - filepath: "nuxeo-aspera-connector-2021-3-3/index.md"
+          - filepath: "nuxeo-aspera-connector-2021-3-1/index.md"
+      - filepath: "nuxeo-aspera-upgrade-notes/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Nuxeo Aspera Connector"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Addons"
+  - key: "vrm_release"
+    value: "LTS 2021"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ArchiveStatus"
+    value: "Archived"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_2021_nuxeo-aspera-connector_index"

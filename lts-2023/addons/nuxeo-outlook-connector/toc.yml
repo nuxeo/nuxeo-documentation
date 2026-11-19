@@ -1,0 +1,16 @@
+toc:
+  - filepath: "index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Nuxeo Outlook Connector"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Addons"
+  - key: "vrm_release"
+    value: "LTS 2023"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_2023_nuxeo-outlook-connector_index"

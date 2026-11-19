@@ -1,0 +1,105 @@
+---
+"ft:title": "Microsoft Azure Online Storage"
+"prodname": "Nuxeo"
+"component": "Addons"
+"vrm_release": "LTS 2017"
+"ft:locale": "en-US"
+"ArchiveStatus": "Archived"
+"ft:originId": "nuxeo_nxdoc_910_microsoft-azure-online-storage_index"
+---
+<!-- source: nxdoc\910\microsoft-azure-online-storage\index.html -->
+
+The [Microsoft Azure Online Storage](https://connect.nuxeo.com/nuxeo/site/marketplace/package/microsoft-azure-online-storage) addon is a Nuxeo Binary Manager that stores binaries in an Azure Storage container.
+
+## Prerequisites
+
+- You should be familiar with [Azure](https://azure.microsoft.com/en-us/) and their Management Portal.
+- You have to create a dedicated Azure blob Container.
+- You must be in possession of your Storage access keys.
+
+## Configuration
+
+Be sure to protect your access keys using the [Configuration Data Encryption](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_910_sensitive-configuration-data-encryption_index).
+
+Configuration properties you have to set in your [`nuxeo.conf` file](https://doc.nuxeo.com/nxdoc/910/configuration-parameters-index-nuxeoconf/).
+
+## Enabling Azure Binary Manager
+
+Set up the default BinaryManager that stores all your blobs in Azure:
+
+`nuxeo.core.binarymanager=org.nuxeo.ecm.blob.azure.AzureBinaryManager`
+
+### Enabling CDN Azure Binary Manager
+
+If you want to use Azure CDN as a front instead of Azure Storage:
+
+1. Read the [Microsoft Azure documentation](https://azure.microsoft.com/en-us/documentation/articles/cdn-overview/) page and create a CDN bound to your container.
+2. Set the corresponding BinaryManager: `nuxeo.core.binarymanager=org.nuxeo.ecm.blob.azure.AzureCDNBinaryManager`
+
+### Mandatory Parameters
+
+<table width="75%" border="1" cellpadding="10" cellspacing="0">
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Default Value</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>nuxeo.storage.azure.container</code></td>
+<td></td>
+<td>The name of the Azure container</td>
+</tr>
+<tr>
+<td><code>nuxeo.storage.azure.account.name</code></td>
+<td></td>
+<td>Your Azure storage account name</td>
+</tr>
+<tr>
+<td><code>nuxeo.storage.azure.account.key</code></td>
+<td></td>
+<td>Your Azure storage access key. Do not forget to use <a href="https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_910_sensitive-configuration-data-encryption_index">data encryption</a></td>
+</tr>
+</tbody>
+</table>
+
+### Optional Parameters
+
+<table width="75%" border="1" cellpadding="10" cellspacing="0">
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Default value (&quot;|&quot; separates possible values)</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>nuxeo.storage.azure.endpointProtocol</code></td>
+<td>HTTPS</td>
+<td>The URL protocol</td>
+</tr>
+<tr>
+<td><code>nuxeo.storage.azure.cachesize</code></td>
+<td>100MB</td>
+<td>The size of the local cache</td>
+</tr>
+<tr>
+<td><code>nuxeo.storage.azure.directdownload</code></td>
+<td>false</td>
+<td>Enables direct download from Azure servers</td>
+</tr>
+<tr>
+<td><code>nuxeo.storage.azure.cdn.host</code></td>
+<td></td>
+<td>Your Azure CDN host where your blobs are available. <strong>Note:</strong> Only if you enable direct download and use the Azure CDN.</td>
+</tr>
+</tbody>
+</table>
+
+**Related Documentation**
+
+- [File Storage](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_910_file-storage_index)
+- [Amazon S3 Online Storage](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_910_amazon-s3-online-storage_index)

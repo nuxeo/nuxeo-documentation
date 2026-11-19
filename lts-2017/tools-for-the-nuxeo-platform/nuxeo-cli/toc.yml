@@ -1,0 +1,21 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "discover-nuxeo-cli-by-example/index.md"
+      - filepath: "nuxeo-cli-roadmap/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Nuxeo CLI"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Tools for the Nuxeo Platform"
+  - key: "vrm_release"
+    value: "LTS 2017"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ArchiveStatus"
+    value: "Archived"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_910_nuxeo-cli_index"

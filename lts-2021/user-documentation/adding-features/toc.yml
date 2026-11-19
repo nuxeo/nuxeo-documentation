@@ -1,0 +1,27 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "digital-signature/index.md"
+      - filepath: "easyshare/index.md"
+      - filepath: "nuxeo-agenda/index.md"
+      - filepath: "nuxeo-diff/index.md"
+      - filepath: "nuxeo-groups-and-rights-audit/index.md"
+      - filepath: "nuxeo-imap-connector/index.md"
+      - filepath: "nuxeo-multi-tenant/index.md"
+      - filepath: "digital-asset-management-with-the-nuxeo-platform/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Adding Features"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "User Documentation"
+  - key: "vrm_release"
+    value: "LTS 2021"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ArchiveStatus"
+    value: "Archived"
+  - key: "ft:originId"
+    value: "nuxeo_userdoc_2021_adding-features_index"

@@ -1,0 +1,385 @@
+---
+"ft:title": "Batch Upload Resource Endpoint"
+"ft:originId": "nuxeo_nxdoc_810_batch-upload-endpoint_index"
+---
+<!-- source: nxdoc\810\batch-upload-endpoint\index.html -->
+
+By default, Automation uses standard HTTP MultiPart Encoding to deal with Blobs.
+
+This doesn't fit in the following situations:
+
+- Your client does not natively support multipart encoding (JavaScript without using a Form)
+- You have several files to send, but prefer to send them as separated chunks (You have an HTTP proxy that will limit POST size)
+- You want to upload files as soon as possible and then run the operation when everything has been uploaded on the server (You upload pictures you select from a mobile device)
+
+!!! Tip
+    Since Nuxeo 7.4 the batch upload API has changed to be exposed as a REST resource endpoint. The old API using `/site/automation/batch/upload` is deprecated but kept for backward compatibility.
+
+
+## Batch Upload Endpoint
+
+<table width="75%" border="1" cellpadding="10" cellspacing="0">
+<thead>
+<tr>
+<th>Path</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="2"><strong>Uploading a File</strong></td>
+</tr>
+<tr>
+<td>POST <code>/api/v1/upload/</code></td>
+<td>Initializes a batch</td>
+</tr>
+<tr>
+<td>POST <code>/api/v1/upload/{batchId}/{fileIdx}</code></td>
+<td>Uploads a file (see below for details on the necessary headers)</td>
+</tr>
+<tr>
+<td>GET <code>/api/v1/upload/{batchId}</code></td>
+<td>Gets information about a batch file</td>
+</tr>
+<tr>
+<td>GET <code>/api/v1/upload/{batchId}/{fileIdx}</code></td>
+<td>Gets information about a specific batch file</td>
+</tr>
+<tr>
+<td>DELETE <code>/api/v1/upload/{batchId}</code></td>
+<td>Drops a batch</td>
+</tr>
+<tr>
+<td>DELETE <code>/api/v1/upload/{batchId}/{fileId}</code></td>
+<td>Deletes a file from a batch</td>
+</tr>
+<tr>
+<td colspan="2"><strong>Uploading a File in Chunks</strong></td>
+</tr>
+<tr>
+<td>POST <code>/api/v1/upload/{batchId}/{fileIdx}</code></td>
+<td>Uploads a chunk (see below for details on the necessary headers)</td>
+</tr>
+<tr>
+<td>GET <code>/api/v1/upload/{batchId}/{fileIdx}</code></td>
+<td>Gets information about a chunked file</td>
+</tr>
+<tr>
+<td colspan="2"><strong>Using File from a Batch</strong></td>
+</tr>
+<tr>
+<td>POST <code>/api/v1/upload/{batchId}/execute/{operationId}</code></td>
+<td>Executes an Automation chain or operation using the blobs associated to a batch as input</td>
+</tr>
+<tr>
+<td>POST <code>/api/v1/upload/{batchId}/{fileIdx}/execute/{operationId}</code></td>
+<td>Executes an Automation chain or operation using a specific file inside the batch as input</td>
+</tr>
+</tbody>
+</table>
+
+## Uploading Files
+
+### Batch Initialization
+
+Before uploading any file, you need to initialize a batch, even if there is only one file to upload.
+
+This handshake phase is mandatory to acquire a server-side generated batch ID to be used in subsequent requests as part of the REST resource path.
+
+```
+POST http://NUXEO_SERVER/nuxeo/api/v1/upload/
+```
+
+This request returns a 201 CREATED status code with the following JSON data:
+
+```
+{"batchId": batchId}
+```
+
+The batch id can be seen as an upload session id, especially for a [resumable upload](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_810_howto-upload-file-nuxeo-using-rest-api_index).
+
+### Uploading a File
+
+You can do a simple POST with the payload containing your file, but a multipart encoded upload is also supported.
+
+```
+POST http://NUXEO_SERVER/nuxeo/api/v1/upload/{batchId}/{fileIdx}
+```
+
+The `batchId` is the batch identifier. You need to use the one returned by the batch initialization request, otherwise you will get a 404 Not Found status code.
+
+The `fileIdx` is the index of the file inside the batch. The file can be referenced later with this index and it keeps track of the client-side ordering, since the order in which the server receives the files may not be the same.
+
+The batch identifier should be common to all the files you want to upload and attach to the same batch.
+
+You also need to set some custom HTTP headers:
+
+<table width="75%" border="1" cellpadding="10" cellspacing="0">
+<thead>
+<tr>
+<th>Header name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>X-File-Name</code></td>
+<td>The name of the file</td>
+</tr>
+<tr>
+<td><code>X-File-Type</code></td>
+<td>The mime type of the file</td>
+</tr>
+<tr>
+<td><code>Content-Type</code></td>
+<td>Should be set to <code>application/octet-stream</code></td>
+</tr>
+<tr>
+<td><code>Content-Length</code></td>
+<td>The size of the file in bytes, required if your HTTP client doesn&#x27;t add this header, typically the Nuxeo <a href="https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_810_javascript-client_index">JavaScript Client</a></td>
+</tr>
+</tbody>
+</table>
+
+Returns a 201 CREATED status code with the following JSON data:
+
+```
+{"batchId": batchId, "fileIdx": fileIdx, "uploadType": "normal", "uploadedSize": xxx}
+```
+
+The value of the `uploadType` field is `normal` by default, it can be `chunked` if the file was uploaded in chunks.
+
+### Getting Information about the Batch Files
+
+```
+GET http://NUXEO_SERVER/nuxeo/api/v1/upload/{batchId}
+```
+
+Returns a 200 OK status code if the batch contains at least one file and a 204 No Content status code if the batch doesn't contain any file.
+
+JSON response data:
+
+```
+[{"name": file1, "size": yyy, "uploadType": "normal"}, {"name": file2, "size": zzz, "uploadType": "normal"}]
+```
+
+### Getting Information about a Specific Batch File
+
+```
+GET http://NUXEO_SERVER/nuxeo/api/v1/upload/{batchId}/{fileIdx}
+```
+
+Returns a 200 OK status code if the batch contains a file with the given index and a 404 Not Found status code otherwise.
+
+JSON response data:
+
+```
+{"name": xxx, "size": yyy, "uploadType": "normal"}
+```
+
+### Dropping a Batch
+
+```
+DELETE http://NUXEO_SERVER/nuxeo/api/v1/upload/{batchId}
+```
+
+Returns a 204 No Content status code with the following JSON data:
+
+```
+{"batchId": batchId, "dropped": "true"}
+```
+
+By default, executing a batch will automatically remove it. You can prevent this behavior by executing it with the header `X-Batch-No-Drop` set to `true`. In such a case, you have to take care of dropping the batch manually after you're done with it.
+
+### Deleting a File from a Batch
+
+```
+DELETE http://NUXEO_SERVER/nuxeo/api/v1/upload/{batchId}/{fileId}
+```
+
+Returns a 204 No Content and removes the file from the batch.
+
+## Uploading a File in Chunks
+
+Using a [resumable upload](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_810_howto-upload-file-nuxeo-using-rest-api_index) is useful otherwise uploading large files over a broken connection could take days.
+
+Chunking is a good idea because:
+
+- It allows you to manage upload resumption with enough granularity (restart with chunk x).
+- It allows multiplexing (upload on multiple TCP streams)
+- It allows you to overcome the limitations of some reverse proxies (limits the risk of having a POST considered as too big).
+
+### Uploading a Chunk
+
+As for uploading a whole file, you can do a simple POST with the payload containing your chunk.
+
+```
+POST http://NUXEO_SERVER/nuxeo/api/v1/upload/{batchId}/{fileIdx}
+```
+
+The `batchId` and `fileIdx` serve the same purpose as for uploading a whole file. They should be common to all the chunks you want to upload for a given file in the batch.
+
+You need to set the same HTTP headers as for a whole file, adding some extra ones:
+
+<table width="75%" border="1" cellpadding="10" cellspacing="0">
+<thead>
+<tr>
+<th>Header name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>X-Upload-Type</code></td>
+<td><code>chunked</code></td>
+</tr>
+<tr>
+<td><code>X-Upload-Chunk-Index</code></td>
+<td>Index of the chunk</td>
+</tr>
+<tr>
+<td><code>X-Upload-Chunk-Count</code></td>
+<td>Total chunk count</td>
+</tr>
+<tr>
+<td><code>X-File-Name</code></td>
+<td>Name of the file</td>
+</tr>
+<tr>
+<td><code>X-File-Size</code></td>
+<td>Size of the file in bytes</td>
+</tr>
+<tr>
+<td><code>X-File-Type</code></td>
+<td>Mime type of the file</td>
+</tr>
+<tr>
+<td><code>Content-Type</code></td>
+<td>Should be set to <code>application/octet-stream</code></td>
+</tr>
+<tr>
+<td><code>Content-Length</code></td>
+<td>Size of the chunk in bytes, required if your HTTP client doesn&#x27;t add this header, typically the Nuxeo <a href="https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_810_javascript-client_index">JavaScript Client</a></td>
+</tr>
+</tbody>
+</table>
+
+`X-Upload-Chunk-Index` must be the number of the chunk in the ordered list of chunks, starting from 0.
+
+For instance if the file is made of 5 chunks you will send 5 requests with the following headers and `i` between 0 and 4:
+
+- `X-Upload-Chunk-Index: i`
+- `X-Upload-Chunk-Count: 5`
+
+Optionally depending on the HTTP client you are using you might need to add the `Content-Length` header to specify the size of the chunk in bytes.
+
+For a file uploaded in one go, the chunks attached to the batch are stored on temporary disk storage until the batch is executed or dropped.
+
+Returns a 201 CREATED status code for a complete chunked file and a 308 Resume Incomplete status code for an incomplete chunked file.
+
+JSON response data:
+
+```
+{"batchId": batchId, "fileIdx": fileIdx, "uploadType": "chunked", "uploadedSize": xxx, "uploadedChunkIds": [0, 1, 2], "chunkCount": 5}
+```
+
+### Getting Information about a Chunked File
+
+```
+GET http://NUXEO_SERVER/nuxeo/api/v1/upload/{batchId}/{fileIdx}
+```
+
+Returns a 200 OK status code for a complete chunked file and a 308 Resume Incomplete status code for an incomplete chunked file. It is this specific 308 Resume Incomplete status code that lets you know that you either need to upload the missing chunks or to resume an interrupted file upload.
+
+If the batch doesn't contain any file with the given index, returns a 404 Not Found status code.
+
+JSON response data:
+
+```
+{"name": xxx, "size": yyy, "uploadType": "chunked", "uploadedChunkIds": [0, 1, 2, 4], "chunkCount": 5}
+```
+
+## Using Files From a Batch
+
+### Batch Execute
+
+You can execute an Automation chain or an Automation operation using the blobs associated to a batch as input.
+
+To place the blobs as input, call a specific batch operation by passing the `operationId` and `batchId` path parameters:
+
+```
+POST http://NUXEO_SERVER/nuxeo/api/v1/upload/{batchId}/execute/{operationId}
+Accept: application/json+nxentity, */*
+Content-Type: application/json+nxrequest; charset=UTF-8
+```
+
+```
+{"params": {"operationParam": "value", ...}, "context": {...}}
+```
+
+Optionally you can use the `fileIdx` path parameter to specify the index of the file inside the batch that you want to use as input of the chain or operation to execute.
+
+```
+POST http://NUXEO_SERVER/nuxeo/api/v1/upload/{batchId}/{fileIdx}/execute/{operationId}
+```
+
+This way of calling an Automation operation is actually used in the default UI to manage drag and drop:
+
+1. Files are progressively uploaded to the server:
+
+    - You can drop several sets of files,
+    - There is a maximum number of concurrent uploads.
+
+2. When upload is finished you can select the operation or chain to execute.
+
+More info about [Drag and Drop configuration](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_810_drag-and-drop-service-for-content-capture-html5-based_index).
+
+Sample code using the Java client:
+
+```
+// Get a Nuxeo client
+NuxeoClient nuxeoClient = new NuxeoClient(serverURL, username, password);
+
+// Upload a file
+BatchUpload batchUpload = nuxeoClient.fetchUploadManager();
+File file = new File("/file/to/upload");
+batchUpload = batchUpload.upload(file.getName(), file.length(), "text/plain", batchUpload.getBatchId(), "0", file);
+
+// Execute an Automation operation with the uploaded file as input
+Operation operation = nuxeoClient.automation("My.Operation")
+                                 .context("contextKey", contextValue)
+                                 .param("paramKey", paramValue);
+batchUpload.execute(operation);
+```
+
+### Referencing a Blob from a JSON Document Resource
+
+You can reference a Blob by its batch id and file index in the JSON document you're sending to the REST API.
+
+```
+{
+  "entity-type": "document",
+  "properties": {
+    "file:content": {
+      "upload-batch":"batchId-50b2ccb2-ce69-4fdc-b24e-b4ea8c155a05",
+      "upload-fileId":"0" // referencing the first file of the batch
+    }
+  }
+}
+```
+
+Sample code using the Java client:
+
+```
+Document doc = nuxeoClient.repository().fetchDocumentByPath("/my/document/path");
+doc.setPropertyValue("file:content", batchUpload.getBatchBlob());
+```
+
+## Learn More
+
+- Follow the course [Importing Files with the REST API](https://university.hyland.com/courses/e4138/importing-files-rest-api) at [Hyland University](https://university.hyland.com).
+- Test these endpoints on your local instance with [Nuxeo API Playground](http://nuxeo.github.io/api-playground/) (see documentation to configure your local instance).
+
+**Related Documentation**
+
+- [Transient Store](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_transient-store_index)

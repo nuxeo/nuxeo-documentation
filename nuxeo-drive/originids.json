@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "product": "Nuxeo Drive",
+  "product-id": "nuxeo-drive",
+  "documents": [
+    {
+      "path": "current/442-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_442-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\442-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/443-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_443-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\443-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/444-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_444-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\444-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/445-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_445-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\445-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/450-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_450-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\450-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/451-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_451-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\451-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.0.0-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.0.0-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.0.0-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.1.0-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.1.0-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.1.0-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.1.1-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.1.1-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.1.1-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.2.0-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.2.0-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.2.0-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.2.1-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.2.1-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.2.1-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.2.10-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.2.10-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.2.10-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.2.2-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.2.2-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.2.2-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.2.3-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.2.3-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.2.3-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.2.4-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.2.4-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.2.4-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.2.5-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.2.5-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.2.5-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.2.6-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.2.6-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.2.6-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.2.7-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.2.7-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.2.7-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.2.8-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.2.8-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.2.8-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.2.9-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.2.9-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.2.9-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.3.0-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.3.0-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.3.0-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.3.1-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.3.1-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.3.1-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.3.2-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.3.2-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.3.2-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.4.0-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.4.0-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.4.0-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.4.1-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.4.1-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.4.1-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.5.0-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.5.0-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.5.0-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.5.1-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.5.1-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.5.1-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/5.6.0-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_5.6.0-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\5.6.0-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/6.0.0-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_6.0.0-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\6.0.0-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/6.0.1-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_6.0.1-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\6.0.1-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/7.0.0-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_7.0.0-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\7.0.0-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/7.0.1-nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_7.0.1-nuxeo-drive-release-notes_index",
+      "source": "client-apps\\7.0.1-nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/how-to-configure-nuxeo-drive-globally/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_how-to-configure-nuxeo-drive-globally_index",
+      "source": "client-apps\\how-to-configure-nuxeo-drive-globally\\index.html"
+    },
+    {
+      "path": "current/how-to-customize-nuxeo-drive-versioning-policy/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_how-to-customize-nuxeo-drive-versioning-policy_index",
+      "source": "client-apps\\how-to-customize-nuxeo-drive-versioning-policy\\index.html"
+    },
+    {
+      "path": "current/how-to-customize-the-drive-metadata-edit-layouts/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_how-to-customize-the-drive-metadata-edit-layouts_index",
+      "source": "client-apps\\how-to-customize-the-drive-metadata-edit-layouts\\index.html"
+    },
+    {
+      "path": "current/how-to-manually-initialize-or-deploy-a-nuxeo-drive-instance/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_how-to-manually-initialize-or-deploy-a-nuxeo-drive-instance_index",
+      "source": "client-apps\\how-to-manually-initialize-or-deploy-a-nuxeo-drive-instance\\index.html"
+    },
+    {
+      "path": "current/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_nuxeo-drive_index",
+      "source": "client-apps\\nuxeo-drive\\index.html"
+    },
+    {
+      "path": "current/local-configuration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_local-configuration_index",
+      "source": "client-apps\\local-configuration\\index.html"
+    },
+    {
+      "path": "current/nuxeo-drive-architecture-recommendations-windows/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_nuxeo-drive-architecture-recommendations-windows_index",
+      "source": "client-apps\\nuxeo-drive-architecture-recommendations-windows\\index.html"
+    },
+    {
+      "path": "current/nuxeo-drive-configuration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_nuxeo-drive-configuration_index",
+      "source": "client-apps\\nuxeo-drive-configuration\\index.html"
+    },
+    {
+      "path": "current/nuxeo-drive-core-implementation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_nuxeo-drive-core-implementation_index",
+      "source": "client-apps\\nuxeo-drive-core-implementation\\index.html"
+    },
+    {
+      "path": "current/nuxeo-drive-direct-edit/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_nuxeo-drive-direct-edit_index",
+      "source": "client-apps\\nuxeo-drive-direct-edit\\index.html"
+    },
+    {
+      "path": "current/nuxeo-drive-direct-transfer/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_nuxeo-drive-direct-transfer_index",
+      "source": "client-apps\\nuxeo-drive-direct-transfer\\index.html"
+    },
+    {
+      "path": "current/nuxeo-drive-faq/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_nuxeo-drive-faq_index",
+      "source": "client-apps\\nuxeo-drive-faq\\index.html"
+    },
+    {
+      "path": "current/nuxeo-drive-metrics-documentation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_nuxeo-drive-metrics-documentation_index",
+      "source": "client-apps\\nuxeo-drive-metrics-documentation\\index.html"
+    },
+    {
+      "path": "current/nuxeo-drive-release-cycle/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_nuxeo-drive-release-cycle_index",
+      "source": "client-apps\\nuxeo-drive-release-cycle\\index.html"
+    },
+    {
+      "path": "current/nuxeo-drive-release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_nuxeo-drive-release-notes_index",
+      "source": "client-apps\\nuxeo-drive-release-notes\\index.html"
+    },
+    {
+      "path": "current/nuxeo-drive-sync/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_nuxeo-drive-sync_index",
+      "source": "client-apps\\nuxeo-drive-sync\\index.html"
+    },
+    {
+      "path": "current/nuxeo-drive-tutorials/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_nuxeo-drive-tutorials_index",
+      "source": "client-apps\\nuxeo-drive-tutorials\\index.html"
+    },
+    {
+      "path": "current/nuxeo-drive-update-site/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_nuxeo-drive-update-site_index",
+      "source": "client-apps\\nuxeo-drive-update-site\\index.html"
+    },
+    {
+      "path": "current/parameters/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-apps_parameters_index",
+      "source": "client-apps\\parameters\\index.html"
+    }
+  ]
+}

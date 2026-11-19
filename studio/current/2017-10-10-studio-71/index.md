@@ -1,0 +1,18 @@
+---
+"ft:title": "October 10, 2017"
+"ft:originId": "nuxeo_studio_2017-10-10-studio-71_index"
+---
+<!-- source: studio\2017-10-10-studio-71\index.html -->
+
+This version focuses on speed optimization: improvement of branch list loading time; ability to remove old releases.
+
+## Branches Listing Optimization
+
+Branches listing screen has been optimized with this version, leading to an average 90% speed gain on larger projects with a hundred branches or more. It is also made to scale: feel free to create as many branches as you need.
+
+## Noticeable Bug Fixes
+
+- Older releases can now be deleted ([NXS-4171](https://jira.nuxeo.com/browse/NXS-4171)).
+- In event handlers, "current user is member of" tooltip is now accurate ([NXS-4249](https://jira.nuxeo.com/browse/NXS-4249)).
+
+[More information about bugs fixed in this version](https://jira.nuxeo.com/issues/?jql=project%20%3D%20NXS%20AND%20fixVersion%20%3D%20%2271%22) is available in our bugtracking tool.

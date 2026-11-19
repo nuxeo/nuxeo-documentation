@@ -1,0 +1,104 @@
+---
+"ft:title": "Redis Configuration"
+"ft:originId": "nuxeo_nxdoc_810_redis-configuration_index"
+---
+<!-- source: nxdoc\810\redis-configuration\index.html -->
+
+Nuxeo instances should be configured with a Redis server (in addition to the regular SQL database) in the following cases:
+
+1. When it's important that asynchronous jobs not yet executed be kept across server restarts.
+2. In cluster mode to allow:
+
+    - Execution of some asynchronous jobs on dedicated nodes (for instance image conversion or fulltext extraction).
+    - A distributed [Transient Store](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_810_transient-store_index), required for [Batch Upload](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_810_batch-upload-endpoint_index) and [Asynchronous Conversion Works](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_810_conversion_index).
+    - Relying on the `RedisCache` as a distributed implementation of the [Nuxeo Drive](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_810_nuxeo-drive_index) synchronization roots cache.
+    - [Cluster cache invalidations](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_810_nuxeo-and-redis_index)
+
+
+For a robust production instance, the first point is always necessary, which means that Redis should always be used.
+
+Visit [the Nuxeo and Redis page](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_810_nuxeo-and-redis_index) for more information.
+
+## Configuring Redis
+
+The Nuxeo Platform supports the following Redis versions:
+
+<table width="75%" border="1" cellpadding="10" cellspacing="0">
+<thead>
+<tr>
+<th></th>
+<th>Nuxeo Platform LTS 2016</th>
+<th>Nuxeo Platform LTS 2015</th>
+<th>Nuxeo Platform 6.0</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Redis</strong></td>
+<td>2.8.x <br> 3.0.x<br> 3.2.x<br> 4.0.x</td>
+<td>2.8.x<br> 3.0.x<br> 3.2.x<br> 4.0.x</td>
+<td>2.8</td>
+</tr>
+</tbody>
+</table>
+
+The following Redis configuration points should be checked:
+
+- The server memory should be enough to hold the Redis database (the size depends on the usage: transient store, cache, the backlog of asynchronous jobs).
+- [Redis persistence](http://redis.io/topics/persistence) should be configured appropriately for the level of service required. In particular the RDB files should be used as backups and periodically saved offsite.
+- [Redis master-slave replication](http://redis.io/topics/replication) should be set up, for robustness (fast disaster recovery). Note that Nuxeo Platform 5.8 does not yet know how to use the slaves for read-only operation.
+
+## Configuring Nuxeo for Redis
+
+To make the Nuxeo Platform use Redis, you must activate the following in `bin/nuxeo.conf`:
+
+```
+nuxeo.redis.enabled=true
+nuxeo.redis.host=redishost
+```
+
+The `nuxeo.redis.host` must be the hostname or IP address of your master Redis server. All the Nuxeo instances in a Nuxeo cluster must of course point to the same Redis server.
+
+Also available are (with defaults):
+
+```
+nuxeo.redis.port=6379
+nuxeo.redis.prefix=nuxeo:
+nuxeo.redis.password=
+nuxeo.redis.database=0
+nuxeo.redis.timeout=2000
+nuxeo.redis.maxTotal=16
+nuxeo.redis.maxIdle=8
+nuxeo.work.queuing=redis
+```
+
+The `nuxeo.redis.port` is self-explanatory, 6379 is the value for a default Redis installation.
+
+The `nuxeo.redis.prefix` is the prefix used for all Nuxeo keys stored and read in Redis. This allows you to use a single Redis server between several Nuxeo cluster installations by having a different prefix for each cluster, but this is not really recommended. All keys used for Work queue management have `work:` added after this prefix. Those related to caching use `cache:` after this prefix. For locking, `lock:` followed by the repository name is used.
+
+The `nuxeo.redis.password`, `nuxeo.redis.database` and `nuxeo.redis.timeout` are standard Redis parameters, although rarely used.
+
+`nuxeo.redis.maxTotal` sets the maximum size of the Redis connections pool (available since 8.2).
+
+`nuxeo.redis.maxIdle` sets the maximum number of Redis idle connections in the pool (available since since 8.2).
+
+When `nuxeo.redis.enabled=true` then the following is automatically activated as well: `nuxeo.work.queuing=redis`. (As of Nuxeo Platform 5.8, work queuing is the only use of Redis in the standard Nuxeo modules, so it makes sense to activate both together.)
+
+To activate the Redis [cluster invalidation](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_810_nuxeo-and-redis_index) in cluster mode you need to add:
+
+```
+repository.clustering.invalidation=redis
+```
+
+## High Availability
+
+If needed, you may configure nuxeo for resolving the Redis server through sentinels.
+
+```
+nuxeo.redis.ha.enabled=true
+nuxeo.redis.ha.master=mymaster
+nuxeo.redis.ha.hosts=sentinel1,sentinel2,....
+nuxeo.redis.ha.port=26379
+```
+
+Nuxeo will ask sentinel hosts in the declaring order at port 26379 for the server mymaster.

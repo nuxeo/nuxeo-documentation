@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "product": "Nuxeo Design Guidelines",
+  "product-id": "nuxeo-design-guidelines",
+  "documents": [
+    {
+      "path": "current/buttons/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_buttons_index",
+      "source": "design\\buttons\\index.html"
+    },
+    {
+      "path": "current/card/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_card_index",
+      "source": "design\\card\\index.html"
+    },
+    {
+      "path": "current/checkboxes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_checkboxes_index",
+      "source": "design\\checkboxes\\index.html"
+    },
+    {
+      "path": "current/color/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_color_index",
+      "source": "design\\color\\index.html"
+    },
+    {
+      "path": "current/components/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_components_index",
+      "source": "design\\components\\index.html"
+    },
+    {
+      "path": "current/dark-theme-buttons/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_dark-theme-buttons_index",
+      "source": "design\\dark-theme-buttons\\index.html"
+    },
+    {
+      "path": "current/dark-theme-notification/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_dark-theme-notification_index",
+      "source": "design\\dark-theme-notification\\index.html"
+    },
+    {
+      "path": "current/dark-theme/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_dark-theme_index",
+      "source": "design\\dark-theme\\index.html"
+    },
+    {
+      "path": "current/default-theme-buttons/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_default-theme-buttons_index",
+      "source": "design\\default-theme-buttons\\index.html"
+    },
+    {
+      "path": "current/default-theme-notification/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_default-theme-notification_index",
+      "source": "design\\default-theme-notification\\index.html"
+    },
+    {
+      "path": "current/default-theme/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_default-theme_index",
+      "source": "design\\default-theme\\index.html"
+    },
+    {
+      "path": "current/dropzone/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_dropzone_index",
+      "source": "design\\dropzone\\index.html"
+    },
+    {
+      "path": "current/file-uploader/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_file-uploader_index",
+      "source": "design\\file-uploader\\index.html"
+    },
+    {
+      "path": "current/form/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_form_index",
+      "source": "design\\form\\index.html"
+    },
+    {
+      "path": "current/icons/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_icons_index",
+      "source": "design\\icons\\index.html"
+    },
+    {
+      "path": "current/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_index",
+      "source": "design\\index.html"
+    },
+    {
+      "path": "current/light-theme/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_light-theme_index",
+      "source": "design\\light-theme\\index.html"
+    },
+    {
+      "path": "current/modal-dialogs/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_modal-dialogs_index",
+      "source": "design\\modal-dialogs\\index.html"
+    },
+    {
+      "path": "current/notification/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_notification_index",
+      "source": "design\\notification\\index.html"
+    },
+    {
+      "path": "current/radio-button/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_radio-button_index",
+      "source": "design\\radio-button\\index.html"
+    },
+    {
+      "path": "current/select/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_select_index",
+      "source": "design\\select\\index.html"
+    },
+    {
+      "path": "current/selectivity/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_selectivity_index",
+      "source": "design\\selectivity\\index.html"
+    },
+    {
+      "path": "current/spacing/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_spacing_index",
+      "source": "design\\spacing\\index.html"
+    },
+    {
+      "path": "current/style-buttons/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_style-buttons_index",
+      "source": "design\\style-buttons\\index.html"
+    },
+    {
+      "path": "current/style-card/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_style-card_index",
+      "source": "design\\style-card\\index.html"
+    },
+    {
+      "path": "current/style-dropzone/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_style-dropzone_index",
+      "source": "design\\style-dropzone\\index.html"
+    },
+    {
+      "path": "current/style-modal-dialogs/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_style-modal-dialogs_index",
+      "source": "design\\style-modal-dialogs\\index.html"
+    },
+    {
+      "path": "current/style-notification/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_style-notification_index",
+      "source": "design\\style-notification\\index.html"
+    },
+    {
+      "path": "current/toggle/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_toggle_index",
+      "source": "design\\toggle\\index.html"
+    },
+    {
+      "path": "current/typography/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_typography_index",
+      "source": "design\\typography\\index.html"
+    },
+    {
+      "path": "current/visual-design-guidelines/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_design_visual-design-guidelines_index",
+      "source": "design\\visual-design-guidelines\\index.html"
+    }
+  ]
+}

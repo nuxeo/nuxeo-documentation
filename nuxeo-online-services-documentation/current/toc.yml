@@ -1,0 +1,37 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "documentation-notice/index.md"
+      - filepath: "nuxeo-marketplace/index.md"
+        children:
+          - filepath: "delivering-a-customization-package-through-the-nuxeo-marketplace/index.md"
+          - filepath: "marketplace-faq/index.md"
+      - filepath: "nuxeo-online-services-portal/index.md"
+      - filepath: "nuxeo-studio/index.md"
+      - filepath: "nuxeoio/index.md"
+      - filepath: "support-jira/index.md"
+        children:
+          - filepath: "french-support-documentation/index.md"
+            children:
+              - filepath: "gerer-vos-tickets-de-support/index.md"
+                children:
+                  - filepath: "comment-interagir-avec-un-ticket/index.md"
+                  - filepath: "comment-remplir-un-ticket-jira/index.md"
+                  - filepath: "suivi-des-tickets-client/index.md"
+          - filepath: "how-to-fill-a-jira-ticket/index.md"
+          - filepath: "jira-tickets-workflow/index.md"
+          - filepath: "ticket-follow-up/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Nuxeo Online Services Documentation"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Nuxeo Online Services Documentation"
+  - key: "vrm_release"
+    value: "Current"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ft:originId"
+    value: "nuxeo_connect_index"

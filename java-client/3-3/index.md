@@ -1,0 +1,70 @@
+---
+"ft:title": "Java Client"
+"prodname": "Nuxeo"
+"component": "Client SDKs"
+"vrm_release": "3.3"
+"ft:locale": "en-US"
+"ft:originId": "nuxeo_client-java_3.3_index"
+---
+<!-- source: client-java\3.3\index.html -->
+
+The Nuxeo Java Client is a Java client library for Nuxeo REST API.
+
+It is compatible with all Nuxeo versions as of LTS 2015.
+
+## Getting Started
+
+Follow this [tutorial](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_setting-up-your-nuxeo-environment_index) to have a running Nuxeo instance on your local machine.
+
+## Installation
+
+To use nuxeo-java-client, you can download it from our Nexus: [Nuxeo Client Library 3.3.0](https://maven.nuxeo.org/nexus/#nexus-search;gav%7Eorg.nuxeo.client%7Enuxeo-java-client%7E3.3.0%7Ejar%7E).
+
+If you use Maven, you need to have nuxeo-java-client as dependency:
+
+```
+<dependency>
+  <groupId>org.nuxeo.client</groupId>
+  <artifactId>nuxeo-java-client</artifactId>
+  <version>3.3.0</version>
+</dependency>
+
+<repository>
+  <id>public-releases</id>
+  <url>http://maven.nuxeo.com/nexus/content/repositories/public-releases/</url>
+</repository>
+```
+
+## Client Creation
+
+Nuxeo Java Client is created with help of its `Builder`. Once every options are submitted, last step is to build the client and test the connection to Nuxeo Server:
+
+```
+NuxeoClient client = new NuxeoClient.Builder()
+                                    .url("http://localhost:8080/nuxeo")
+                                    .authentication("Administrator", "Administrator")
+                                    .schemas("*") // fetch all document schemas
+                                    .connect();
+```
+
+Client is now ready to execute requests to Nuxeo Server. After its creation, it will contain the current Nuxeo user and the Nuxeo Server version.
+
+More documentation about client [options](https://docs.hyland.com/access?ft:originId=nuxeo_client-java_3.3_configuration_index).
+
+## Fetch Your First Document
+
+Below is how we can retrieve default domain from a stock Nuxeo Server:
+
+```
+Document domain = client.repository().fetchDocumentByPath("/default-domain");
+String title = domain.getPropertyValue("dc:title"); // should be equal to "Domain"
+```
+
+## Compatibility
+
+The 3.3 Nuxeo Java Client version is compatible with Java 7 and greater.
+
+**Related sections in this documentation**
+
+- [Nuxeo - Getting Started](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_getting-started_index)
+- [Nuxeo - Setting up your environment](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_setting-up-your-nuxeo-environment_index)

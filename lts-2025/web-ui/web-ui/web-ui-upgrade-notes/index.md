@@ -1,0 +1,64 @@
+---
+"ft:title": "Web UI Upgrade Notes"
+"ft:originId": "nuxeo_nxdoc_web-ui-upgrade-notes_index"
+---
+<!-- source: nxdoc\web-ui-upgrade-notes\index.html -->
+
+!!! Tip
+    **Upgrade Notes:** This page mentions how to do a technical upgrade. Have a look at the [release notes](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_web-ui-release-notes_index) to see what's new.
+
+
+## Upgrading Web UI from LTS 2023 to LTS 2025
+
+Upgrading Web UI from LTS 2023 to LTS 2025 is a transparent process. It uses the same codebase as its LTS 2023 counterpart and requires no specific upgrade process.
+
+#### Studio Projects
+
+Studio configuration for Web UI is made to be compatible and does not need to be migrated. You simply need to update your dependencies in the [application definition](https://docs.hyland.com/access?ft:originId=nuxeo_studio_application-definition_index) screen to their LTS 2025 counterpart in order to generate a package that will be compatible with LTS 2025.
+
+## Upgrading from NodeJS 18 to NodeJS 22 for Functional tests.
+
+Starting from Web UI version `2025.5.0` (released on July 23, 2025), Nuxeo Web UI functional tests will officially support Node.js 22, in addition to Node.js 18. This means our test stack has been validated on both versions, ensuring compatibility moving forward.
+
+### Why Are You Doing This?
+
+Keeping up with the latest Node.js LTS versions ensure better performance, security, and compatibility with the evolving JavaScript ecosystem. Node.js 22 introduces modern JavaScript improvements that we want to leverage in our tooling and test infrastructure — such as native ES Modules (ESM), enhanced diagnostics, and better performance optimizations. Additionally, Node.js 18 is reaching its end of active support from the Node.js maintainers (End-of-Life: April 2025). To maintain a secure and future-proof test stack, it’s important to move forward to a supported LTS version.
+
+### What Is the Impact? Does It Impact My Projects?
+
+This upgrade is transparent for most users. However, if you wish to upgrade to NodeJS 22 you may need to update your code only if all of the following apply:
+
+- Your project includes custom UI functional tests.
+- These tests are built on top of the Nuxeo Web UI testing stack. These UI functional tests leverage the [functional test stack provided by Nuxeo Web UI](https://github.com/nuxeo/nuxeo-web-ui/tree/lts-2025/ftest).
+- Your tests are not yet using ECMAScript Modules (ESM) and rely on CommonJS (require) syntax.
+
+If you’re using only our default tests or haven’t written custom functional tests, you can safely ignore this notice.
+
+### How Can I Test and Get Ready?
+
+If you have custom functional tests and want them to work with Node.js 22, you’ll need to address two major changes introduced by the shift to ESM:
+
+1. require() Is No Longer Supported In ESM-based Node.js environments (which is default from Node.js 22), you must use import instead of require().
+2. Explicit .js File Extensions Required When using import, you must include the file extension explicitly (for example, .js) in relative paths.
+
+Failing to do this will result in module resolution errors in Node.js 22.
+
+First, you will need to get the appropriate version and source code to test this out.
+
+A dedicated version of Nuxeo Web UI is provided for you to test this change. To leverage it, you need to request the following package in your dependencies: `nuxeo-web-ui-2025.5.0`
+
+If your instance is not connected to internet, you can also retrieve this [Web UI NodeJS 18 upgrade test package for LTS 2025](https://connect.nuxeo.com/nuxeo/site/marketplace/package/nuxeo-web-ui?version=2025.5.0) directly from the marketplace.
+
+The [related source code](https://github.com/nuxeo/nuxeo-web-ui/releases/tag/v2025.5.0) is available on GitHub.
+
+With this, you should be able to update your code.
+
+### What Happens if I'm Not Ready in Time?
+
+You can still run your tests using Node.js 18 if you're not ready to adopt Node.js 22 yet. Both versions are compatible with Web UI 2025.5.0. However, future releases may eventually drop Node.js 18 support, so early adoption is encouraged. To stay on Node.js 18 temporarily, you don’t need to do anything special — just continue using your current test setup until you’re ready to migrate.
+
+Nuxeo Server can still be updated independently with newer versions to benefit from the latest updates, fixes and potential security fixes.
+
+### Can I Upgrade to LTS 2025 Without Doing This First?
+
+Yes. This change is independent of any LTS upgrades to the Nuxeo Platform. You can upgrade your Nuxeo Server version to LTS 2025 while still running Web UI functional tests using Node.js 18 — but again, we recommend preparing your codebase for Node.js 22 compatibility to future-proof your stack.

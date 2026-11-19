@@ -1,0 +1,46 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "quick-overview/index.md"
+      - filepath: "tracks/index.md"
+        children:
+          - filepath: "discover-nuxeo-platform-apis/index.md"
+            children:
+              - filepath: "setting-up-your-nuxeo-environment/index.md"
+              - filepath: "setting-up-your-javascript-environment/index.md"
+              - filepath: "manipulating-documents/index.md"
+              - filepath: "handling-permissions/index.md"
+              - filepath: "managing-files/index.md"
+              - filepath: "retrieving-audit-log/index.md"
+              - filepath: "using-renditions/index.md"
+              - filepath: "using-workflows/index.md"
+              - filepath: "using-automation/index.md"
+          - filepath: "first-package-with-studio/index.md"
+          - filepath: "develop-your-own-java-code/index.md"
+          - filepath: "package-publish-deploy-hotreload/index.md"
+      - filepath: "use-cases/index.md"
+        children:
+          - filepath: "bootstrap-your-document-management-project/index.md"
+          - filepath: "bootstrap-your-case-management-project/index.md"
+      - filepath: "best-practices/index.md"
+        children:
+          - filepath: "choosing-how-to-import-data-in-the-nuxeo-platform/index.md"
+          - filepath: "understand-expression-and-scripting-languages-used-in-nuxeo/index.md"
+      - filepath: "essential-nuxeo-platform-terminology/index.md"
+      - filepath: "how-to-index/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Getting Started"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Getting Started"
+  - key: "vrm_release"
+    value: "LTS 2021"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ArchiveStatus"
+    value: "Archived"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_2021_getting-started_index"

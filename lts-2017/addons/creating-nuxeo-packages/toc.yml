@@ -1,0 +1,22 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "package-manifest/index.md"
+      - filepath: "packaging-examples/index.md"
+      - filepath: "scripting-commands/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Creating Nuxeo Packages"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Addons"
+  - key: "vrm_release"
+    value: "LTS 2017"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ArchiveStatus"
+    value: "Archived"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_910_creating-nuxeo-packages_index"

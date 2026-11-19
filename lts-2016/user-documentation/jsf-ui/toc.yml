@@ -1,0 +1,63 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "nuxeo-platform-concepts/index.md"
+      - filepath: "user-home/index.md"
+        children:
+          - filepath: "user-preferences/index.md"
+      - filepath: "browsing-content/index.md"
+        children:
+          - filepath: "collections/index.md"
+          - filepath: "tags/index.md"
+          - filepath: "preview/index.md"
+      - filepath: "managing-permissions/index.md"
+      - filepath: "document-types/index.md"
+        children:
+          - filepath: "attachments-pages/index.md"
+          - filepath: "using-workspace-templates/index.md"
+      - filepath: "creating-content/index.md"
+      - filepath: "editing-content/index.md"
+        children:
+          - filepath: "working-with-webdav/index.md"
+      - filepath: "traceability/index.md"
+      - filepath: "deleting-content/index.md"
+      - filepath: "collaborative-features/index.md"
+      - filepath: "searching-the-nuxeo-platform/index.md"
+        children:
+          - filepath: "default-search/index.md"
+          - filepath: "quick-search/index.md"
+          - filepath: "saved-searches/index.md"
+      - filepath: "workflows/index.md"
+        children:
+          - filepath: "serial-document-workflow/index.md"
+          - filepath: "parallel-document-workflow/index.md"
+          - filepath: "delegating-a-task/index.md"
+          - filepath: "reassigning-a-task/index.md"
+          - filepath: "abandoning-a-workflow/index.md"
+      - filepath: "publishing-content/index.md"
+      - filepath: "exporting-documents/index.md"
+      - filepath: "local-configuration/index.md"
+      - filepath: "managing-your-nuxeo-application/index.md"
+        children:
+          - filepath: "managing-users-and-groups/index.md"
+          - filepath: "managing-vocabularies/index.md"
+            children:
+              - filepath: "how-to-add-new-relation-types/index.md"
+      - filepath: "digital-asset-management-with-the-nuxeo-platform/index.md"
+      - filepath: "case-management-with-the-nuxeo-platform/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "JSF UI"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "User Documentation"
+  - key: "vrm_release"
+    value: "LTS 2016"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ArchiveStatus"
+    value: "Archived"
+  - key: "ft:originId"
+    value: "nuxeo_userdoc_810_jsf-ui_index"

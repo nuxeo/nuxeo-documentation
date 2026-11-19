@@ -1,0 +1,29 @@
+---
+"ft:title": "HOWTO: Activate UI Development Mode"
+"ft:originId": "nuxeo_nxdoc_1010_how-to-activate-ui-development-mode_index"
+---
+<!-- source: nxdoc\1010\how-to-activate-ui-development-mode\index.html -->
+
+The following steps will allow you to activate the UI development mode. This mode displays additional information about rendered layouts/widgets.
+
+1. Set up the dev mode, the process is detailed on the page [Supporting Hot Reload](https://docs.hyland.com/access?ft:originId=nuxeo_corg_supporting-hot-reload_index).
+2. Click on the link **Activate UI Development Mode**.
+
+    <img src="../images/linkActivate.png" alt="image" width="600">
+
+3. To get the information of an element in the UI, keep the 'shift' key pressed and mouse hover the element you are looking for. A panel will display the information at the bottom of the page. This is very useful when you want to know the id of an element or its category.
+
+    <img src="../images/displayWidget.png" alt="image" width="600">
+
+
+**Related How-Tos**
+
+- [HOWTO: Add a New Action Category on a Document Tab](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_1010_how-to-add-a-new-action-category-on-a-document-tab_index)
+- [HOWTO: Hide a Tab, a Link or a Button for a Group or a User](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_1010_how-to-hide-a-tab-a-link-or-a-button-for-a-group-or-a-user_index)
+- [How-To Index](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_1010_how-to-index_index)
+
+**Related Documentation**
+
+- [Filters and Access Controls](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_1010_filters-and-access-controls_index)
+- [Theme](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_1010_theme_index)
+- [User actions categories](https://docs.hyland.com/access?ft:originId=nuxeo_studio_user-actions-categories_index)
