@@ -1,0 +1,21 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "nuxeo-ai-release-notes/index.md"
+        children:
+          - filepath: "nuxeo-ai-5-0-0/index.md"
+          - filepath: "nuxeo-ai-5-0-2/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Nuxeo AI"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Addons"
+  - key: "vrm_release"
+    value: "LTS 2025"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_nuxeo-ai_index"

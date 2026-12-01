@@ -1,0 +1,26 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "nuxeo-retention-installation/index.md"
+        children:
+          - filepath: "nuxeo-retention-installation-standard/index.md"
+          - filepath: "nuxeo-retention-installation-strict/index.md"
+      - filepath: "nuxeo-retention-functional-overview/index.md"
+      - filepath: "nuxeo-retention-technical-overview/index.md"
+      - filepath: "nuxeo-retention-ensure-file-deletion-traceability/index.md"
+      - filepath: "nuxeo-retention-howto-undeclare-records/index.md"
+      - filepath: "nuxeo-retention-howto-retain-multiple-blobs/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Nuxeo Retention Management"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Addons"
+  - key: "vrm_release"
+    value: "LTS 2025"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_nuxeo-retention-management_index"

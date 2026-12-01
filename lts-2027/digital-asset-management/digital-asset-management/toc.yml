@@ -1,0 +1,27 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "upload-and-store/index.md"
+      - filepath: "manage-and-organize/index.md"
+      - filepath: "search-and-find/index.md"
+      - filepath: "share-and-distribute/index.md"
+      - filepath: "digital-asset-management-dam/index.md"
+        children:
+          - filepath: "alternative-command-parameters-for-prores-codec-users/index.md"
+          - filepath: "how-to-contribute-a-new-video-conversion/index.md"
+          - filepath: "how-to-contribute-picture-conversions/index.md"
+          - filepath: "supported-file-formats/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Digital Asset Management"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Digital Asset Management"
+  - key: "vrm_release"
+    value: "LTS 2025"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_dam_index"
