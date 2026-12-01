@@ -1,0 +1,18 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "how-to-enable-quotas-on-document-types/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Nuxeo Quota"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Addons"
+  - key: "vrm_release"
+    value: "LTS 2025"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_nuxeo-quota_index"

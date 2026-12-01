@@ -1,0 +1,79 @@
+---
+"ft:title": "Working with WebDAV"
+"ft:originId": "nuxeo_nxdoc_working-with-webdav_index"
+---
+<!-- source: nxdoc\working-with-webdav\index.html -->
+
+!!! Note
+    This addon is deprecated since Nuxeo Platform LTS 2019.
+
+
+After installing the `nuxeo-webdav` package, you just need to add the Nuxeo Platform as a network drive. You will then be able to perform the following actions on Nuxeo MS Office documents from your OS desktop directly:
+
+- Create documents and folders
+- Edit documents
+- Move documents and folders
+
+!!! Tip
+    **Nuxeo Drive:** There are several known limitations with using the WebDAV protocol on Windows machines to connect to the Nuxeo Platform, such as temporary files that are stored in the Nuxeo Platform, technical name displayed instead of title of the document, and so on. We do not recommend mounting WebDAV drives on Windows machines except for specific use cases. The behavior can vary depending on the version of Windows and service pack. We recommend you to pay attention to [Nuxeo Drive](https://docs.hyland.com/access?ft:originId=nuxeo_client-apps_nuxeo-drive_index) that can offer you a file system access style without the above mentioned drawbacks.
+
+
+### Adding the Nuxeo Platform as an External Drive
+
+Depending on your OS, the steps to follow so that the Nuxeo Platform is seen by the OS as an external drive are different.
+
+!!! Note
+    **Requirement:** The first time you do the mapping, make sure that you have already logged in to the web interface once. This is required to setup the Windows authentication protocol.
+
+
+#### Mapping a Network Drive from Windows Explorer
+
+1. Open the Windows Explorer.
+2. Click **Map network drive**.
+3. Choose a Drive letter.
+4. In **Folder**, type the address of your Nuxeo application adding the **site/dav/** suffix, for instance `https://NUXEO_SERVER/nuxeo/site/dav/`. Make sure **Connect using different credentials** is selected.
+5. Click on **Finish**. A connect window opens.
+6. Type your login and your password and click on the **OK** button.
+
+#### Connecting to the Nuxeo Platform from macOS Finder
+
+1. From the Finder open the **Connect to Server** popup.
+2. Type the address of your Nuxeo application adding the **site/dav/** suffix, for instance `https://NUXEO_SERVER/nuxeo/site/dav/`.
+3. A connect window opens. Type your login and your password and click on the **OK** button.
+
+#### Connecting to the Nuxeo Platform from Linux
+
+The package comes with a default configuration which supports only a few clients. On Linux, it supports:
+
+- cadaver, which enables you to browse the content of the Nuxeo application in command line like you would do with a FTP server
+- davfs, which enables your to mount the Nuxeo Platform and see it as a file system directory
+
+It is possible to configure the application to work with other WebDAV clients.
+
+### Browsing the Nuxeo Platform from Your OS
+
+After you added the Nuxeo application as an external drive, you can browse the content of the Nuxeo Platform from your OS. You can see:
+
+- Workspaces
+- Folders
+- Templates
+- Files
+- Notes
+- Pictures
+
+### Editing Documents
+
+You can edit office documents available in your Nuxeo workspaces and folders from your OS, like any other local documents. The document is automatically locked in the Nuxeo Platform. When you save your modifications, they are saved in the Nuxeo Platform directly. When done, closing the document will unlock the document in the Nuxeo Platform.
+
+### Creating Content in the Nuxeo Platform
+
+You can create folders and documents in the Nuxeo Platform from your desktop. To create documents in a Nuxeo folder or workspace, you can:
+
+- Drag and drop files from a local folder into the target Nuxeo folder
+- Create the document in the native office application and save it in the Nuxeo folder
+
+You can then create, copy and move documents and folders in the Nuxeo Platform via the Windows Explorer or Mac Finder the same way you would do in a local folder.
+
+**Related Documentation**
+
+- [WebDAV developer documentation](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_nuxeo-webdav_index)

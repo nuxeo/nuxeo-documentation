@@ -1,0 +1,29 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "nuxeo-enhanced-viewer-installation/index.md"
+      - filepath: "how-to-import-documents-with-annotations/index.md"
+      - filepath: "how-to-set-enhanced-viewer-as-default-document-preview/index.md"
+      - filepath: "how-to-use-content-redaction/index.md"
+      - filepath: "how-to-use-renditions-on-nev/index.md"
+      - filepath: "nuxeo-enhanced-viewer-release-notes/index.md"
+        children:
+          - filepath: "nuxeo-enhanced-viewer-release-notes-2-3-0/index.md"
+          - filepath: "nuxeo-enhanced-viewer-release-notes-2025-2-0/index.md"
+          - filepath: "nuxeo-enhanced-viewer-release-notes-2025-1-0/index.md"
+          - filepath: "nuxeo-enhanced-viewer-release-notes-2025-0-0/index.md"
+          - filepath: "nuxeo-enhanced-viewer-release-notes-2021-1-1/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Nuxeo Enhanced Viewer"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Addons"
+  - key: "vrm_release"
+    value: "LTS 2025"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ft:originId"
+    value: "nuxeo_nxdoc_nuxeo-enhanced-viewer_index"
