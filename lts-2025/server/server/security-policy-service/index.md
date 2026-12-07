@@ -55,7 +55,7 @@ The `getQueryTransformer(repositoryName, "CMISQL")` method returns a `SecurityPo
 
 ### Search Passthrough Check
 
-Nuxeo [Search Passthrough](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_elasticsearch-passthrough_index) filters queries using indexed ACLs. The default filter does not invoke security-policy query transformers (`getQueryTransformer`) or permission checks (`checkPermission`).
+Nuxeo [Search Passthrough](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_elasticsearch-passthrough_index) filters query using indexed ACLs. The default filter does not invoke security-policy query transformers (`getQueryTransformer`) or permission checks (`checkPermission`).
 
 !!! Caution
     The default Search Passthrough filter enforces indexed ACLs only. It does not apply custom security policies, even when they are expressible in NXQL. If a custom security policy restricts document visibility, do not enable Search Passthrough unless a custom passthrough filter enforces equivalent restrictions. This limitation applies to both returned documents and aggregation results.
