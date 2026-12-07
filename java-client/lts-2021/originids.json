@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "version": "LTS 2021",
+  "version-id": "lts-2021",
+  "documents": [
+    {
+      "path": "index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_2021_java-client_index",
+      "source": "nxdoc\\2021\\java-client\\index.html"
+    }
+  ]
+}

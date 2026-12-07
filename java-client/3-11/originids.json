@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "version": "3.11",
+  "version-id": "3-11",
+  "documents": [
+    {
+      "path": "advanced-usage/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.11_advanced-usage_index",
+      "source": "client-java\\3.11\\advanced-usage\\index.html"
+    },
+    {
+      "path": "authentication/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.11_authentication_index",
+      "source": "client-java\\3.11\\authentication\\index.html"
+    },
+    {
+      "path": "automation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.11_automation_index",
+      "source": "client-java\\3.11\\automation\\index.html"
+    },
+    {
+      "path": "blob/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.11_blob_index",
+      "source": "client-java\\3.11\\blob\\index.html"
+    },
+    {
+      "path": "configuration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.11_configuration_index",
+      "source": "client-java\\3.11\\configuration\\index.html"
+    },
+    {
+      "path": "directory/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.11_directory_index",
+      "source": "client-java\\3.11\\directory\\index.html"
+    },
+    {
+      "path": "document/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.11_document_index",
+      "source": "client-java\\3.11\\document\\index.html"
+    },
+    {
+      "path": "index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.11_index",
+      "source": "client-java\\3.11\\index.html"
+    },
+    {
+      "path": "user-group/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.11_user-group_index",
+      "source": "client-java\\3.11\\user-group\\index.html"
+    },
+    {
+      "path": "workflow/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.11_workflow_index",
+      "source": "client-java\\3.11\\workflow\\index.html"
+    }
+  ]
+}

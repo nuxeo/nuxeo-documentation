@@ -1,106 +1,106 @@
 {
   "schema_version": 1,
-  "product": "Nuxeo Online Services Documentation",
-  "product-id": "nuxeo-online-services-documentation",
+  "version": "Current",
+  "version-id": "current",
   "documents": [
     {
-      "path": "current/comment-interagir-avec-un-ticket/index.md",
+      "path": "comment-interagir-avec-un-ticket/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_connect_comment-interagir-avec-un-ticket_index",
       "source": "connect\\comment-interagir-avec-un-ticket\\index.html"
     },
     {
-      "path": "current/comment-remplir-un-ticket-jira/index.md",
+      "path": "comment-remplir-un-ticket-jira/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_connect_comment-remplir-un-ticket-jira_index",
       "source": "connect\\comment-remplir-un-ticket-jira\\index.html"
     },
     {
-      "path": "current/delivering-a-customization-package-through-the-nuxeo-marketplace/index.md",
+      "path": "delivering-a-customization-package-through-the-nuxeo-marketplace/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_connect_delivering-a-customization-package-through-the-nuxeo-marketplace_index",
       "source": "connect\\delivering-a-customization-package-through-the-nuxeo-marketplace\\index.html"
     },
     {
-      "path": "current/documentation-notice/index.md",
+      "path": "documentation-notice/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_connect_documentation-notice_index",
       "source": "connect\\documentation-notice\\index.html"
     },
     {
-      "path": "current/french-support-documentation/index.md",
+      "path": "french-support-documentation/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_connect_french-support-documentation_index",
       "source": "connect\\french-support-documentation\\index.html"
     },
     {
-      "path": "current/gerer-vos-tickets-de-support/index.md",
+      "path": "gerer-vos-tickets-de-support/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_connect_gerer-vos-tickets-de-support_index",
       "source": "connect\\gerer-vos-tickets-de-support\\index.html"
     },
     {
-      "path": "current/how-to-fill-a-jira-ticket/index.md",
+      "path": "how-to-fill-a-jira-ticket/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_connect_how-to-fill-a-jira-ticket_index",
       "source": "connect\\how-to-fill-a-jira-ticket\\index.html"
     },
     {
-      "path": "current/index.md",
+      "path": "index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_connect_index",
       "source": "connect\\index.html"
     },
     {
-      "path": "current/jira-tickets-workflow/index.md",
+      "path": "jira-tickets-workflow/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_connect_jira-tickets-workflow_index",
       "source": "connect\\jira-tickets-workflow\\index.html"
     },
     {
-      "path": "current/marketplace-faq/index.md",
+      "path": "marketplace-faq/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_connect_marketplace-faq_index",
       "source": "connect\\marketplace-faq\\index.html"
     },
     {
-      "path": "current/nuxeo-marketplace/index.md",
+      "path": "nuxeo-marketplace/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_connect_nuxeo-marketplace_index",
       "source": "connect\\nuxeo-marketplace\\index.html"
     },
     {
-      "path": "current/nuxeo-online-services-portal/index.md",
+      "path": "nuxeo-online-services-portal/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_connect_nuxeo-online-services-portal_index",
       "source": "connect\\nuxeo-online-services-portal\\index.html"
     },
     {
-      "path": "current/nuxeo-studio/index.md",
+      "path": "nuxeo-studio/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_connect_nuxeo-studio_index",
       "source": "connect\\nuxeo-studio\\index.html"
     },
     {
-      "path": "current/nuxeoio/index.md",
+      "path": "nuxeoio/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_connect_nuxeoio_index",
       "source": "connect\\nuxeoio\\index.html"
     },
     {
-      "path": "current/suivi-des-tickets-client/index.md",
+      "path": "suivi-des-tickets-client/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_connect_suivi-des-tickets-client_index",
       "source": "connect\\suivi-des-tickets-client\\index.html"
     },
     {
-      "path": "current/support-jira/index.md",
+      "path": "support-jira/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_connect_support-jira_index",
       "source": "connect\\support-jira\\index.html"
     },
     {
-      "path": "current/ticket-follow-up/index.md",
+      "path": "ticket-follow-up/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_connect_ticket-follow-up_index",
       "source": "connect\\ticket-follow-up\\index.html"

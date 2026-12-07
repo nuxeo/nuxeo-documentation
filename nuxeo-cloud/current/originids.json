@@ -1,52 +1,52 @@
 {
   "schema_version": 1,
-  "product": "Nuxeo Cloud",
-  "product-id": "nuxeo-cloud",
+  "version": "Current",
+  "version-id": "current",
   "documents": [
     {
-      "path": "current/day-to-day/index.md",
+      "path": "day-to-day/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_nuxeo-cloud_day-to-day_index",
       "source": "nuxeo-cloud\\day-to-day\\index.html"
     },
     {
-      "path": "current/deployment/index.md",
+      "path": "deployment/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_nuxeo-cloud_deployment_index",
       "source": "nuxeo-cloud\\deployment\\index.html"
     },
     {
-      "path": "current/index.md",
+      "path": "index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_nuxeo-cloud_index",
       "source": "nuxeo-cloud\\index.html"
     },
     {
-      "path": "current/new-to-nuxeo-cloud/index.md",
+      "path": "new-to-nuxeo-cloud/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_nuxeo-cloud_new-to-nuxeo-cloud_index",
       "source": "nuxeo-cloud\\new-to-nuxeo-cloud\\index.html"
     },
     {
-      "path": "current/nuxeo-cloud-addons/index.md",
+      "path": "nuxeo-cloud-addons/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_nuxeo-cloud_nuxeo-cloud-addons_index",
       "source": "nuxeo-cloud\\nuxeo-cloud-addons\\index.html"
     },
     {
-      "path": "current/nuxeo-cloud-customer-console/index.md",
+      "path": "nuxeo-cloud-customer-console/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_nuxeo-cloud_nuxeo-cloud-customer-console_index",
       "source": "nuxeo-cloud\\nuxeo-cloud-customer-console\\index.html"
     },
     {
-      "path": "current/support/index.md",
+      "path": "support/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_nuxeo-cloud_support_index",
       "source": "nuxeo-cloud\\support\\index.html"
     },
     {
-      "path": "current/what-is-nuxeo-cloud/index.md",
+      "path": "what-is-nuxeo-cloud/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_nuxeo-cloud_what-is-nuxeo-cloud_index",
       "source": "nuxeo-cloud\\what-is-nuxeo-cloud\\index.html"

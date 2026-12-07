@@ -1,268 +1,268 @@
 {
   "schema_version": 1,
-  "product": "Nuxeo Core Developer Guide",
-  "product-id": "nuxeo-core-developer-guide",
+  "version": "Current",
+  "version-id": "current",
   "documents": [
     {
-      "path": "current/catching-exceptions/index.md",
+      "path": "catching-exceptions/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_catching-exceptions_index",
       "source": "corg\\catching-exceptions\\index.html"
     },
     {
-      "path": "current/code-review-guidelines/index.md",
+      "path": "code-review-guidelines/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_code-review-guidelines_index",
       "source": "corg\\code-review-guidelines\\index.html"
     },
     {
-      "path": "current/coding-and-design-guidelines/index.md",
+      "path": "coding-and-design-guidelines/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_coding-and-design-guidelines_index",
       "source": "corg\\coding-and-design-guidelines\\index.html"
     },
     {
-      "path": "current/compiling-nuxeo-from-sources/index.md",
+      "path": "compiling-nuxeo-from-sources/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_compiling-nuxeo-from-sources_index",
       "source": "corg\\compiling-nuxeo-from-sources\\index.html"
     },
     {
-      "path": "current/copyright-and-license-headers/index.md",
+      "path": "copyright-and-license-headers/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_copyright-and-license-headers_index",
       "source": "corg\\copyright-and-license-headers\\index.html"
     },
     {
-      "path": "current/creating-your-own-distribution/index.md",
+      "path": "creating-your-own-distribution/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_creating-your-own-distribution_index",
       "source": "corg\\creating-your-own-distribution\\index.html"
     },
     {
-      "path": "current/cross-site-scripting/index.md",
+      "path": "cross-site-scripting/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_cross-site-scripting_index",
       "source": "corg\\cross-site-scripting\\index.html"
     },
     {
-      "path": "current/data-and-configuration-changes-between-nuxeo-versions/index.md",
+      "path": "data-and-configuration-changes-between-nuxeo-versions/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_data-and-configuration-changes-between-nuxeo-versions_index",
       "source": "corg\\data-and-configuration-changes-between-nuxeo-versions\\index.html"
     },
     {
-      "path": "current/developer-environment-setup/index.md",
+      "path": "developer-environment-setup/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_developer-environment-setup_index",
       "source": "corg\\developer-environment-setup\\index.html"
     },
     {
-      "path": "current/eclipse-setup/index.md",
+      "path": "eclipse-setup/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_eclipse-setup_index",
       "source": "corg\\eclipse-setup\\index.html"
     },
     {
-      "path": "current/embedding-nuxeo/index.md",
+      "path": "embedding-nuxeo/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_embedding-nuxeo_index",
       "source": "corg\\embedding-nuxeo\\index.html"
     },
     {
-      "path": "current/field-variable-and-parameter-value-enforcement/index.md",
+      "path": "field-variable-and-parameter-value-enforcement/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_field-variable-and-parameter-value-enforcement_index",
       "source": "corg\\field-variable-and-parameter-value-enforcement\\index.html"
     },
     {
-      "path": "current/functional-testing/index.md",
+      "path": "functional-testing/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_functional-testing_index",
       "source": "corg\\functional-testing\\index.html"
     },
     {
-      "path": "current/generating-documentation/index.md",
+      "path": "generating-documentation/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_generating-documentation_index",
       "source": "corg\\generating-documentation\\index.html"
     },
     {
-      "path": "current/generating-packages-and-installers/index.md",
+      "path": "generating-packages-and-installers/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_generating-packages-and-installers_index",
       "source": "corg\\generating-packages-and-installers\\index.html"
     },
     {
-      "path": "current/getting-the-nuxeo-source-code/index.md",
+      "path": "getting-the-nuxeo-source-code/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_getting-the-nuxeo-source-code_index",
       "source": "corg\\getting-the-nuxeo-source-code\\index.html"
     },
     {
-      "path": "current/gwt-compilation-tuning/index.md",
+      "path": "gwt-compilation-tuning/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_gwt-compilation-tuning_index",
       "source": "corg\\gwt-compilation-tuning\\index.html"
     },
     {
-      "path": "current/how-to-debug-a-test-run-with-maven/index.md",
+      "path": "how-to-debug-a-test-run-with-maven/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_how-to-debug-a-test-run-with-maven_index",
       "source": "corg\\how-to-debug-a-test-run-with-maven\\index.html"
     },
     {
-      "path": "current/index.md",
+      "path": "index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_index",
       "source": "corg\\index.html"
     },
     {
-      "path": "current/installing-dart-and-related-tools/index.md",
+      "path": "installing-dart-and-related-tools/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_installing-dart-and-related-tools_index",
       "source": "corg\\installing-dart-and-related-tools\\index.html"
     },
     {
-      "path": "current/installing-git/index.md",
+      "path": "installing-git/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_installing-git_index",
       "source": "corg\\installing-git\\index.html"
     },
     {
-      "path": "current/installing-jdk-and-related-tools/index.md",
+      "path": "installing-jdk-and-related-tools/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_installing-jdk-and-related-tools_index",
       "source": "corg\\installing-jdk-and-related-tools\\index.html"
     },
     {
-      "path": "current/installing-nodejs-and-related-tools/index.md",
+      "path": "installing-nodejs-and-related-tools/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_installing-nodejs-and-related-tools_index",
       "source": "corg\\installing-nodejs-and-related-tools\\index.html"
     },
     {
-      "path": "current/intellij-idea-setup/index.md",
+      "path": "intellij-idea-setup/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_intellij-idea-setup_index",
       "source": "corg\\intellij-idea-setup\\index.html"
     },
     {
-      "path": "current/java-code-style/index.md",
+      "path": "java-code-style/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_java-code-style_index",
       "source": "corg\\java-code-style\\index.html"
     },
     {
-      "path": "current/javascript-code-style/index.md",
+      "path": "javascript-code-style/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_javascript-code-style_index",
       "source": "corg\\javascript-code-style\\index.html"
     },
     {
-      "path": "current/maven-coding-rules/index.md",
+      "path": "maven-coding-rules/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_maven-coding-rules_index",
       "source": "corg\\maven-coding-rules\\index.html"
     },
     {
-      "path": "current/random-tests/index.md",
+      "path": "random-tests/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_random-tests_index",
       "source": "corg\\random-tests\\index.html"
     },
     {
-      "path": "current/readme-template/index.md",
+      "path": "readme-template/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_readme-template_index",
       "source": "corg\\readme-template\\index.html"
     },
     {
-      "path": "current/releasing/index.md",
+      "path": "releasing/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_releasing_index",
       "source": "corg\\releasing\\index.html"
     },
     {
-      "path": "current/rules-for-distributions/index.md",
+      "path": "rules-for-distributions/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_rules-for-distributions_index",
       "source": "corg\\rules-for-distributions\\index.html"
     },
     {
-      "path": "current/secure-coding/index.md",
+      "path": "secure-coding/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_secure-coding_index",
       "source": "corg\\secure-coding\\index.html"
     },
     {
-      "path": "current/selenium-tests/index.md",
+      "path": "selenium-tests/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_selenium-tests_index",
       "source": "corg\\selenium-tests\\index.html"
     },
     {
-      "path": "current/supporting-hot-reload/index.md",
+      "path": "supporting-hot-reload/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_supporting-hot-reload_index",
       "source": "corg\\supporting-hot-reload\\index.html"
     },
     {
-      "path": "current/temporary-files/index.md",
+      "path": "temporary-files/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_temporary-files_index",
       "source": "corg\\temporary-files\\index.html"
     },
     {
-      "path": "current/testing-a-datasource/index.md",
+      "path": "testing-a-datasource/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_testing-a-datasource_index",
       "source": "corg\\testing-a-datasource\\index.html"
     },
     {
-      "path": "current/unit-testing/index.md",
+      "path": "unit-testing/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_unit-testing_index",
       "source": "corg\\unit-testing\\index.html"
     },
     {
-      "path": "current/user-interface-guidelines/index.md",
+      "path": "user-interface-guidelines/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_user-interface-guidelines_index",
       "source": "corg\\user-interface-guidelines\\index.html"
     },
     {
-      "path": "current/webdriver-tests/index.md",
+      "path": "webdriver-tests/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_webdriver-tests_index",
       "source": "corg\\webdriver-tests\\index.html"
     },
     {
-      "path": "current/what-is-needed-to-design-a-rest-api/index.md",
+      "path": "what-is-needed-to-design-a-rest-api/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_what-is-needed-to-design-a-rest-api_index",
       "source": "corg\\what-is-needed-to-design-a-rest-api\\index.html"
     },
     {
-      "path": "current/working-on-nuxeo-sources/index.md",
+      "path": "working-on-nuxeo-sources/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_working-on-nuxeo-sources_index",
       "source": "corg\\working-on-nuxeo-sources\\index.html"
     },
     {
-      "path": "current/working-with-multiple-versions-of-nuxeo-sources-at-the-same-time/index.md",
+      "path": "working-with-multiple-versions-of-nuxeo-sources-at-the-same-time/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_working-with-multiple-versions-of-nuxeo-sources-at-the-same-time_index",
       "source": "corg\\working-with-multiple-versions-of-nuxeo-sources-at-the-same-time\\index.html"
     },
     {
-      "path": "current/writing-tests-working-with-dates/index.md",
+      "path": "writing-tests-working-with-dates/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_writing-tests-working-with-dates_index",
       "source": "corg\\writing-tests-working-with-dates\\index.html"
     },
     {
-      "path": "current/xml-or-xml-like-files-code-style/index.md",
+      "path": "xml-or-xml-like-files-code-style/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_corg_xml-or-xml-like-files-code-style_index",
       "source": "corg\\xml-or-xml-like-files-code-style\\index.html"

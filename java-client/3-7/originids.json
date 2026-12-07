@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "version": "3.7",
+  "version-id": "3-7",
+  "documents": [
+    {
+      "path": "advanced-usage/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.7_advanced-usage_index",
+      "source": "client-java\\3.7\\advanced-usage\\index.html"
+    },
+    {
+      "path": "authentication/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.7_authentication_index",
+      "source": "client-java\\3.7\\authentication\\index.html"
+    },
+    {
+      "path": "automation/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.7_automation_index",
+      "source": "client-java\\3.7\\automation\\index.html"
+    },
+    {
+      "path": "blob/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.7_blob_index",
+      "source": "client-java\\3.7\\blob\\index.html"
+    },
+    {
+      "path": "configuration/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.7_configuration_index",
+      "source": "client-java\\3.7\\configuration\\index.html"
+    },
+    {
+      "path": "directory/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.7_directory_index",
+      "source": "client-java\\3.7\\directory\\index.html"
+    },
+    {
+      "path": "document/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.7_document_index",
+      "source": "client-java\\3.7\\document\\index.html"
+    },
+    {
+      "path": "index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.7_index",
+      "source": "client-java\\3.7\\index.html"
+    },
+    {
+      "path": "user-group/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.7_user-group_index",
+      "source": "client-java\\3.7\\user-group\\index.html"
+    },
+    {
+      "path": "workflow/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_client-java_3.7_workflow_index",
+      "source": "client-java\\3.7\\workflow\\index.html"
+    }
+  ]
+}

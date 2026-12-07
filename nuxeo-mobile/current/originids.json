@@ -1,40 +1,40 @@
 {
   "schema_version": 1,
-  "product": "Nuxeo Mobile",
-  "product-id": "nuxeo-mobile",
+  "version": "Current",
+  "version-id": "current",
   "documents": [
     {
-      "path": "current/how-to-customize-nuxeo-mobile-metadata-layout/index.md",
+      "path": "how-to-customize-nuxeo-mobile-metadata-layout/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_client-apps_how-to-customize-nuxeo-mobile-metadata-layout_index",
       "source": "client-apps\\how-to-customize-nuxeo-mobile-metadata-layout\\index.html"
     },
     {
-      "path": "current/how-to-customize-nuxeo-mobile-themes/index.md",
+      "path": "how-to-customize-nuxeo-mobile-themes/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_client-apps_how-to-customize-nuxeo-mobile-themes_index",
       "source": "client-apps\\how-to-customize-nuxeo-mobile-themes\\index.html"
     },
     {
-      "path": "current/how-to-customize-nuxeo-mobile-workflow-tasks-layout/index.md",
+      "path": "how-to-customize-nuxeo-mobile-workflow-tasks-layout/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_client-apps_how-to-customize-nuxeo-mobile-workflow-tasks-layout_index",
       "source": "client-apps\\how-to-customize-nuxeo-mobile-workflow-tasks-layout\\index.html"
     },
     {
-      "path": "current/index.md",
+      "path": "index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_client-apps_nuxeo-mobile_index",
       "source": "client-apps\\nuxeo-mobile\\index.html"
     },
     {
-      "path": "current/nuxeo-mobile-tutorials/index.md",
+      "path": "nuxeo-mobile-tutorials/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_client-apps_nuxeo-mobile-tutorials_index",
       "source": "client-apps\\nuxeo-mobile-tutorials\\index.html"
     },
     {
-      "path": "current/workflow-task-layout/index.md",
+      "path": "workflow-task-layout/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_client-apps_workflow-task-layout_index",
       "source": "client-apps\\workflow-task-layout\\index.html"

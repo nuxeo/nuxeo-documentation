@@ -1,34 +1,34 @@
 {
   "schema_version": 1,
-  "product": "Nuxeo Insight",
-  "product-id": "nuxeo-insight",
+  "version": "Current",
+  "version-id": "current",
   "documents": [
     {
-      "path": "current/content-bots/index.md",
+      "path": "content-bots/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_nuxeo-insight_content-bots_index",
       "source": "nuxeo-insight\\content-bots\\index.html"
     },
     {
-      "path": "current/enterprise-ready/index.md",
+      "path": "enterprise-ready/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_nuxeo-insight_enterprise-ready_index",
       "source": "nuxeo-insight\\enterprise-ready\\index.html"
     },
     {
-      "path": "current/index.md",
+      "path": "index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_nuxeo-insight_index",
       "source": "nuxeo-insight\\index.html"
     },
     {
-      "path": "current/overview/index.md",
+      "path": "overview/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_nuxeo-insight_overview_index",
       "source": "nuxeo-insight\\overview\\index.html"
     },
     {
-      "path": "current/release-notes/index.md",
+      "path": "release-notes/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_nuxeo-insight_release-notes_index",
       "source": "nuxeo-insight\\release-notes\\index.html"

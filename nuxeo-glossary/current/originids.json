@@ -1,250 +1,250 @@
 {
   "schema_version": 1,
-  "product": "Nuxeo Glossary",
-  "product-id": "nuxeo-glossary",
+  "version": "Current",
+  "version-id": "current",
   "documents": [
     {
-      "path": "current/acl/index.md",
+      "path": "acl/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_acl_index",
       "source": "glos\\acl\\index.html"
     },
     {
-      "path": "current/action/index.md",
+      "path": "action/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_action_index",
       "source": "glos\\action\\index.html"
     },
     {
-      "path": "current/artifact/index.md",
+      "path": "artifact/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_artifact_index",
       "source": "glos\\artifact\\index.html"
     },
     {
-      "path": "current/blob/index.md",
+      "path": "blob/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_blob_index",
       "source": "glos\\blob\\index.html"
     },
     {
-      "path": "current/cap/index.md",
+      "path": "cap/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_cap_index",
       "source": "glos\\cap\\index.html"
     },
     {
-      "path": "current/cmf/index.md",
+      "path": "cmf/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_cmf_index",
       "source": "glos\\cmf\\index.html"
     },
     {
-      "path": "current/cmis/index.md",
+      "path": "cmis/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_cmis_index",
       "source": "glos\\cmis\\index.html"
     },
     {
-      "path": "current/component/index.md",
+      "path": "component/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_component_index",
       "source": "glos\\component\\index.html"
     },
     {
-      "path": "current/content-view/index.md",
+      "path": "content-view/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_content-view_index",
       "source": "glos\\content-view\\index.html"
     },
     {
-      "path": "current/dam/index.md",
+      "path": "dam/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_dam_index",
       "source": "glos\\dam\\index.html"
     },
     {
-      "path": "current/dbs/index.md",
+      "path": "dbs/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_dbs_index",
       "source": "glos\\dbs\\index.html"
     },
     {
-      "path": "current/document-type/index.md",
+      "path": "document-type/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_document-type_index",
       "source": "glos\\document-type\\index.html"
     },
     {
-      "path": "current/document/index.md",
+      "path": "document/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_document_index",
       "source": "glos\\document\\index.html"
     },
     {
-      "path": "current/ear/index.md",
+      "path": "ear/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_ear_index",
       "source": "glos\\ear\\index.html"
     },
     {
-      "path": "current/ecm/index.md",
+      "path": "ecm/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_ecm_index",
       "source": "glos\\ecm\\index.html"
     },
     {
-      "path": "current/escalation-rule/index.md",
+      "path": "escalation-rule/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_escalation-rule_index",
       "source": "glos\\escalation-rule\\index.html"
     },
     {
-      "path": "current/flavor/index.md",
+      "path": "flavor/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_flavor_index",
       "source": "glos\\flavor\\index.html"
     },
     {
-      "path": "current/graph/index.md",
+      "path": "graph/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_graph_index",
       "source": "glos\\graph\\index.html"
     },
     {
-      "path": "current/index.md",
+      "path": "index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_index",
       "source": "glos\\index.html"
     },
     {
-      "path": "current/layout/index.md",
+      "path": "layout/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_layout_index",
       "source": "glos\\layout\\index.html"
     },
     {
-      "path": "current/lifecycle/index.md",
+      "path": "lifecycle/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_lifecycle_index",
       "source": "glos\\lifecycle\\index.html"
     },
     {
-      "path": "current/log4j/index.md",
+      "path": "log4j/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_log4j_index",
       "source": "glos\\log4j\\index.html"
     },
     {
-      "path": "current/node/index.md",
+      "path": "node/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_node_index",
       "source": "glos\\node\\index.html"
     },
     {
-      "path": "current/nuxeo-package/index.md",
+      "path": "nuxeo-package/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_nuxeo-package_index",
       "source": "glos\\nuxeo-package\\index.html"
     },
     {
-      "path": "current/nuxeo-platform/index.md",
+      "path": "nuxeo-platform/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_nuxeo-platform_index",
       "source": "glos\\nuxeo-platform\\index.html"
     },
     {
-      "path": "current/nxql/index.md",
+      "path": "nxql/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_nxql_index",
       "source": "glos\\nxql\\index.html"
     },
     {
-      "path": "current/nxr/index.md",
+      "path": "nxr/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_nxr_index",
       "source": "glos\\nxr\\index.html"
     },
     {
-      "path": "current/plug-in/index.md",
+      "path": "plug-in/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_plug-in_index",
       "source": "glos\\plug-in\\index.html"
     },
     {
-      "path": "current/property/index.md",
+      "path": "property/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_property_index",
       "source": "glos\\property\\index.html"
     },
     {
-      "path": "current/repository/index.md",
+      "path": "repository/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_repository_index",
       "source": "glos\\repository\\index.html"
     },
     {
-      "path": "current/schema/index.md",
+      "path": "schema/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_schema_index",
       "source": "glos\\schema\\index.html"
     },
     {
-      "path": "current/tab/index.md",
+      "path": "tab/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_tab_index",
       "source": "glos\\tab\\index.html"
     },
     {
-      "path": "current/task/index.md",
+      "path": "task/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_task_index",
       "source": "glos\\task\\index.html"
     },
     {
-      "path": "current/transition/index.md",
+      "path": "transition/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_transition_index",
       "source": "glos\\transition\\index.html"
     },
     {
-      "path": "current/vcs/index.md",
+      "path": "vcs/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_vcs_index",
       "source": "glos\\vcs\\index.html"
     },
     {
-      "path": "current/vocabulary/index.md",
+      "path": "vocabulary/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_vocabulary_index",
       "source": "glos\\vocabulary\\index.html"
     },
     {
-      "path": "current/war/index.md",
+      "path": "war/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_war_index",
       "source": "glos\\war\\index.html"
     },
     {
-      "path": "current/widget/index.md",
+      "path": "widget/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_widget_index",
       "source": "glos\\widget\\index.html"
     },
     {
-      "path": "current/workflow-engine/index.md",
+      "path": "workflow-engine/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_workflow-engine_index",
       "source": "glos\\workflow-engine\\index.html"
     },
     {
-      "path": "current/workflow-instance/index.md",
+      "path": "workflow-instance/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_workflow-instance_index",
       "source": "glos\\workflow-instance\\index.html"
     },
     {
-      "path": "current/workflow-model/index.md",
+      "path": "workflow-model/index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_glos_workflow-model_index",
       "source": "glos\\workflow-model\\index.html"

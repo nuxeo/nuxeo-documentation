@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "product": "Client Applications",
-  "product-id": "client-applications",
+  "version": "Current",
+  "version-id": "current",
   "documents": [
     {
-      "path": "current/index.md",
+      "path": "index.md",
       "old_origin_id": null,
       "origin_id": "nuxeo_client-apps_index",
       "source": "client-apps\\index.html"

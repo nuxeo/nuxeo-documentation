@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "version": "LTS 2016",
+  "version-id": "lts-2016",
+  "documents": [
+    {
+      "path": "index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nxdoc_810_java-client_index",
+      "source": "nxdoc\\810\\java-client\\index.html"
+    }
+  ]
+}
