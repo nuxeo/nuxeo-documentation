@@ -1,0 +1,129 @@
+name: governance
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review, review_requested, review_request_removed]
+  pull_request_review:
+    types: [submitted, dismissed]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  governance:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Enforce documentation governance
+        uses: actions/github-script@v7
+        env:
+          # PAT or GitHub App token with read:org (needed to read team membership)
+          ORG_TOKEN: ${{ secrets.GOVERNANCE_TOKEN }}
+        with:
+          script: |
+            const org = context.repo.owner;
+            const pr = context.payload.pull_request;
+            const octo = github.getOctokit(process.env.ORG_TOKEN);
+            const members = async (slug) =>
+              (await octo.paginate(octo.rest.teams.listMembersInOrg, {org, team_slug: slug, per_page: 100}))
+                .map(m => m.login.toLowerCase());
+            const dev = await members('developers');
+            const editorial = await members('editorial-reviewers');
+            const admins = await members('admins-documentation');
+            const editorialOrAdmin = new Set([...editorial, ...admins]);
+
+            const author = pr.user.login.toLowerCase();
+            const authorIsDev = dev.includes(author) && !editorialOrAdmin.has(author);
+            const authorIsEditorial = editorialOrAdmin.has(author);
+            const errors = [];
+
+            if (!authorIsDev && !authorIsEditorial) {
+              core.setFailed(`${pr.user.login} is not in developers, editorial-reviewers or admins-documentation.`);
+              return;
+            }
+
+            const files = await github.paginate(github.rest.pulls.listFiles,
+              {...context.repo, pull_number: pr.number, per_page: 100});
+
+            // Latest review state per user, ignoring the author
+            const reviews = await github.paginate(github.rest.pulls.listReviews,
+              {...context.repo, pull_number: pr.number, per_page: 100});
+            const latest = {};
+            for (const r of reviews) {
+              if (['APPROVED', 'CHANGES_REQUESTED', 'DISMISSED'].includes(r.state))
+                latest[r.user.login.toLowerCase()] = r.state;
+            }
+            const approvers = Object.keys(latest).filter(u => latest[u] === 'APPROVED' && u !== author);
+
+            // Rule 5: toc.yml / originids.json
+            const guarded = /(^|\/)(toc\.yml|originids\.json)$/;
+            if (authorIsDev) {
+              for (const f of files.filter(f => guarded.test(f.filename) || (f.previous_filename && guarded.test(f.previous_filename))))
+                errors.push(`Rule 5: developers cannot modify or delete ${f.filename}`);
+            }
+
+            // Structural changes: markdown file or folder created/deleted/renamed
+            const isMd = n => /\.md$/i.test(n);
+            const dirs = p => { const parts = p.split('/'); parts.pop(); return parts.length ? parts.join('/') : ''; };
+            const structural = [];
+            const allFiles = new Set();
+            for (const f of files) {
+              if (['added', 'removed', 'renamed'].includes(f.status) && isMd(f.filename)) structural.push(f.filename);
+              else if (f.status === 'renamed' && isMd(f.previous_filename || '')) structural.push(f.previous_filename);
+            }
+            // Folder created/deleted: compare directory sets of the base and head trees
+            const dirsOf = async (ref) => {
+              const t = await github.rest.git.getTree({...context.repo, tree_sha: ref, recursive: 'true'});
+              return new Set(t.data.tree.filter(e => e.type === 'tree').map(e => e.path));
+            };
+            const [baseDirs, headDirs] = await Promise.all([dirsOf(pr.base.sha), dirsOf(pr.head.sha)]);
+            for (const d of headDirs) if (!baseDirs.has(d)) structural.push(`${d}/ (folder created)`);
+            for (const d of baseDirs) if (!headDirs.has(d)) structural.push(`${d}/ (folder deleted)`);
+
+            // Rule 1: someone from editorial/admins must approve; devs cannot self-satisfy
+            const editorialApprovals = approvers.filter(u => editorialOrAdmin.has(u));
+            if (authorIsDev && editorialApprovals.length < 1)
+              errors.push('Rule 1: approval from editorial-reviewers or admins-documentation required');
+
+            if (structural.length) {
+              if (authorIsDev) {
+                const devApprovals = approvers.filter(u => dev.includes(u));
+                if (editorialApprovals.length < 1 || devApprovals.length < 1)
+                  errors.push('Rule 2: file/folder create/delete needs one approval from editorial-reviewers/admins-documentation and one from developers');
+              } else {
+                const editorialOther = approvers.filter(u => editorial.includes(u));
+                if (editorialOther.length < 1)
+                  errors.push('Rule 3: file/folder create/delete needs approval from another editorial-reviewers member');
+                const requested = (pr.requested_reviewers || []).map(r => r.login.toLowerCase());
+                const reviewedDevs = Object.keys(latest).filter(u => dev.includes(u) && !editorialOrAdmin.has(u));
+                const devReviewers = new Set([...requested, ...reviewedDevs].filter(u => dev.includes(u) && !editorialOrAdmin.has(u)));
+                for (const d of devReviewers)
+                  if (latest[d] !== 'APPROVED') errors.push(`Rule 3: assigned developer reviewer ${d} must approve`);
+              }
+            }
+
+            // Rule 4: developers must not change front matter of existing markdown files
+            if (authorIsDev) {
+              const front = (txt) => {
+                const m = /^---\r?\n([\s\S]*?)\r?\n---(\r?\n|$)/.exec(txt || '');
+                return m ? m[1] : '';
+              };
+              const read = async (path, ref) => {
+                try {
+                  const r = await github.rest.repos.getContent({...context.repo, path, ref});
+                  return Buffer.from(r.data.content, 'base64').toString('utf8');
+                } catch (e) { if (e.status === 404) return null; throw e; }
+              };
+              for (const f of files.filter(f => ['modified', 'renamed', 'removed'].includes(f.status))) {
+                const oldPath = f.previous_filename || f.filename;
+                if (!isMd(oldPath)) continue;
+                const before = await read(oldPath, pr.base.sha);
+                if (before === null) continue;
+                const after = f.status === 'removed' ? before : await read(f.filename, pr.head.sha);
+                if (front(before) !== front(after))
+                  errors.push(`Rule 4: developers cannot change the metadata of ${oldPath}`);
+              }
+            }
+
+            if (errors.length) core.setFailed(errors.join('\n'));
+            else core.info('Governance checks passed');
