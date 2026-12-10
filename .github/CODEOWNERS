@@ -1,0 +1,5 @@
+* @nuxeo/editorial-reviewers @nuxeo/admins-documentation
+**/toc.yml @nuxeo/editorial-reviewers @nuxeo/admins-documentation
+**/originids.json @nuxeo/editorial-reviewers @nuxeo/admins-documentation
+/.github/ @nuxeo/admins-documentation
+/GOVERNANCE.md @nuxeo/admins-documentation
