@@ -14,8 +14,8 @@ To configure Nuxeo to connect to a MySQL database:
 
 1. Install the [nuxeo-mysql-package](https://connect.nuxeo.com/nuxeo/site/marketplace/package/nuxeo-mysql-package) package. This package:
 
-    - Includes the **MySQL JDBC driver**.
     - Enables the `mysql` template in the `nuxeo.conf` file.
+    - Does **not** include the MySQL JDBC driver, see the JDBC Driver section below.
 
 2. [Configure the database connection](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_connecting-nuxeo-to-the-database_index) from the nuxeo.conf file.
 
@@ -32,6 +32,17 @@ SET GLOBAL log_bin_trust_function_creators = 1;
 Because MySQL by default likes to drop connections after a short idle time, if you don't use a datasource pool configuration that always checks for valid connections Nuxeo Platform may unexpectedly use a closed connection and this can cause various errors.
 
 Therefore we strongly suggest that you configure MySQL to never drop idle connections, by using a huge value for [wait_timeout](http://dev.mysql.com/doc/refman/5.5/en/server-system-variables.html#sysvar_wait_timeout).
+
+## JDBC Driver
+
+The Nuxeo Platform needs the MySQL JDBC driver (MySQL Connector/J) to establish a connection to the database. For legal reasons, it is not included in the `nuxeo-mysql-package` package.
+
+The driver can be downloaded from the [MySQL Connector/J](https://dev.mysql.com/downloads/connector/j/) download site, or from Maven Central (`com.mysql:mysql-connector-j`).
+
+The driver must be in the `$NUXEO_HOME/lib` directory. If you are using the `mysql` template (`nuxeo.templates=mysql` in `nuxeo.conf`), just put the driver in the `$NUXEO_HOME/templates/mysql/lib` directory.
+
+!!! Tip
+    With the Nuxeo Docker image, copy the driver after installing the package, for instance: `COPY --chown=900:0 mysql-connector-j-<version>.jar /opt/nuxeo/server/lib/`.
 
 ## Recent versions
 
