@@ -58,7 +58,7 @@ See the page [PostgreSQL](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc
 
 To enable the MySQL database, install the [nuxeo-mysql-package](https://connect.nuxeo.com/nuxeo/site/marketplace/package/nuxeo-mysql-package) package. This adds the `mysql` template to the `nuxeo.templates` parameter in the `nuxeo.conf` file.
 
-When installing the `nuxeo-mysql-package` package, the MySQL JDBC driver is included in the Nuxeo server. It is located in the `$NUXEO_HOME/lib/` directory. However, if needed, you can use another version from the [MySQL Community Downloads](https://dev.mysql.com/downloads/connector/j/) site.
+When installing the `nuxeo-mysql-package` package, the MySQL JDBC driver is **not** included in the Nuxeo server. This is for legal reasons. To install it, download the appropriate driver from the [MySQL Community Downloads](https://dev.mysql.com/downloads/connector/j/) site and place it in the `$NUXEO_HOME/lib/` directory.
 
 We recommend using a near-infinite [wait_timeout](http://dev.mysql.com/doc/refman/5.5/en/server-system-variables.html#sysvar_wait_timeout) in the MySQL server configuration. See the page [MySQL](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_mysql_index) for more information on the database configuration.
 
