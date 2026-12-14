@@ -23,7 +23,7 @@ jobs:
           script: |
             const org = context.repo.owner;
             const pr = context.payload.pull_request;
-            const octo = require('@actions/github').getOctokit(process.env.ORG_TOKEN);
+            const octo = getOctokit(process.env.ORG_TOKEN);
             const members = async (slug) =>
               (await octo.paginate(octo.rest.teams.listMembersInOrg, {org, team_slug: slug, per_page: 100}))
                 .map(m => m.login.toLowerCase());
