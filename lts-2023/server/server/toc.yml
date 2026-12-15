@@ -441,6 +441,7 @@ toc:
           - filepath: "nuxeo-server-release-notes-2023-53/index.md"
           - filepath: "nuxeo-server-release-notes-2023-54/index.md"
           - filepath: "nuxeo-server-release-notes-2023-55/index.md"
+          - filepath: "nuxeo-server-release-notes-2023-56/index.md"
       - filepath: "nuxeo-data-privacy/index.md"
       - filepath: "nuxeo-release-cycle/index.md"
       - filepath: "advanced-topics/index.md"

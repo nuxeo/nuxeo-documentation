@@ -10,54 +10,124 @@ This page relates to the release notes of Nuxeo Server and related addons for LT
     **Upgrade Notes:** This page mentions what's new. Refer to the [upgrade notes](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_2023_upgrade-from-lts-2021-to-lts-2023_index) to transition to this version.
 
 
-## What's New in LTS 2023.55 / LTS 2023-HF55
+## What's New in LTS 2023.56 / LTS 2023-HF56
 
-### [Web UI] Add Server-Side Export of Users, Groups and Group Members as CSV/XLSX (Blocks WEBUI-2042)
+### Propose a Way to Migrate User and Group for External Uid Support
 
-Users, groups and group members can now be exported as CSV server-side via the new `userCSVExport` and `groupCSVExport` bulk actions on the user and group REST endpoints.
+User and group directories can now expose a generated external id, usable in REST API paths instead of the username/groupname
 
-Four new bulk endpoints (POST) return a CSV blob through the usual bulk download:
+Users and groups can now be identified by a generated external id, in addition to their internal id (commonly the `username` / `groupname`). This avoids exposing usernames, group names or emails in REST API URLs (CWE-522), e.g. `/api/v1/user/{id}` and `/api/v1/group/{id}`.
 
-- `/api/v1/user/search/bulk/userCSVExport` — all users, or those matching `q`
-- `/api/v1/group/search/bulk/groupCSVExport` — all groups, or those matching `q`
-- `/api/v1/group/{groupName}/@users/bulk/userCSVExport` — direct member users
-- `/api/v1/group/{groupName}/@groups/bulk/groupCSVExport` — direct member groups
+#### Behavior
 
-Member exports are not recursive; `sort` and `zip` are supported. Each row is a directory entry: `directoryName`, the id field, then schema fields sorted by name.
+- The external id is stored in the `sys:id` system property of the `userDirectory` and `groupDirectory` entries and is returned next to the previous id (the `username` / `groupname`).
+- The REST API stays backward compatible: both the external id and the internal id (`username` / `groupname`) can be used in REST paths to get, update or delete a user or group.
+- The external id is only meant to be used in REST paths. It must not be used elsewhere, such as in document permissions (ACLs), where the `username` / `groupname` remains the reference.
+- Related improvements: the Java client, the JavaScript client and the Web UI leverage the new id in REST paths while falling back on the `username` against older servers.
 
-With `nuxeo.group.administrators.members.resticted=true`, restricted groups come back with empty `memberUsers`, `memberGroups` and `parentGroups`, as `GET /group/{name}` already does.
+#### Enabling the feature
 
-Query limits default to 100000 (`nuxeo.core.bulk.userCSVExport.queryLimit`, `nuxeo.core.bulk.groupCSVExport.queryLimit`). Blob assembly is now shared, tuned by `nuxeo.bulk.action.csvExportBlob.defaultConcurrency`, `nuxeo.bulk.action.csvExportBlob.defaultPartitions` and `nuxeo.bulk.action.csvExportBlob.produceImmediate`, which default to the `csvExport` values.
+The feature is disabled by default and is driven by the `nuxeo.user.group.externalid.enabled` configuration property, which adds the `external-id` type to the `userDirectory` and `groupDirectory` in `default-directories-bundle.xml`. It only applies when `nuxeo.directory.type` and `nuxeo.user.group.storage` are both `default`.
 
-### Fix Database Initialization With nuxeo.subtype.restriction.enabled=true
+#### Migrating existing users and groups
 
-Fixed repository startup failures and subtype restriction errors for several system document types when nuxeo.subtype.restriction.enabled=true.
+Users and groups created while the feature is enabled get an external id automatically. Existing ones are populated by a new migration, `user-group-external-id-migration`, relying on the Migration Service and the Bulk Action Framework, with two states: `empty` and `populated`. To use it:
 
-When `nuxeo.subtype.restriction.enabled=true` was set, repository startup could fail because several system container document types (`TaskRoot`, `UserWorkspaceRoot`, `CommentRoot`, `SavedSearchesRoot` and `UserProfile`) were not declared as allowed subtypes of their parent containers. These document types are now either declared as allowed subtypes, or explicitly bypass the subtype restriction check at creation time, so the platform starts correctly and features relying on these containers (personal workspace, favorites, collections, tasks, workflows, comments, saved searches, user profile) work as expected.
+1. Set `nuxeo.user.group.externalid.enabled=true` and restart the server.
+2. Check the current state of the migration with the `probe` endpoint of the management API.
+3. Run the `empty-to-populated` step and follow its progress with the `GET` endpoint, as shown below.
 
-### SAML Logout Triggers an Exception Instead of Being Gracefully Skipped When IdP Only Exposes HTTP-POST for Single Logout
+```
+# Probe the current state
+POST /nuxeo/api/v1/management/migration/user-group-external-id-migration/probe
 
-Fixed SAML logout failing when the IDP only exposes an HTTP-POST SingleLogoutService binding.
+HTTP/1.1 200 OK
+{
+  "entity-type": "migration",
+  "id": "user-group-external-id-migration",
+  "description": "Populate sys:id property of user and group directories",
+  "descriptionLabel": "migration.directory.user-group-external-id",
+  "status": {
+    "state": "empty",
+    "running": false,
+    ...
+  },
+  "steps": [
+    {
+      "id": "empty-to-populated",
+      "fromState": "empty",
+      "toState": "populated",
+      "description": "Populate sys:id property",
+      "descriptionLabel": "migration.directory.user-group-external-id.empty-to-populated"
+    }
+  ]
+}
 
-SAML logout no longer fails when the Identity Provider's metadata only exposes an `HTTP-POST` binding for its `SingleLogoutService` (no `HTTP-Redirect`, the only outbound binding Nuxeo implements for Single Logout). In this case, Nuxeo now skips Single Logout and logs the information instead of triggering an exception, and a `WARNING` Runtime Message is raised at startup to warn administrators that Single Logout will not work properly with their current IdP binding configuration.
+# Run the migration
+POST /nuxeo/api/v1/management/migration/user-group-external-id-migration/run
 
-### Reset HTTP Session Timeout After Authentication
+HTTP/1.1 202 Accepted
 
-HTTP sessions now get the configured session.timeout applied after login. Previously a session kept whatever inactivity interval it had before authenticating.
+# Or explicitly run the step
+POST /nuxeo/api/v1/management/migration/user-group-external-id-migration/run/empty-to-populated
 
-### AbstractUserMapper Cannot Persist System-Schema Attributes Returned by resolveAttributes - JIT Create Throws NPE, Update Throws PropertyNotFoundException
+HTTP/1.1 202 Accepted
 
-Fixed an issue where AbstractUserMapper could not persist System-Schema attributes returned by resolveAttributes.
+# Follow the progress until the state is populated
+GET /nuxeo/api/v1/management/migration/user-group-external-id-migration
 
-### RenditionObject#initialize Triggers ArrayIndexOutOfBoundsException (500) Instead of 400 for Malformed Requests
+HTTP/1.1 200 OK
+{
+  "entity-type": "migration",
+  "id": "user-group-external-id-migration",
+  "status": {
+    "state": "populated",
+    "running": false,
+    ...
+  },
+  ...
+}
+```
 
-`GET /api/v1/ext/Rendition` called with an invalid number of arguments now returns 400 Bad Request instead of 500 Internal Server Error.
+For instance, with `curl`:
 
-### Stream Cat Management Endpoint Is Reachable by Any Authenticated User
+```
+curl -u Administrator:Administrator -X POST   http://localhost:8080/nuxeo/api/v1/management/migration/user-group-external-id-migration/run
 
-Fixed an authorization bypass on the management stream cat endpoint.
+curl -u Administrator:Administrator   http://localhost:8080/nuxeo/api/v1/management/migration/user-group-external-id-migration
+```
 
-The management `/stream/cat` endpoint used by the `StreamServlet` was reachable by any authenticated user, bypassing the management API's authorization guard (configured port, administrator/configured user/group check). The endpoint is now implemented as a `StreamCatObject` WebEngine sub-resource of `StreamObject`, so it automatically inherits the same authorization guard as the rest of `/api/v1/management/*`.
+Once an entry is populated, its external id is returned in the REST responses.
+
+To support this migration, the bulk migration framework has been made repository agnostic: `AbstractBaseBulkMigrator` is the new base class, `AbstractBulkMigrator` and `AbstractDirectoryBulkMigrator` extend it.
+
+### Fix Error When Uploading 2GB+ Blob to S3 With Client-Side Encryption
+
+S3 client-side encryption and the AES blob store now support encrypting and decrypting objects of 2 GiB or more.
+
+Encrypting and decrypting objects of 2 GiB and more is now supported, for S3 client-side encryption and for the AES blob store. Before, writing them failed with "SunJCE provider only supports input size up to 2147483647 bytes", and reading large objects needed a heap several times their size.
+
+The AES-GCM cipher now comes from Bouncy Castle and decrypts as a stream, so memory use no longer grows with the object size. Bouncy Castle is a pure Java implementation here: for objects under 2 GiB on a fast network, encryption can be slower than with the JDK cipher and uses more CPU. This is not noticeable on typical network bandwidth.
+
+Native AES-GCM, much faster, is planned for 2027 ([NXP-34182](https://hyland.atlassian.net/browse/NXP-34182))
+
+### Fix Azure Blob Storage Exception in Parallel Document Creation
+
+Concurrent writes to Azure are now handled gracefully.
+
+### BulkParameters.paramsToMap Silently Yields No Parameters for a Non-Object Payload
+
+Bulk action parameters that are not valid JSON object are now rejected with HTTP Bad Request (400) status code.
+
+### Move HttpClientTestRule to Nuxeo-Common-Test
+
+HttpClientTestRule moved to nuxeo-common-test, making it usable in the tests of low-level modules
+
+The `HttpClientTestRule` HTTP test client and its handlers moved from `org.nuxeo.http.test` in `nuxeo-features-test` to `org.nuxeo.common.test.http` in `nuxeo-common-test`. Modules that don't depend on `nuxeo-features-test`, such as `nuxeo-platform-web-common`, can now use it in their tests instead of duplicating HTTP request builders. The former classes are kept as deprecated facades. See the upgrade notes to migrate.
+
+### Document Updates Are Sometimes Not Applied to Elasticsearch in a Multi-Node Cluster
+
+Add an opt-in setting to order Elasticsearch index writes by document revision, so updates are no longer silently lost in multi-node clusters (recommended on Windows).
 
 ### Security Fixes
 
@@ -77,6 +147,10 @@ This release also contains security fixes.
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><a href="https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_2023_nuxeo-server-release-notes-2023-56_index">LTS 2023.56 / 2023-HF56</a></td>
+<td>2026-11-16</td>
+</tr>
 <tr>
 <td><a href="https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_2023_nuxeo-server-release-notes-2023-55_index">LTS 2023.55 / 2023-HF55</a></td>
 <td>2026-10-26</td>
