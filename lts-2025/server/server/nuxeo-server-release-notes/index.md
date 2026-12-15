@@ -10,111 +10,142 @@ This page relates to the release notes of Nuxeo Server and related addons for LT
     **Upgrade Notes:** This page mentions what's new. Refer to the [upgrade notes](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_upgrade-from-lts-2023-to-lts-2025_index) to transition to this version.
 
 
-## What's New in LTS 2025.27 / LTS 2025-HF27
+## What's New in LTS 2025.28 / LTS 2025-HF28
 
-### OpenSearch 2.5+ Breaking Change Causes Nuxeo ILIKE Searches Containing Unicode Diacritics to Return No Results
+### Propose a Way to Migrate User and Group for External Uid Support
 
-Fixed ILIKE searches returning no results for values containing non-ASCII characters such as diacritics.
+User and group directories can now expose a generated external id, usable in REST API paths instead of the username/groupname
 
-### Bulk Indexing Requests Are Sized by Document Count Only, Not Bytes
+Users and groups can now be identified by a generated external id, in addition to their internal id (commonly the `username` / `groupname`). This avoids exposing usernames, group names or emails in REST API URLs (CWE-522), e.g. `/api/v1/user/{id}` and `/api/v1/group/{id}`.
 
-There is now a `nuxeo.search.indexing.bulk.size.max` property to limit the OpenSearch indexing request size, default is set to 10MiB
+#### Behavior
 
-### Audit: Unify NXQLPredicate and MemAuditBackend's Log Entry Evaluators, Add Extended Support
+- The external id is stored in the `sys:id` system property of the `userDirectory` and `groupDirectory` entries and is returned next to the previous id (the `username` / `groupname`).
+- The REST API stays backward compatible: both the external id and the internal id (`username` / `groupname`) can be used in REST paths to get, update or delete a user or group.
+- The external id is only meant to be used in REST paths. It must not be used elsewhere, such as in document permissions (ACLs), where the `username` / `groupname` remains the reference.
+- Related improvements: the Java client, the JavaScript client and the Web UI leverage the new id in REST paths while falling back on the `username` against older servers.
 
-Audit route predicates can now query `extended` info fields, including nested keys.
+#### Enabling the feature
 
-Audit route predicates can now query `extended` info fields, so routing and purge conditions are no longer limited to the fixed log entry fields:
+The feature is disabled by default and is driven by the `nuxeo.user.group.externalid.enabled` configuration property, which adds the `external-id` type to the `userDirectory` and `groupDirectory` in `default-directories-bundle.xml`. It only applies when `nuxeo.directory.type` and `nuxeo.user.group.storage` are both `default`.
 
-- A top-level key is addressed as `extended/<key>`, e.g. `extended/app = 'Drive'`.
-- A nested key is addressed by path, e.g. `extended/device/os = 'Linux'`.
+#### Migrating existing users and groups
 
-Values are normalized before comparison, so numbers decoded from JSON content and `java.time` values compare correctly against NXQL literals.
+Users and groups created while the feature is enabled get an external id automatically. Existing ones are populated by a new migration, `user-group-external-id-migration`, relying on the Migration Service and the Bulk Action Framework, with two states: `empty` and `populated`. To use it:
+
+1. Set `nuxeo.user.group.externalid.enabled=true` and restart the server.
+2. Check the current state of the migration with the `probe` endpoint of the management API.
+3. Run the `empty-to-populated` step and follow its progress with the `GET` endpoint, as shown below.
 
 ```
-<route name="drive-route" live="true">
-  <backend name="drive" />
-  <predicate class="org.nuxeo.audit.service.route.NXQLPredicate">
-    <property name="query">
-      SELECT * FROM LogEntry WHERE extended/app = 'Drive' AND extended/device/os = 'Linux'
-    </property>
-  </predicate>
-</route>
+# Probe the current state
+POST /nuxeo/api/v1/management/migration/user-group-external-id-migration/probe
+
+HTTP/1.1 200 OK
+{
+  "entity-type": "migration",
+  "id": "user-group-external-id-migration",
+  "description": "Populate sys:id property of user and group directories",
+  "descriptionLabel": "migration.directory.user-group-external-id",
+  "status": {
+    "state": "empty",
+    "running": false,
+    ...
+  },
+  "steps": [
+    {
+      "id": "empty-to-populated",
+      "fromState": "empty",
+      "toState": "populated",
+      "description": "Populate sys:id property",
+      "descriptionLabel": "migration.directory.user-group-external-id.empty-to-populated"
+    }
+  ]
+}
+
+# Run the migration
+POST /nuxeo/api/v1/management/migration/user-group-external-id-migration/run
+
+HTTP/1.1 202 Accepted
+
+# Or explicitly run the step
+POST /nuxeo/api/v1/management/migration/user-group-external-id-migration/run/empty-to-populated
+
+HTTP/1.1 202 Accepted
+
+# Follow the progress until the state is populated
+GET /nuxeo/api/v1/management/migration/user-group-external-id-migration
+
+HTTP/1.1 200 OK
+{
+  "entity-type": "migration",
+  "id": "user-group-external-id-migration",
+  "status": {
+    "state": "populated",
+    "running": false,
+    ...
+  },
+  ...
+}
 ```
 
-Unlike the fixed fields, `extended` values have no declared type, so a query referencing them cannot be checked against real data when the contribution is deployed. A mismatch between the query literal and an entry's actual value surfaces when the entry is routed, not at startup.
+For instance, with `curl`:
 
-Boolean composition follows the SQL ternary truth table: a clause mixing UNKNOWN and FALSE evaluates the same whatever the operand order.
+```
+curl -u Administrator:Administrator -X POST   http://localhost:8080/nuxeo/api/v1/management/migration/user-group-external-id-migration/run
 
-The in-memory audit backend, a test double wired only by test contributions, now applies NXQL's three-valued logic to comparisons against a null field instead of its previous ad-hoc Java semantics. `STARTSWITH`, `<>`, `NOT IN`, `>` and `>=` evaluate to UNKNOWN rather than true or false, and `BETWEEN` returns UNKNOWN instead of throwing. `=` and `IN` against an object-valued `extended` field also evaluate to UNKNOWN, while `IS NULL` and `IS NOT NULL` still see such a field as present. No production backend is affected.
+curl -u Administrator:Administrator   http://localhost:8080/nuxeo/api/v1/management/migration/user-group-external-id-migration
+```
 
-### Blob.ConcatenatePDFs Throws NPE for Valid Non-File-Backed Blobs on LTS 2025
+Once an entry is populated, its external id is returned in the REST responses.
 
-Non-file-backed blobs are now properly handled by PDF utilities
+To support this migration, the bulk migration framework has been made repository agnostic: `AbstractBaseBulkMigrator` is the new base class, `AbstractBulkMigrator` and `AbstractDirectoryBulkMigrator` extend it.
 
-### Fix Database Initialization With nuxeo.subtype.restriction.enabled=true
+### Enable Azurite With AzureBlobProvider
 
-Fixed repository startup failures and subtype restriction errors for several system document types when nuxeo.subtype.restriction.enabled=true.
+New nuxeo.storage.azure.endpoint to target an Azure Storage emulator or a compatible gateway
 
-When `nuxeo.subtype.restriction.enabled=true` was set, repository startup could fail because several system container document types (`TaskRoot`, `UserWorkspaceRoot`, `CommentRoot`, `SavedSearchesRoot` and `UserProfile`) were not declared as allowed subtypes of their parent containers. These document types are now either declared as allowed subtypes, or explicitly bypass the subtype restriction check at creation time, so the platform starts correctly and features relying on these containers (personal workspace, favorites, collections, tasks, workflows, comments, saved searches, user profile) work as expected.
+`AzureBlobProvider` now offers the `nuxeo.storage.azure.endpoint` property. It allows to define the blob service endpoint, container excluded (default is `<https://<nuxeo.storage.azure.account.name>>.blob.core.windows.net`).
 
-### SAML Logout Throws an Exception Instead of Being Gracefully Skipped When IdP Only Exposes HTTP-POST for Single Logout
+Set it to target an Azure Storage emulator or a compatible gateway, for example `<http://127.0.0.1:10000/devstoreaccount1`.
 
-Fixed SAML logout failing when the IDP only exposes an HTTP-POST SingleLogoutService binding.
+A path-style endpoint, where the account name is the first path segment, must carry an explicit port; otherwise, the Azure SDK reads the account name from the host instead.
 
-SAML logout no longer fails when the Identity Provider's metadata only exposes an `HTTP-POST` binding for its `SingleLogoutService` (no `HTTP-Redirect`, the only outbound binding Nuxeo implements for Single Logout). In this case, Nuxeo now skips Single Logout and logs the information instead of throwing an exception, and a `WARNING` Runtime Message is raised at startup to warn administrators that Single Logout will not work properly with their current IdP binding configuration.
+### MimetypeRegistryService#getMimetypeFromBlob Fails for MP3 Files With and Without ID3v2 Headers
 
-### Reset HTTP Session Timeout After Authentication
+MP3 files are now detected as audio/mpeg from their content, with or without an ID3v2 tag, instead of getting an empty MIME type or failing with "no registered mimetype has extension: bin".
 
-HTTP sessions now get the configured session.timeout applied after login. Previously a session kept whatever inactivity interval it had before authenticating.
+### Fix Error When Uploading 2GB+ Blob to S3 With Client-Side Encryption
 
-### AbstractUserMapper Cannot Persist System-Schema Attributes Returned by resolveAttributes - JIT Create Throws NPE, Update Throws PropertyNotFoundException
+S3 client-side encryption and the AES blob store now support encrypting and decrypting objects of 2 GiB or more.
 
-null
+Encrypting and decrypting objects of 2 GiB and more is now supported, for S3 client-side encryption and for the AES blob store. Before, writing them failed with "SunJCE provider only supports input size up to 2147483647 bytes", and reading large objects needed a heap several times their size.
 
-### Make ExpressionEvaluator Ternary AND/OR Order-Independent and Drop the Audit Override
+The AES-GCM cipher now comes from Bouncy Castle and decrypts as a stream, so memory use no longer grows with the object size. Bouncy Castle is a pure Java implementation here: for objects under 2 GiB on a fast network, encryption can be slower than with the JDK cipher and uses more CPU. This is not noticeable on typical network bandwidth.
 
-NXQL `AND` and `OR` now follow the SQL ternary truth table, so clause order no longer affects results.
+Native AES-GCM, much faster, is planned for 2027 ([NXP-34182](https://hyland.atlassian.net/browse/NXP-34182))
 
-`AND` and `OR` combining a clause whose value is unknown — typically a comparison against a missing or null property — produced a result that depended on the order the clauses were written in: `UNKNOWN AND FALSE` yielded UNKNOWN instead of FALSE, and `UNKNOWN OR FALSE` yielded FALSE instead of UNKNOWN. Both now follow standard SQL three-valued logic, so a query returns the same rows whatever the clause order.
+### Fix Azure Blob Storage Exception in Parallel Document Creation
 
-This is only observable where the combined value is negated or nested, as in `NOT (a = 1 AND b = 2)`. A top-level `AND` or `OR` is unaffected, since an unknown result and a false result both exclude the row.
+Concurrent writes to Azure are now handled gracefully.
 
-It affects NXQL evaluated in Java rather than delegated to the database:
+### BulkParameters.paramsToMap Silently Yields No Parameters for a Non-Object Payload
 
-- The in-memory (`mem`) DBS repository, which always evaluates NXQL in Java.
-- MongoDB repositories, for `queryAndFetch` queries whose selected properties include a list wildcard, such as `SELECT ecm:uuid, dc:contributors/* FROM Document WHERE ...`. MongoDB cannot expand that projection itself, so Nuxeo retrieves the matching documents and re-evaluates the query in Java to emit one row per wildcard match. Ordinary document queries are translated to MongoDB and are unaffected.
-- Memory directories, whose filters are evaluated in Java.
+Bulk action parameters that are not valid JSON object are now rejected with HTTP Bad Request (400) status code.
 
-VCS (SQL) repositories compile NXQL to SQL and were never affected.
+### Move HttpClientTestRule to Nuxeo-Common-Test
 
-### Allow a Dedicated Fulltext Blob Location for Azure and GCP
+HttpClientTestRule moved to nuxeo-common-test, making it usable in the tests of low-level modules
 
-Fulltext blobs can now be stored under a seperate prefix in Azure and GCP storages.
+The `HttpClientTestRule` HTTP test client and its handlers moved from `org.nuxeo.http.test` in `nuxeo-features-test` to `org.nuxeo.common.test.http` in `nuxeo-common-test`. Modules that don't depend on `nuxeo-features-test`, such as `nuxeo-platform-web-common`, can now use it in their tests instead of duplicating HTTP request builders. The former classes are kept as deprecated facades. See the upgrade notes to migrate.
 
-Added `nuxeo.storage.azure.fulltext.storeInBlob.prefix` and `nuxeo.gcp.fulltext.storeInBlob.bucket_prefix` properties, letting Azure and GCP store fulltext blobs (`nuxeo.fulltext.storedInBlob=true`) under a separate key prefix, matching existing S3 support. Both default to empty, so behavior is unchanged unless configured.
+### S3BlobStoreConfiguration Sends GetBucketVersioning Unconditionally at Startup Since 2025.15, Blocking S3-Compatible Backends That Deny It (403), Even With Digest Key Strategy
 
-### RuntimeKeyValueStoreFeature Does Not Take Into Account the RepositoryInit#cleanup Value
+S3 blob providers now check the bucket's versioning status only when using the doc-id key strategy.
 
-Fixed RuntimeKeyValueStoreFeature not honoring the legacy RepositoryConfig#cleanup() granularity.
+### Nuxeo LTS 2025 Logs a Native-Access Warning at Startup on JDK 24 and Later
 
-The `RuntimeKeyValueStoreFeature` test feature now correctly honors the cleanup granularity resolved by `CoreFeature`, including the one configured via the legacy `@RepositoryConfig(cleanup=...)` attribute, instead of only looking at `@Cleanup` directly. A related bug in `CoreFeature` that could silently downgrade a class-level cleanup granularity back to method-level was also fixed.
-
-### Descriptor.merge(List) Keeps a Remove="true" Nested Descriptor When No Prior Contribution Exists for Its Id
-
-Fixed Descriptor.merge incorrectly keeping a removed nested contribution when no prior contribution existed for its id.
-
-Fixed a bug in `Descriptor.merge(List, List)` and `Descriptor.merge(Map, Map)` where a nested descriptor marked with `remove="true"` was incorrectly kept in the merged result instead of being dropped when there was no prior contribution registered for its id.
-
-### RenditionObject#initialize Throws ArrayIndexOutOfBoundsException (500) Instead of 400 for Malformed Requests
-
-`GET /api/v1/ext/Rendition` called with an invalid number of arguments now returns 400 Bad Request instead of 500 Internal Server Error.
-
-### Stream Cat Management Endpoint Is Reachable by Any Authenticated User
-
-Fixed an authorization bypass on the management stream cat endpoint.
-
-The management `/stream/cat` endpoint used by the `StreamServlet` was reachable by any authenticated user, bypassing the management API's authorization guard (configured port, administrator/configured user/group check). The endpoint is now implemented as a `StreamCatObject` WebEngine sub-resource of `StreamObject`, so it automatically inherits the same authorization guard as the rest of `/api/v1/management/*`.
+A new `nuxeo.conf` property, `nuxeo.server.apr.enabled` (default `true`), can be set to `false` to disable Tomcat's APR lifecycle listener and remove the native-access warning  logged at startup on JDK 24 and later.
 
 ### Security Fixes
 
@@ -134,6 +165,10 @@ This release also contains security fixes.
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><a href="https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_nuxeo-server-release-notes-2025-28_index">LTS 2025.28 / 2025-HF28</a></td>
+<td>2026-11-16</td>
+</tr>
 <tr>
 <td><a href="https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_nuxeo-server-release-notes-2025-27_index">LTS 2025.27 / 2025-HF27</a></td>
 <td>2026-10-26</td>
