@@ -752,7 +752,8 @@ Prior to this fix, SAML logout triggered an exception (`The IDP doesn't support 
 
 - Single Logout is skipped (the user is still logged out locally) and an `INFO` message is logged instead of triggering an exception.
 - A `WARNING` Runtime Message is raised at SAML plugin initialization when the IdP metadata doesn't expose a `SingleLogoutService` supporting `HTTP-Redirect`, informing administrators that SLO will not work properly for the configured IdP.
-- RuntimeKeyValueStoreFeature Does Not Take Into Account the RepositoryInit#cleanup Value
+
+### RuntimeKeyValueStoreFeature Does Not Take Into Account the RepositoryInit#cleanup Value
 
 The following test APIs are now deprecated for removal, in favor of `@Cleanup`/`Cleanup.Granularity`:
 
