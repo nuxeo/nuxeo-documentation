@@ -1,0 +1,24 @@
+toc:
+  - filepath: "index.md"
+    children:
+      - filepath: "overview/index.md"
+      - filepath: "deployment/index.md"
+      - filepath: "authentication/index.md"
+      - filepath: "hardening/index.md"
+      - filepath: "tools-and-resources/index.md"
+      - filepath: "connecting-a-client/index.md"
+      - filepath: "release-notes/index.md"
+
+metadata:
+  - key: "ft:title"
+    value: "Nuxeo MCP Server"
+  - key: "prodname"
+    value: "Nuxeo"
+  - key: "component"
+    value: "Nuxeo MCP Server"
+  - key: "vrm_release"
+    value: "Current"
+  - key: "ft:locale"
+    value: "en-US"
+  - key: "ft:originId"
+    value: "nuxeo_nuxeo-mcp-server_index"
