@@ -4,7 +4,7 @@
 ---
 <!-- source: nxdoc\2023\nuxeo-aspera-release-notes\index.html -->
 
-## What's New in Aspera for LTS 2023 (Version 2023.11.10)
+## What's New in Aspera for LTS 2023 (Version 2023.11.9)
 
 This release includes new transfer status reporting, automated cleanup of old Transfer documents, and security fixes for dependencies.
 
