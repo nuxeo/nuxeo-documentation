@@ -4,7 +4,7 @@
 ---
 <!-- source: nxdoc\nuxeo-aspera-release-notes\index.html -->
 
-## What's New in Aspera for LTS 2025 (Version 2025.4.15)
+## What's New in Aspera for LTS 2025 (Version 2025.4.14)
 
 This release includes new transfer status reporting, automated cleanup of old Transfer documents, and security fixes for dependencies.
 
