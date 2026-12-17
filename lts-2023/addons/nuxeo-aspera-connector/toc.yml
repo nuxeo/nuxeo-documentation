@@ -3,6 +3,7 @@ toc:
     children:
       - filepath: "nuxeo-aspera-release-notes/index.md"
         children:
+          - filepath: "nuxeo-aspera-connector-2023-10-43/index.md"
           - filepath: "nuxeo-aspera-connector-2023-9-34/index.md"
           - filepath: "nuxeo-aspera-connector-2023-8-9/index.md"
           - filepath: "nuxeo-aspera-connector-2023-7-15/index.md"
