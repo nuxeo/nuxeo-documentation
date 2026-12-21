@@ -6,7 +6,7 @@
 
 ## What's New in Nuxeo AI (version 5.0.4)
 
-Nuxeo AI 5.0.4 (Nuxeo Server LTS 2025) is a maintenance release. It fixes an issue where Content Intelligence returned outdated results after a configuration change, and it restores AWS Rekognition video enrichment on LTS 2025.
+Nuxeo AI 5.0.4 (Nuxeo Server LTS 2025) is a maintenance release. It resolves an issue that caused Content Intelligence to return outdated results after a configuration change, and it restores AWS Rekognition video enrichment on LTS 2025.
 
 ## Bug Fixes
 

@@ -6,7 +6,7 @@
 
 ## What's New in Nuxeo AI (version 4.0.6)
 
-Nuxeo AI 4.0.6 (Nuxeo Server LTS 2023) is a maintenance release. It fixes an issue where Content Intelligence returned outdated results after a configuration change.
+Nuxeo AI 4.0.6 (Nuxeo Server LTS 2023) is a maintenance release. It resolves an issue that caused Content Intelligence to return outdated results after a configuration change.
 
 ## Bug Fixes
 
