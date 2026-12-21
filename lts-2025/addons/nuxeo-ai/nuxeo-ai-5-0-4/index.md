@@ -6,7 +6,7 @@
 
 ## What's New in Nuxeo AI (version 5.0.4)
 
-Nuxeo AI 5.0.4 (Nuxeo Server LTS 2025) is a maintenance release. It resolves an issue that caused Content Intelligence to return outdated results after a configuration change, and it restores AWS Rekognition video enrichment on LTS 2025.
+Nuxeo AI 5.0.4 (Nuxeo Server LTS 2025) is a maintenance release. This release resolves outdated Content Intelligence results after configuration changes and restores AWS Rekognition video enrichment on LTS 2025.
 
 ## Bug Fixes
 
@@ -24,7 +24,7 @@ This release fixes the underlying issues, and video enrichment now works end to 
 
 - **S3 storage detection** — The addon now correctly recognizes S3 storage on LTS 2025.
 - **SNS subscription at startup** — The addon now subscribes to your Rekognition SNS topic reliably, so you no longer see a `Could not subscribe to SNS topic` warning at startup.
-- **Rekognition notifications** — Video jobs are now sent with the notification channel they need, so job results are delivered back to Nuxeo.
+- **Rekognition notifications** — Video jobs now include the required notification channel, so their results are returned to Nuxeo.
 - **Callback handling** — Asynchronous video results are now stored correctly when the Rekognition callback is received.
 
 All five video analyses — labels, faces, celebrities, unsafe content, and segments — return their results in `enrichment:items`. Results typically arrive within 5 to 15 minutes, depending on the length of the video. <br>
@@ -44,7 +44,7 @@ nuxeoctl mp-install nuxeo-ai-core
 nuxeoctl mp-install nuxeo-ai-aws
 ```
 
-To use AWS video enrichment, make sure the following are set in your `nuxeo.conf`:
+To enable AWS video enrichment, add the following settings to your `nuxeo.conf`:
 
 ```
 nuxeo.ai.video.enabled=true
