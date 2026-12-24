@@ -1,6 +1,6 @@
 ---
 "ft:title": "Nuxeo AI 4.0.6"
-"ft:originId": "nuxeo_nxdoc_nuxeo-ai-4-0-6_index"
+"ft:originId": "nuxeo_nxdoc_2023_nuxeo-ai-4-0-6_index"
 ---
 <!-- source: nxdoc\nuxeo-ai-4-0-6\index.html -->
 
