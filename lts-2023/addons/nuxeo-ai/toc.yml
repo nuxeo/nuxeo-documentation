@@ -6,6 +6,7 @@ toc:
           - filepath: "nuxeo-ai-4.0.2/index.md"
           - filepath: "nuxeo-ai-4-0-3/index.md"
           - filepath: "nuxeo-ai-4-0-4/index.md"
+          - filepath: "nuxeo-ai-4-0-6/index.md"
 
 metadata:
   - key: "ft:title"
