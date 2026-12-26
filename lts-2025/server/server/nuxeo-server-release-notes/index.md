@@ -10,111 +10,58 @@ This page relates to the release notes of Nuxeo Server and related addons for LT
     **Upgrade Notes:** This page mentions what's new. Refer to the [upgrade notes](https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_upgrade-from-lts-2023-to-lts-2025_index) to transition to this version.
 
 
-## What's New in LTS 2025.27 / LTS 2025-HF27
+## What's New in LTS 2025.30 / LTS 2025-HF30
 
-### OpenSearch 2.5+ Breaking Change Causes Nuxeo ILIKE Searches Containing Unicode Diacritics to Return No Results
+### User and Group Search Find Nothing When the Keyword Has Several Words
 
-Fixed ILIKE searches returning no results for values containing non-ASCII characters such as diacritics.
+User and group search match each word of a multi-word keyword.
 
-### Bulk Indexing Requests Are Sized by Document Count Only, Not Bytes
+User search, group search, and the group member filter (`/user/search`, `/group/search`, `/group/{id}/@users?q=`, and the Web UI Users & Groups page) now also find entries where each word of the keyword matches one of the search fields, in any order. For example, John Doe and Doe John both find John Doe.
 
-There is now a `nuxeo.search.indexing.bulk.size.max` property to limit the OpenSearch indexing request size, default is set to 10MiB
+- Results found today are still found: the whole keyword still matches as before, for instance, Van Damme or Human Resources.
+- Matching follows the directory's substringMatchType. With the default subinitial, each word must match the start of a field.
+- Repeated words are ignored. Beyond 5 distinct words, only the whole keyword is matched, which limits the load on the directory backend.
+- Works with SQL, MongoDB, LDAP, and multiple directories.
 
-### Audit: Unify NXQLPredicate and MemAuditBackend's Log Entry Evaluators, Add Extended Support
+### Do Not Warn for Unknown Dependency on Conflict Package in Offline Mode
 
-Audit route predicates can now query `extended` info fields, including nested keys.
+No more Unknown dependency warnings for conflicting packages when installing packages offline.
 
-Audit route predicates can now query `extended` info fields, so routing and purge conditions are no longer limited to the fixed log entry fields:
+When running `nuxeoctl mp-install` in offline mode, packages referenced as conflicts by installed packages but not available locally (e.g. `nuxeo-audit-opensearch1` and `nuxeo-search-client-opensearch1`, conflicting with the installed `opensearch2` packages) are no longer reported as `Unknown dependency` warnings, but logged at debug level. Unknown dependencies, and unknown conflicts in online mode, are still logged as warnings.
 
-- A top-level key is addressed as `extended/<key>`, e.g. `extended/app = 'Drive'`.
-- A nested key is addressed by path, e.g. `extended/device/os = 'Linux'`.
+### Overriding a @WebObject by Type Name Is No Longer Deterministic in LTS 2025 (Web Types Collected in a HashSet): ClassCastException and Ignored Overrides
 
-Values are normalized before comparison, so numbers decoded from JSON content and `java.time` values compare correctly against NXQL literals.
+Restored deterministic WebEngine web type registration order.
 
-```
-<route name="drive-route" live="true">
-  <backend name="drive" />
-  <predicate class="org.nuxeo.audit.service.route.NXQLPredicate">
-    <property name="query">
-      SELECT * FROM LogEntry WHERE extended/app = 'Drive' AND extended/device/os = 'Linux'
-    </property>
-  </predicate>
-</route>
-```
+WebEngine registers the web types of a module (`@WebObject`, `@WebAdapter`) following the bundle entries order again and keeps the first class declaring a given type, so the class serving the requests no longer changes between server starts.
 
-Unlike the fixed fields, `extended` values have no declared type, so a query referencing them cannot be checked against real data when the contribution is deployed. A mismatch between the query literal and an entry's actual value surfaces when the entry is routed, not at startup.
+A fragment bundle overrides a web type of its host when the host bundle declares the `Nuxeo-AllowOverride: true` manifest header, otherwise the host class wins and the ignored fragment class is logged at `WARN` level.
 
-Boolean composition follows the SQL ternary truth table: a clause mixing UNKNOWN and FALSE evaluates the same whatever the operand order.
+### Fix S3 Direct Upload for Big Files With Unknown MIME Type
 
-The in-memory audit backend, a test double wired only by test contributions, now applies NXQL's three-valued logic to comparisons against a null field instead of its previous ad-hoc Java semantics. `STARTSWITH`, `<>`, `NOT IN`, `>` and `>=` evaluate to UNKNOWN rather than true or false, and `BETWEEN` returns UNKNOWN instead of throwing. `=` and `IN` against an object-valued `extended` field also evaluate to UNKNOWN, while `IS NULL` and `IS NOT NULL` still see such a field as present. No production backend is affected.
+Files uploaded with S3 direct upload no longer fail at the end of the upload when they have no MIME type.
 
-### Blob.ConcatenatePDFs Throws NPE for Valid Non-File-Backed Blobs on LTS 2025
+### Multi-Directory Query Drops or Fails on Predicates Spanning Subdirectories
 
-Non-file-backed blobs are now properly handled by PDF utilities
+Multi-directory queries spanning several subdirectories return complete results.
 
-### Fix Database Initialization With nuxeo.subtype.restriction.enabled=true
+Queries on a multi-directory that combine fields from different subdirectories no longer miss entries or fail:
 
-Fixed repository startup failures and subtype restriction errors for several system document types when nuxeo.subtype.restriction.enabled=true.
+- An OR returns the matches of one side when the other side matches nothing. Before, it returned nothing.
+- A query with three or more conditions no longer fails with `No column: … for directory: …` when its first conditions target the same subdirectory.
+- A condition on the `id` is no longer evaluated on an optional subdirectory, so entries without a row there are found.
 
-When `nuxeo.subtype.restriction.enabled=true` was set, repository startup could fail because several system container document types (`TaskRoot`, `UserWorkspaceRoot`, `CommentRoot`, `SavedSearchesRoot` and `UserProfile`) were not declared as allowed subtypes of their parent containers. These document types are now either declared as allowed subtypes, or explicitly bypass the subtype restriction check at creation time, so the platform starts correctly and features relying on these containers (personal workspace, favorites, collections, tasks, workflows, comments, saved searches, user profile) work as expected.
+### Add Thundering Herd Protection to DirectoryCache Entry Loading
 
-### SAML Logout Throws an Exception Instead of Being Gracefully Skipped When IdP Only Exposes HTTP-POST for Single Logout
+Added thundering herd protection to directory cache entry loading.
 
-Fixed SAML logout failing when the IDP only exposes an HTTP-POST SingleLogoutService binding.
+On a directory cache miss, for example right after a cache invalidation or entry expiration, concurrent requests for the same entry now load it only once from the directory backend: `DirectoryCache#getEntry` relies on the single-flight `Cache#computeIfAbsent` API, and the other requests wait for the result. This prevents excessive memory consumption and backend load when expensive entries, such as groups with a very large number of members, are reloaded under concurrency.
 
-SAML logout no longer fails when the Identity Provider's metadata only exposes an `HTTP-POST` binding for its `SingleLogoutService` (no `HTTP-Redirect`, the only outbound binding Nuxeo implements for Single Logout). In this case, Nuxeo now skips Single Logout and logs the information instead of throwing an exception, and a `WARNING` Runtime Message is raised at startup to warn administrators that Single Logout will not work properly with their current IdP binding configuration.
+### Use Single-Flight Cache#computeIfAbsent in Nuxeo Drive and LiveConnect Cache Loading
 
-### Reset HTTP Session Timeout After Authentication
+Added thundering herd protection to Nuxeo Drive and LiveConnect cache loading.
 
-HTTP sessions now get the configured session.timeout applied after login. Previously a session kept whatever inactivity interval it had before authenticating.
-
-### AbstractUserMapper Cannot Persist System-Schema Attributes Returned by resolveAttributes - JIT Create Throws NPE, Update Throws PropertyNotFoundException
-
-null
-
-### Make ExpressionEvaluator Ternary AND/OR Order-Independent and Drop the Audit Override
-
-NXQL `AND` and `OR` now follow the SQL ternary truth table, so clause order no longer affects results.
-
-`AND` and `OR` combining a clause whose value is unknown — typically a comparison against a missing or null property — produced a result that depended on the order the clauses were written in: `UNKNOWN AND FALSE` yielded UNKNOWN instead of FALSE, and `UNKNOWN OR FALSE` yielded FALSE instead of UNKNOWN. Both now follow standard SQL three-valued logic, so a query returns the same rows whatever the clause order.
-
-This is only observable where the combined value is negated or nested, as in `NOT (a = 1 AND b = 2)`. A top-level `AND` or `OR` is unaffected, since an unknown result and a false result both exclude the row.
-
-It affects NXQL evaluated in Java rather than delegated to the database:
-
-- The in-memory (`mem`) DBS repository, which always evaluates NXQL in Java.
-- MongoDB repositories, for `queryAndFetch` queries whose selected properties include a list wildcard, such as `SELECT ecm:uuid, dc:contributors/* FROM Document WHERE ...`. MongoDB cannot expand that projection itself, so Nuxeo retrieves the matching documents and re-evaluates the query in Java to emit one row per wildcard match. Ordinary document queries are translated to MongoDB and are unaffected.
-- Memory directories, whose filters are evaluated in Java.
-
-VCS (SQL) repositories compile NXQL to SQL and were never affected.
-
-### Allow a Dedicated Fulltext Blob Location for Azure and GCP
-
-Fulltext blobs can now be stored under a seperate prefix in Azure and GCP storages.
-
-Added `nuxeo.storage.azure.fulltext.storeInBlob.prefix` and `nuxeo.gcp.fulltext.storeInBlob.bucket_prefix` properties, letting Azure and GCP store fulltext blobs (`nuxeo.fulltext.storedInBlob=true`) under a separate key prefix, matching existing S3 support. Both default to empty, so behavior is unchanged unless configured.
-
-### RuntimeKeyValueStoreFeature Does Not Take Into Account the RepositoryInit#cleanup Value
-
-Fixed RuntimeKeyValueStoreFeature not honoring the legacy RepositoryConfig#cleanup() granularity.
-
-The `RuntimeKeyValueStoreFeature` test feature now correctly honors the cleanup granularity resolved by `CoreFeature`, including the one configured via the legacy `@RepositoryConfig(cleanup=...)` attribute, instead of only looking at `@Cleanup` directly. A related bug in `CoreFeature` that could silently downgrade a class-level cleanup granularity back to method-level was also fixed.
-
-### Descriptor.merge(List) Keeps a Remove="true" Nested Descriptor When No Prior Contribution Exists for Its Id
-
-Fixed Descriptor.merge incorrectly keeping a removed nested contribution when no prior contribution existed for its id.
-
-Fixed a bug in `Descriptor.merge(List, List)` and `Descriptor.merge(Map, Map)` where a nested descriptor marked with `remove="true"` was incorrectly kept in the merged result instead of being dropped when there was no prior contribution registered for its id.
-
-### RenditionObject#initialize Throws ArrayIndexOutOfBoundsException (500) Instead of 400 for Malformed Requests
-
-`GET /api/v1/ext/Rendition` called with an invalid number of arguments now returns 400 Bad Request instead of 500 Internal Server Error.
-
-### Stream Cat Management Endpoint Is Reachable by Any Authenticated User
-
-Fixed an authorization bypass on the management stream cat endpoint.
-
-The management `/stream/cat` endpoint used by the `StreamServlet` was reachable by any authenticated user, bypassing the management API's authorization guard (configured port, administrator/configured user/group check). The endpoint is now implemented as a `StreamCatObject` WebEngine sub-resource of `StreamObject`, so it automatically inherits the same authorization guard as the rest of `/api/v1/management/*`.
+On a cache miss, for example right after a cache invalidation or entry expiration, concurrent requests for the same Nuxeo Drive synchronization roots, collection synchronization root members, LiveConnect files or Google Drive API responses now load them only once: `NuxeoDriveManagerImpl` and `AbstractLiveConnectBlobProvider` rely on the single-flight `Cache#computeIfAbsent` API, and the other requests wait for the result. This reduces repository queries and external API calls under concurrency. LiveConnect blob providers can use the new `AbstractLiveConnectBlobProvider#computeIfAbsentInCache(String, IOSupplier)` helper for their own cached calls.
 
 ### Security Fixes
 
@@ -134,6 +81,18 @@ This release also contains security fixes.
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><a href="https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_nuxeo-server-release-notes-2025-30_index">LTS 2025.30 / 2025-HF30</a></td>
+<td>2026-12-07</td>
+</tr>
+<tr>
+<td><a href="https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_nuxeo-server-release-notes-2025-29_index">LTS 2025.29 / 2025-HF29</a></td>
+<td>2026-11-19</td>
+</tr>
+<tr>
+<td><a href="https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_nuxeo-server-release-notes-2025-28_index">LTS 2025.28 / 2025-HF28</a></td>
+<td>2026-11-16</td>
+</tr>
 <tr>
 <td><a href="https://docs.hyland.com/access?ft:originId=nuxeo_nxdoc_nuxeo-server-release-notes-2025-27_index">LTS 2025.27 / 2025-HF27</a></td>
 <td>2026-10-26</td>
