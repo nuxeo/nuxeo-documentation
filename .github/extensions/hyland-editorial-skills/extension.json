@@ -1,0 +1,430 @@
+{
+  "name": "Hyland Editorial Skills",
+  "id": "hyland-editorial-skills",
+  "description": "Comprehensive Hyland Technical Writing Style Guide skills for documentation review and editorial validation",
+  "version": "1.0.0",
+  "type": "agent-extension",
+  "author": "Nuxeo Documentation Team",
+  "repository": "https://github.com/nuxeo/nuxeo-documentation",
+  "license": "CC-BY-ND",
+  "skills": [
+    {
+      "name": "adding-alt-text",
+      "id": "adding-alt-text",
+      "description": "Applies Hyland guidance for writing and reviewing alt text",
+      "path": "./skills/Adding Alt Text/SKILL.md",
+      "category": "accessibility"
+    },
+    {
+      "name": "acronyms",
+      "id": "acronyms",
+      "description": "Applies Hyland acronym guidance for first use and consistency",
+      "path": "./skills/Acronyms/SKILL.md",
+      "category": "terminology"
+    },
+    {
+      "name": "ai-messaging",
+      "id": "ai-messaging",
+      "description": "Applies Hyland guidance for AI-related messaging",
+      "path": "./skills/AI Messaging/SKILL.md",
+      "category": "messaging"
+    },
+    {
+      "name": "archaic-language",
+      "id": "archaic-language",
+      "description": "Applies Hyland guidance for archaic language and outdated wording",
+      "path": "./skills/Archaic Language/SKILL.md",
+      "category": "language"
+    },
+    {
+      "name": "be-concise",
+      "id": "be-concise",
+      "description": "Applies Hyland guidance for concise writing",
+      "path": "./skills/Be Concise/SKILL.md",
+      "category": "writing"
+    },
+    {
+      "name": "be-specific",
+      "id": "be-specific",
+      "description": "Applies Hyland guidance for being specific in documentation",
+      "path": "./skills/Be Specific/SKILL.md",
+      "category": "writing"
+    },
+    {
+      "name": "bulleted-lists",
+      "id": "bulleted-lists",
+      "description": "Applies Hyland guidance for bulleted lists structure and parallelism",
+      "path": "./skills/Bulleted Lists/SKILL.md",
+      "category": "formatting"
+    },
+    {
+      "name": "cals-tables-only",
+      "id": "cals-tables-only",
+      "description": "Enforces CALS table usage in DITA documentation",
+      "path": "./skills/CALS Tables Only/SKILL.md",
+      "category": "formatting"
+    },
+    {
+      "name": "capitalization",
+      "id": "capitalization",
+      "description": "Applies Hyland capitalization guidance for UI labels and terms",
+      "path": "./skills/Capitalization/SKILL.md",
+      "category": "formatting"
+    },
+    {
+      "name": "click-language",
+      "id": "click-language",
+      "description": "Applies Hyland guidance for click terminology in procedures",
+      "path": "./skills/Click/SKILL.md",
+      "category": "terminology"
+    },
+    {
+      "name": "cross-references",
+      "id": "cross-references",
+      "description": "Applies Hyland guidance for cross-references and links",
+      "path": "./skills/Cross-References/SKILL.md",
+      "category": "structure"
+    },
+    {
+      "name": "database-terms",
+      "id": "database-terms",
+      "description": "Applies Hyland guidance for database terminology",
+      "path": "./skills/Database/SKILL.md",
+      "category": "terminology"
+    },
+    {
+      "name": "definitions",
+      "id": "definitions",
+      "description": "Applies Hyland guidance for glossary-style definitions",
+      "path": "./skills/Definitions/SKILL.md",
+      "category": "structure"
+    },
+    {
+      "name": "deselect-language",
+      "id": "deselect-language",
+      "description": "Applies Hyland guidance for deselect terminology",
+      "path": "./skills/Deselect/SKILL.md",
+      "category": "terminology"
+    },
+    {
+      "name": "developer-jargon",
+      "id": "developer-jargon",
+      "description": "Applies Hyland guidance for developer jargon usage",
+      "path": "./skills/Developer Jargon/SKILL.md",
+      "category": "terminology"
+    },
+    {
+      "name": "dialog-boxes-and-windows",
+      "id": "dialog-boxes-and-windows",
+      "description": "Applies Hyland guidance for dialog boxes and windows references",
+      "path": "./skills/Dialog Boxes and Windows/SKILL.md",
+      "category": "ui-reference"
+    },
+    {
+      "name": "do-not-document",
+      "id": "do-not-document",
+      "description": "Applies Hyland guidance for content that should not be documented",
+      "path": "./skills/Do Not Document/SKILL.md",
+      "category": "scope"
+    },
+    {
+      "name": "documenting-errors",
+      "id": "documenting-errors",
+      "description": "Applies Hyland guidance for error documentation",
+      "path": "./skills/Documenting Errors/SKILL.md",
+      "category": "procedures"
+    },
+    {
+      "name": "documenting-procedures",
+      "id": "documenting-procedures",
+      "description": "Applies Hyland guidance for documenting procedures",
+      "path": "./skills/Documenting Procedures/SKILL.md",
+      "category": "procedures"
+    },
+    {
+      "name": "enter-language",
+      "id": "enter-language",
+      "description": "Applies Hyland guidance for enter terminology",
+      "path": "./skills/Enter/SKILL.md",
+      "category": "terminology"
+    },
+    {
+      "name": "etc-language",
+      "id": "etc-language",
+      "description": "Applies Hyland guidance for etc. usage in lists",
+      "path": "./skills/Etc/SKILL.md",
+      "category": "language"
+    },
+    {
+      "name": "examples",
+      "id": "examples",
+      "description": "Applies Hyland guidance for examples and sample content",
+      "path": "./skills/Examples/SKILL.md",
+      "category": "content"
+    },
+    {
+      "name": "final-steps",
+      "id": "final-steps",
+      "description": "Applies Hyland guidance for final procedure steps",
+      "path": "./skills/Final Steps/SKILL.md",
+      "category": "procedures"
+    },
+    {
+      "name": "footnotes",
+      "id": "footnotes",
+      "description": "Applies Hyland guidance for footnote usage and placement",
+      "path": "./skills/Footnotes/SKILL.md",
+      "category": "formatting"
+    },
+    {
+      "name": "formatting",
+      "id": "formatting",
+      "description": "Applies Hyland guidance for formatting consistency",
+      "path": "./skills/Formatting/SKILL.md",
+      "category": "formatting"
+    },
+    {
+      "name": "general-guidelines-for-callouts",
+      "id": "general-guidelines-for-callouts",
+      "description": "Applies Hyland guidance for callout structure and tone",
+      "path": "./skills/General Guidelines for Callouts/SKILL.md",
+      "category": "formatting"
+    },
+    {
+      "name": "general-guidelines-for-tables",
+      "id": "general-guidelines-for-tables",
+      "description": "Applies Hyland guidance for table structure and style",
+      "path": "./skills/General Guidelines for Tables/SKILL.md",
+      "category": "formatting"
+    },
+    {
+      "name": "general-recommendations",
+      "id": "general-recommendations",
+      "description": "Applies Hyland general editorial best-practice guidance",
+      "path": "./skills/General Recommendations/SKILL.md",
+      "category": "best-practice"
+    },
+    {
+      "name": "general-style-for-steps",
+      "id": "general-style-for-steps",
+      "description": "Applies Hyland guidance for step wording and structure",
+      "path": "./skills/General Style for Steps/SKILL.md",
+      "category": "procedures"
+    },
+    {
+      "name": "general-terms-and-common-errors",
+      "id": "general-terms-and-common-errors",
+      "description": "Applies Hyland guidance for frequent terminology and mistakes",
+      "path": "./skills/General Terms and Common Errors/SKILL.md",
+      "category": "terminology"
+    },
+    {
+      "name": "graphics-and-screenshots",
+      "id": "graphics-and-screenshots",
+      "description": "Applies Hyland guidance for graphics, screenshots, and images",
+      "path": "./skills/Graphics and Screenshots/SKILL.md",
+      "category": "visuals"
+    },
+    {
+      "name": "gunning-fog-index",
+      "id": "gunning-fog-index",
+      "description": "Applies Gunning-Fog readability guidance",
+      "path": "./skills/GunningFog/SKILL.md",
+      "category": "readability"
+    },
+    {
+      "name": "heading-level-recommendations",
+      "id": "heading-level-recommendations",
+      "description": "Applies Hyland guidance for heading hierarchy",
+      "path": "./skills/Heading Level Recommendations/SKILL.md",
+      "category": "structure"
+    },
+    {
+      "name": "include-all-available-platforms",
+      "id": "include-all-available-platforms",
+      "description": "Applies Hyland guidance for platform coverage in instructions",
+      "path": "./skills/Include All Available Platforms/SKILL.md",
+      "category": "scope"
+    },
+    {
+      "name": "include-frame-of-reference",
+      "id": "include-frame-of-reference",
+      "description": "Applies Hyland guidance for context framing",
+      "path": "./skills/Include a Frame of Reference/SKILL.md",
+      "category": "content"
+    },
+    {
+      "name": "interface-action-terms",
+      "id": "interface-action-terms",
+      "description": "Applies Hyland guidance for UI action verbs",
+      "path": "./skills/Interface Action Terms/SKILL.md",
+      "category": "terminology"
+    },
+    {
+      "name": "keyboard-shortcuts",
+      "id": "keyboard-shortcuts",
+      "description": "Applies Hyland guidance for keyboard shortcuts",
+      "path": "./skills/Keyboard Shortcuts/SKILL.md",
+      "category": "ui-reference"
+    },
+    {
+      "name": "left-click",
+      "id": "left-click",
+      "description": "Applies Hyland guidance for left-click terminology",
+      "path": "./skills/Left-click/SKILL.md",
+      "category": "terminology"
+    },
+    {
+      "name": "licensing",
+      "id": "licensing",
+      "description": "Applies Hyland guidance for licensing statements",
+      "path": "./skills/Licensing/SKILL.md",
+      "category": "legal"
+    },
+    {
+      "name": "lists",
+      "id": "lists",
+      "description": "Applies Hyland guidance for list structure and parallelism",
+      "path": "./skills/Lists/SKILL.md",
+      "category": "formatting"
+    },
+    {
+      "name": "long-procedures",
+      "id": "long-procedures",
+      "description": "Applies Hyland guidance for lengthy procedural flows",
+      "path": "./skills/Long Procedures/SKILL.md",
+      "category": "procedures"
+    },
+    {
+      "name": "multiple-step-procedures",
+      "id": "multiple-step-procedures",
+      "description": "Applies Hyland guidance for multi-step task sequencing",
+      "path": "./skills/Multiple-Step Procedures/SKILL.md",
+      "category": "procedures"
+    },
+    {
+      "name": "notes-tips-and-cautions",
+      "id": "notes-tips-and-cautions",
+      "description": "Applies Hyland guidance for callout type and wording",
+      "path": "./skills/Notes, Tips, and Cautions/SKILL.md",
+      "category": "formatting"
+    },
+    {
+      "name": "options-and-fields",
+      "id": "options-and-fields",
+      "description": "Applies Hyland guidance for option labels and fields",
+      "path": "./skills/Options and Fields/SKILL.md",
+      "category": "ui-reference"
+    },
+    {
+      "name": "parallel-structure",
+      "id": "parallel-structure",
+      "description": "Applies Hyland guidance for grammatical parallelism",
+      "path": "./skills/Parallel Structure/SKILL.md",
+      "category": "writing"
+    },
+    {
+      "name": "press-language",
+      "id": "press-language",
+      "description": "Applies Hyland guidance for press terminology",
+      "path": "./skills/Press/SKILL.md",
+      "category": "terminology"
+    },
+    {
+      "name": "procedures",
+      "id": "procedures",
+      "description": "Applies Hyland guidance for documenting step-by-step tasks",
+      "path": "./skills/Procedures/SKILL.md",
+      "category": "procedures"
+    },
+    {
+      "name": "punctuation",
+      "id": "punctuation",
+      "description": "Applies Hyland guidance for punctuation correctness",
+      "path": "./skills/Punctuation/SKILL.md",
+      "category": "formatting"
+    },
+    {
+      "name": "right-click",
+      "id": "right-click",
+      "description": "Applies Hyland guidance for right-click terminology",
+      "path": "./skills/Right-click/SKILL.md",
+      "category": "terminology"
+    },
+    {
+      "name": "select-language",
+      "id": "select-language",
+      "description": "Applies Hyland guidance for select terminology",
+      "path": "./skills/Select/SKILL.md",
+      "category": "terminology"
+    },
+    {
+      "name": "tables",
+      "id": "tables",
+      "description": "Applies Hyland guidance for tables and table clarity",
+      "path": "./skills/Tables/SKILL.md",
+      "category": "formatting"
+    },
+    {
+      "name": "technical-terminology",
+      "id": "technical-terminology",
+      "description": "Applies Hyland guidance for technical terms",
+      "path": "./skills/Technical Terminology/SKILL.md",
+      "category": "terminology"
+    },
+    {
+      "name": "tone-and-formality",
+      "id": "tone-and-formality",
+      "description": "Applies Hyland guidance for appropriate tone",
+      "path": "./skills/Tone and Formality/SKILL.md",
+      "category": "writing"
+    },
+    {
+      "name": "user-interface",
+      "id": "user-interface",
+      "description": "Applies Hyland guidance for UI reference documentation",
+      "path": "./skills/User Interface/SKILL.md",
+      "category": "ui-reference"
+    },
+    {
+      "name": "word-choice",
+      "id": "word-choice",
+      "description": "Applies Hyland guidance for appropriate word choice",
+      "path": "./skills/Word Choice/SKILL.md",
+      "category": "terminology"
+    },
+    {
+      "name": "write-literally",
+      "id": "write-literally",
+      "description": "Applies Hyland guidance for literal, accurate writing",
+      "path": "./skills/Write Literally/SKILL.md",
+      "category": "writing"
+    }
+  ],
+  "categories": {
+    "accessibility": "Accessibility and inclusivity",
+    "best-practice": "Best practices and recommendations",
+    "content": "Content structure and presentation",
+    "formatting": "Formatting and visual presentation",
+    "language": "Language and word usage",
+    "legal": "Legal and licensing",
+    "messaging": "Messaging and communication",
+    "procedures": "Procedures and task documentation",
+    "readability": "Readability and comprehension",
+    "scope": "Scope and documentation boundaries",
+    "structure": "Document structure and organization",
+    "terminology": "Terminology and word choice",
+    "ui-reference": "UI reference and interaction terms",
+    "visuals": "Visual content and graphics",
+    "writing": "Writing style and grammar"
+  },
+  "keywords": [
+    "editorial",
+    "review",
+    "style-guide",
+    "hyland",
+    "technical-writing",
+    "documentation",
+    "quality-assurance"
+  ]
+}

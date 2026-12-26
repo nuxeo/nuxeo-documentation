@@ -1,0 +1,27 @@
+version: 1
+
+agents:
+  - id: doc-author
+    name: Draft Documentation Agent
+    github_actor: doc-author-bot
+    owner: documentation-team
+    status: active
+    type: ai
+    capabilities: [review, edit]
+    allowed_paths:
+      - "lts-*/**"
+      - "nuxeo-*/**"
+      - "studio/**"
+      - "java-client/**"
+
+  - id: doc-reviewer-editorial
+    name: Revision Agent
+    github_actor: doc-reviewer-editorial-bot
+    owner: editorial-team
+    status: active
+    type: ai
+    capabilities: [review, edit]
+    allowed_paths:
+      - "**/*.md"
+      - "**/toc.yml"
+      - "**/originids.json"

@@ -1,0 +1,57 @@
+# Agent profile template for nuxeo-documentation governance.
+# Copy this file, rename to <agent-name>.profile.yml, and complete all fields.
+
+name: "example-agent-name"
+owner: "team-or-individual-owner"
+purpose: "Short statement of what this agent does in this repository."
+risk_level: "low" # low | medium | high
+
+capabilities:
+  - "review" # review | edit | publish
+
+allowed_paths:
+  - "lts-2025/**"
+
+read_only_paths:
+  - ".github/extensions/**"
+
+forbidden_paths:
+  - ".github/workflows/**"
+  - "agent.md"
+
+decision_policy:
+  block:
+    - "Describe conditions that must block merge/publish."
+  warn:
+    - "Describe conditions that should warn but not block."
+  pass:
+    - "Describe conditions that indicate no action is required."
+
+escalation:
+  approvers:
+    - "technical-writer-lead"
+  contact:
+    - "docs-governance-owner"
+  process: "Reference the exception path used for approvals."
+
+audit_payload:
+  required_fields:
+    - "run_id"
+    - "timestamp"
+    - "agent_name"
+    - "agent_version"
+    - "actor"
+    - "capabilities_used"
+    - "inputs"
+    - "outputs"
+    - "decision"
+    - "evidence_refs"
+    - "escalation_state"
+
+registration:
+  state: "draft" # draft | submitted | conformance-failed | under-review | approved-pilot | active | suspended | retired
+  pilot_scope:
+    streams:
+      - "lts-2025"
+    path_limits:
+      - "lts-2025/**"

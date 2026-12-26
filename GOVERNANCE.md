@@ -2,10 +2,34 @@
 
 Teams: `developers`, `editorial-reviewers`, `admins-documentation`.
 
-1. Nobody pushes to `main`; all changes go through pull requests. Developer PRs need approval from editorial-reviewers or admins-documentation.
-2. Developers creating/deleting a markdown file or folder need two approvals: one from editorial-reviewers/admins-documentation and one from developers.
-3. Editorial-reviewers/admins creating/deleting a markdown file or folder need approval from another editorial-reviewers member. An assigned developer reviewer must also approve.
-4. Developers cannot change the front matter (metadata) of existing markdown files.
-5. Only editorial-reviewers and admins-documentation may modify or delete `toc.yml` and `originids.json`.
+## Rules
 
-Enforced by the `main-governance` ruleset, `.github/CODEOWNERS` and the required `governance` check (`.github/workflows/governance.yml`, which needs a `GOVERNANCE_TOKEN` secret with `read:org`).
+1. **Main branch protection**
+   - No direct pushes or direct merges to `main`.
+   - All changes to `main` must go through pull requests.
+
+2. **Required review for all PRs**
+   - Every PR must be approved by at least one reviewer from:
+     - `editorial-reviewers`, or
+     - `admins-documentation`.
+
+3. **Deletion safeguard for editorial/AI PRs**
+   - If a PR is opened by:
+     - a member of `editorial-reviewers`, or
+     - a registered AI agent,
+   - and the PR deletes one or more files, the PR must be approved by at least one member of `admins-documentation`.
+
+4. **Only registered AI agents are allowed**
+   - AI agents may operate on this repository only if they are registered and active in:
+     - `.github/agents/registry.yml`
+
+## Enforcement
+
+Governance is enforced through:
+
+- branch protection / rulesets on `main`
+- `.github/CODEOWNERS`
+- required status check:
+  - `.github/workflows/governance-lite.yml`
+- policy contract:
+  - `agent.md`

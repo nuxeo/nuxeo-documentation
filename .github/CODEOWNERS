@@ -1,5 +1,11 @@
 * @nuxeo/editorial-reviewers @nuxeo/admins-documentation
+
 **/toc.yml @nuxeo/editorial-reviewers @nuxeo/admins-documentation
 **/originids.json @nuxeo/editorial-reviewers @nuxeo/admins-documentation
+
 /.github/ @nuxeo/admins-documentation
+/.github/agents/registry.yml @nuxeo/admins-documentation
+/.github/workflows/governance-lite.yml @nuxeo/admins-documentation
+
 /GOVERNANCE.md @nuxeo/admins-documentation
+/agent.md @nuxeo/admins-documentation
