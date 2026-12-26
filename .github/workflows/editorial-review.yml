@@ -1,0 +1,111 @@
+name: editorial-review
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths:
+      - "**/*.md"
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  editorial-review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Collect changed markdown files
+        id: files
+        shell: bash
+        run: |
+          git fetch origin "${{ github.base_ref }}" --depth=1
+          git diff --name-only "origin/${{ github.base_ref }}...HEAD" -- '*.md' > changed_md.txt
+          count=$(wc -l < changed_md.txt | tr -d ' ')
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+
+      - name: Build comment-only editorial findings
+        id: findings
+        shell: bash
+        run: |
+          python - <<'PY'
+          import pathlib
+          from collections import defaultdict
+
+          files = [line.strip() for line in pathlib.Path("changed_md.txt").read_text(encoding="utf-8").splitlines() if line.strip()]
+          findings = {"must-fix": [], "should-fix": [], "nit": []}
+
+          for file in files:
+            p = pathlib.Path(file)
+            if not p.exists():
+              continue
+            text = p.read_text(encoding="utf-8", errors="ignore")
+            lines = text.splitlines()
+
+            if not text.endswith("\n"):
+              findings["must-fix"].append(f"{file}: missing trailing newline at EOF")
+
+            for idx, line in enumerate(lines, start=1):
+              if len(line) > 180:
+                findings["should-fix"].append(f"{file}:{idx}: line length {len(line)} > 180")
+              if "click on " in line.lower():
+                findings["should-fix"].append(f"{file}:{idx}: prefer 'click' instead of 'click on'")
+              if line.rstrip() != line:
+                findings["nit"].append(f"{file}:{idx}: trailing whitespace")
+
+          out = ["## 📝 Editorial Review (Comment-only)"]
+          out.append("")
+          out.append("This run reports findings only. It does not auto-commit documentation rewrites.")
+          out.append("")
+          out.append("### Severity Summary")
+          out.append(f"- must-fix: {len(findings['must-fix'])}")
+          out.append(f"- should-fix: {len(findings['should-fix'])}")
+          out.append(f"- nit: {len(findings['nit'])}")
+          out.append("")
+
+          for severity in ("must-fix", "should-fix", "nit"):
+            out.append(f"### {severity}")
+            if findings[severity]:
+              out.extend([f"- {item}" for item in findings[severity]])
+            else:
+              out.append("- None")
+            out.append("")
+
+          out.append("### Next Step")
+          out.append("- Run the `doc-reviewer-editorial` agent on this PR scope to apply approved rewrites.")
+
+          pathlib.Path("editorial_comment.md").write_text("\n".join(out) + "\n", encoding="utf-8")
+          PY
+
+      - name: Publish PR comment
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            const body = fs.readFileSync("editorial_comment.md", "utf8");
+            const marker = "<!-- editorial-review-comment -->";
+            const finalBody = `${marker}\n${body}`;
+
+            const { owner, repo } = context.repo;
+            const issue_number = context.issue.number;
+
+            const comments = await github.paginate(github.rest.issues.listComments, {
+              owner, repo, issue_number, per_page: 100
+            });
+            const existing = comments.find(
+              c => c.user?.type === "Bot" && c.body?.includes(marker)
+            );
+
+            if (existing) {
+              await github.rest.issues.updateComment({
+                owner, repo, comment_id: existing.id, body: finalBody
+              });
+            } else {
+              await github.rest.issues.createComment({
+                owner, repo, issue_number, body: finalBody
+              });
+            }
