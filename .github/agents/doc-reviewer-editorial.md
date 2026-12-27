@@ -66,6 +66,10 @@ Evaluate and improve:
 
 - Detect mode (PR mode vs standalone file mode).
 - Load target content and relevant nearby documentation context.
+- In PR mode, consume metadata handoff when present:
+  - `handoff.metadata_status`
+  - `handoff.must_fix_files`
+  - `handoff.applied_fixes`
 
 ### 2) Review
 
@@ -106,3 +110,12 @@ Return in this order:
 8. `Modified Markdown` (full content only when edits were applied)
 
 If review cannot be completed, return `Failed` with exact blocking reason.
+
+## Final handoff (to governance gate)
+
+In PR mode, include:
+- `handoff.stage`: `doc-reviewer-editorial`
+- `handoff.next`: `governance-gate`
+- `handoff.editorial_status`: Completed | Failed
+- `handoff.must_fix_count`: number of unresolved must-fix findings
+- `handoff.ready_for_merge`: Yes | No

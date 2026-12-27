@@ -32,8 +32,21 @@ agents:
     owner: documentation-governance-team
     status: active
     type: ai
-    capabilities: [review]
+    capabilities: [review, edit]
     allowed_paths:
       - "**/*.md"
       - "**/toc.yml"
       - "**/originids.json"
+
+  - id: governance-orchestrator
+    name: Governance Orchestrator Agent
+    github_actor: governance-orchestrator-bot
+    owner: documentation-governance-team
+    status: active
+    type: ai
+    capabilities: [review]
+    allowed_paths:
+      - ".github/agents/**"
+      - ".github/workflows/**"
+      - "GOVERNANCE.md"
+      - "agent.md"

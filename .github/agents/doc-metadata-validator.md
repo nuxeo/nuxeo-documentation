@@ -31,6 +31,9 @@ severity-based report. Apply fixes only when explicitly enabled.
 - Apply minimal, deterministic fixes for known-safe issues.
 - Never apply speculative or content-changing edits.
 - Re-run validation after edits and report remaining issues.
+- Enable only when policy guard label is present:
+  - `metadata-autofix-approved`
+- Auto-fix must run only on repository branches where workflow has write access.
 
 ## Validation scope
 
@@ -66,6 +69,8 @@ For target documentation paths, validate:
 - Never change documentation meaning.
 - Prefer reporting gaps over guessing.
 - Keep fixes minimal and fully traceable.
+- In auto-fix mode, only apply safe normalization edits (for example
+  whitespace/EOF normalization and canonical formatting for valid JSON).
 
 ## Output contract
 
@@ -81,6 +86,27 @@ Return in this order:
 5. `Applied Fixes` (auto-fix mode only)
 6. `Remaining Issues`
 7. `Status`: Ready for merge | Blocked
+
+## Handoff contracts
+
+### Input handoff (from doc-author)
+
+Accept and use:
+- changed file list
+- modified `toc.yml` list
+- candidate `originids.json` paths
+- open questions
+
+If handoff is missing, infer scope from PR diff and continue in detect-only mode.
+
+### Output handoff (to editorial reviewer)
+
+Emit:
+- `handoff.stage`: `doc-metadata-validator`
+- `handoff.next`: `doc-reviewer-editorial`
+- `handoff.metadata_status`: Ready for merge | Blocked
+- `handoff.must_fix_files`: files with unresolved must-fix issues
+- `handoff.applied_fixes`: files changed by auto-fix mode (if any)
 
 Severity guidance:
 - `must-fix`: broken metadata syntax, invalid JSON, broken TOC path, missing
