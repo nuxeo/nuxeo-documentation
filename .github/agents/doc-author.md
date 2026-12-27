@@ -51,6 +51,17 @@ For required-documentation runs, include:
 - **Open Questions**: Gaps needing developer/SME confirmation
 - **Status**: Whether changes are ready for commit
 
+## Handoff contract (to metadata validator)
+
+When documentation is required, provide this handoff block:
+
+- `handoff.stage`: `doc-author`
+- `handoff.next`: `doc-metadata-validator`
+- `handoff.changed_files`: list of repo-relative file paths changed/created
+- `handoff.toc_files`: list of modified `toc.yml` files (if any)
+- `handoff.originids_candidates`: nearest `originids.json` files to validate
+- `handoff.open_questions`: unresolved gaps
+
 ## Approach
 
 ### 1) Analyze documentation impact
