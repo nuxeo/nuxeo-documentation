@@ -25,3 +25,15 @@ agents:
       - "**/*.md"
       - "**/toc.yml"
       - "**/originids.json"
+
+  - id: doc-metadata-validator
+    name: Metadata Validator Agent
+    github_actor: doc-metadata-validator-bot
+    owner: documentation-governance-team
+    status: active
+    type: ai
+    capabilities: [review]
+    allowed_paths:
+      - "**/*.md"
+      - "**/toc.yml"
+      - "**/originids.json"

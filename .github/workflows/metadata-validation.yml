@@ -1,0 +1,217 @@
+name: metadata-validation
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths:
+      - "**/*.md"
+      - "**/toc.yml"
+      - "**/originids.json"
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  metadata-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Collect changed metadata-relevant files
+        shell: bash
+        run: |
+          git fetch origin "${{ github.base_ref }}" --depth=1
+          git diff --name-only "origin/${{ github.base_ref }}...HEAD" -- '*.md' '**/toc.yml' '**/originids.json' > changed_meta_files.txt
+
+      - name: Run detect-only metadata checks
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json
+          import pathlib
+          import re
+
+          changed = [line.strip() for line in pathlib.Path("changed_meta_files.txt").read_text(encoding="utf-8").splitlines() if line.strip()]
+          must_fix = []
+          should_fix = []
+          nit = []
+
+          md_files = [f for f in changed if f.lower().endswith(".md")]
+          toc_files = [f for f in changed if f.endswith("toc.yml")]
+          origin_files = [f for f in changed if f.endswith("originids.json")]
+
+          required_fm_keys = {"ft:title", "prodname", "component", "vrm_release", "ft:locale", "ft:originId"}
+
+          def read_text(path):
+            return pathlib.Path(path).read_text(encoding="utf-8", errors="ignore")
+
+          # 1) Markdown front matter checks
+          for file in md_files:
+            p = pathlib.Path(file)
+            if not p.exists():
+              continue
+            text = read_text(file)
+            if text.startswith("---\n") or text.startswith("---\r\n"):
+              m = re.match(r"^---\r?\n([\s\S]*?)\r?\n---(\r?\n|$)", text)
+              if not m:
+                must_fix.append(f"{file}: malformed front matter block (missing closing delimiter)")
+                continue
+              block = m.group(1)
+              found_keys = set()
+              for line in block.splitlines():
+                if ":" in line:
+                  found_keys.add(line.split(":", 1)[0].strip().strip('"').strip("'"))
+              missing = sorted(required_fm_keys - found_keys)
+              if missing:
+                should_fix.append(f"{file}: front matter missing keys: {', '.join(missing)}")
+            else:
+              nit.append(f"{file}: no front matter block detected")
+
+          # 2) toc.yml integrity checks
+          filepath_re = re.compile(r'filepath:\s*"([^"]+)"')
+          for file in toc_files:
+            p = pathlib.Path(file)
+            if not p.exists():
+              continue
+            text = read_text(file)
+            refs = filepath_re.findall(text)
+            seen = set()
+            for ref in refs:
+              if ref in seen:
+                should_fix.append(f"{file}: duplicate filepath entry '{ref}'")
+              seen.add(ref)
+              target = (p.parent / ref).resolve()
+              if not target.exists():
+                must_fix.append(f"{file}: filepath target does not exist -> {ref}")
+              elif target.suffix.lower() != ".md":
+                should_fix.append(f"{file}: filepath target is not markdown -> {ref}")
+
+          # 3) originids.json integrity checks
+          for file in origin_files:
+            p = pathlib.Path(file)
+            if not p.exists():
+              continue
+            try:
+              data = json.loads(read_text(file))
+            except json.JSONDecodeError as e:
+              must_fix.append(f"{file}: invalid JSON ({e})")
+              continue
+
+            docs = data.get("documents")
+            if not isinstance(docs, list):
+              must_fix.append(f"{file}: missing or invalid 'documents' array")
+              continue
+
+            origin_ids = set()
+            root = p.parent
+            for idx, doc in enumerate(docs):
+              if not isinstance(doc, dict):
+                must_fix.append(f"{file}: documents[{idx}] is not an object")
+                continue
+              rel_path = doc.get("path")
+              origin_id = doc.get("origin_id")
+              if not rel_path:
+                must_fix.append(f"{file}: documents[{idx}] missing 'path'")
+              else:
+                target = (root / rel_path).resolve()
+                if not target.exists():
+                  must_fix.append(f"{file}: documents[{idx}] path not found -> {rel_path}")
+              if not origin_id:
+                must_fix.append(f"{file}: documents[{idx}] missing 'origin_id'")
+              else:
+                if origin_id in origin_ids:
+                  must_fix.append(f"{file}: duplicate origin_id '{origin_id}'")
+                origin_ids.add(origin_id)
+
+          # 4) Cross-file consistency: changed markdown ft:originId mapped in nearest originids.json
+          fm_origin_re = re.compile(r'^"ft:originId"\s*:\s*"([^"]+)"\s*$', re.MULTILINE)
+          for file in md_files:
+            p = pathlib.Path(file)
+            if not p.exists():
+              continue
+            text = read_text(file)
+            m = fm_origin_re.search(text)
+            if not m:
+              continue
+            fm_origin = m.group(1)
+
+            found_origin_file = None
+            for parent in [p.parent] + list(p.parents):
+              candidate = parent / "originids.json"
+              if candidate.exists():
+                found_origin_file = candidate
+                break
+
+            if not found_origin_file:
+              should_fix.append(f"{file}: has ft:originId but no ancestor originids.json found")
+              continue
+
+            try:
+              origin_data = json.loads(found_origin_file.read_text(encoding="utf-8"))
+              origin_values = {
+                d.get("origin_id")
+                for d in origin_data.get("documents", [])
+                if isinstance(d, dict) and d.get("origin_id")
+              }
+              if fm_origin not in origin_values:
+                must_fix.append(
+                  f"{file}: ft:originId '{fm_origin}' not present in {found_origin_file.as_posix()}"
+                )
+            except Exception:
+              must_fix.append(f"{file}: unable to validate origin mapping against {found_origin_file.as_posix()}")
+
+          out = ["## 🔎 Metadata Validation (Detect-only)", ""]
+          out.append("This run reports metadata inconsistencies only. No files are modified in this workflow.")
+          out.append("")
+          out.append("### Severity Summary")
+          out.append(f"- must-fix: {len(must_fix)}")
+          out.append(f"- should-fix: {len(should_fix)}")
+          out.append(f"- nit: {len(nit)}")
+          out.append("")
+
+          for title, items in (("must-fix", must_fix), ("should-fix", should_fix), ("nit", nit)):
+            out.append(f"### {title}")
+            if items:
+              out.extend([f"- {i}" for i in items])
+            else:
+              out.append("- None")
+            out.append("")
+
+          out.append("### Status")
+          out.append("- Ready for merge: No" if must_fix else "- Ready for merge: Yes (metadata detect-only check)")
+
+          pathlib.Path("metadata_comment.md").write_text("\n".join(out) + "\n", encoding="utf-8")
+          PY
+
+      - name: Publish PR comment
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            const body = fs.readFileSync("metadata_comment.md", "utf8");
+            const marker = "<!-- metadata-validation-comment -->";
+            const finalBody = `${marker}\n${body}`;
+
+            const { owner, repo } = context.repo;
+            const issue_number = context.issue.number;
+
+            const comments = await github.paginate(github.rest.issues.listComments, {
+              owner, repo, issue_number, per_page: 100
+            });
+            const existing = comments.find(
+              c => c.user?.type === "Bot" && c.body?.includes(marker)
+            );
+
+            if (existing) {
+              await github.rest.issues.updateComment({
+                owner, repo, comment_id: existing.id, body: finalBody
+              });
+            } else {
+              await github.rest.issues.createComment({
+                owner, repo, issue_number, body: finalBody
+              });
+            }
