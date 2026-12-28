@@ -33,3 +33,22 @@ Governance is enforced through:
   - `.github/workflows/governance-lite.yml`
 - policy contract:
   - `agent.md`
+
+## Workflow startup audit and error logging
+
+Startup and early-stage workflow failures are audited by:
+
+- `.github/workflows/workflow-startup-audit.yml`
+
+The audit workflow runs when one of the governance/editorial/metadata workflows
+completes with `failure`, `cancelled`, or `timed_out` and records:
+
+- workflow/job/step metadata for the failed run
+- extracted error evidence from run logs
+- a root-cause category (for example: missing `GOVERNANCE_TOKEN`, team lookup failure, approval policy failure)
+
+Outputs:
+
+- run summary in GitHub Actions
+- artifact `workflow-startup-audit` (`startup-audit.json`, `startup-audit.md`, metadata, logs)
+- PR comment (when failure originated from a PR-triggered run)
