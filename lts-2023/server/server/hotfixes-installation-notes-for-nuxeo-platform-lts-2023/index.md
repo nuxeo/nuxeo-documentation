@@ -147,7 +147,7 @@ In a multi-node cluster, especially on Windows, an update can be silently ignore
 
 Repository change tokens must be enabled (`nuxeo.changetoken.enabled=true`, the default). Otherwise the property has no effect and a warning is logged at startup.
 
-- To enable: stop all Nuxeo nodes, set elasticsearch.index.revisionVersion.enabled=true on every node, then restart the cluster. Rolling activation is not supported.
+- To enable: stop all Nuxeo nodes, set `elasticsearch.index.revisionVersion.enabled=true` on every node, then restart the cluster. Rolling activation is not supported.
 - To disable: stop all nodes, remove the property or set it to false everywhere, then recreate the search indexes and fully reindex. Reindexing into the existing indexes is not enough.
 - After restoring the repository from a backup while keeping the search index, recreate the index and fully reindex.
 
