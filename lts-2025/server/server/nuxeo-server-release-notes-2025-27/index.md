@@ -100,7 +100,7 @@ Fixed `Descriptor.merge` incorrectly keeping a removed nested contribution when 
 
 Fixed a bug in `Descriptor.merge(List, List)` and `Descriptor.merge(Map, Map)` where a nested descriptor marked with `remove="true"` was incorrectly kept in the merged result instead of being dropped when there was no prior contribution registered for its id.
 
-### RenditionObject#initialize Throws ArrayIndexOutOfBoundsException (500) Instead of 400 for Malformed Requests
+### RenditionObject#initialize triggers ArrayIndexOutOfBoundsException (500) Instead of 400 for Malformed Requests
 
 `GET /api/v1/ext/Rendition` called with an invalid number of arguments now returns 400 Bad Request instead of 500 Internal Server Error.
 
