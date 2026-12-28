@@ -60,7 +60,7 @@ SAML logout no longer fails when the Identity Provider's metadata only exposes a
 
 ### Reset HTTP Session Timeout After Authentication
 
-HTTP sessions now get the configured session.timeout applied after login. Previously a session kept whatever inactivity interval it had before authenticating.
+HTTP sessions now get the configured `session.timeout` applied after login. Previously, a session kept whatever inactivity interval it had before authenticating.
 
 ### AbstractUserMapper Cannot Persist System-Schema Attributes Returned by resolveAttributes - JIT Create Throws NPE, Update Throws PropertyNotFoundException
 
