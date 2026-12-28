@@ -10,7 +10,7 @@
 
 User and group directories can now expose a generated external id, usable in REST API paths instead of the username/groupname
 
-Users and groups can now be identified by a generated external id, in addition to their internal id (commonly the `username` / `groupname`). This avoids exposing usernames, group names or emails in REST API URLs (CWE-522), e.g. `/api/v1/user/{id}` and `/api/v1/group/{id}`.
+Users and groups can now be identified by a generated external id, in addition to their internal id (commonly the `username` / `groupname`). This avoids exposing usernames, group names or emails in REST API URLs (CWE-522), for example, `/api/v1/user/{id}` and `/api/v1/group/{id}`.
 
 #### Behavior
 
