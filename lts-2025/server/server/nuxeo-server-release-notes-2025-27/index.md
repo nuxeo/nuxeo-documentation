@@ -11,7 +11,7 @@
 Fixed ILIKE searches returning no results for values containing non-ASCII characters such as diacritics.
 
 ### Bulk Indexing Requests Are Sized by Document Count Only, Not Bytes
-
+There is now a `nuxeo.search.indexing.bulk.size.max` property to limit the OpenSearch indexing request size. Default is set to 10MiB.
 There is now a `nuxeo.search.indexing.bulk.size.max` property to limit the OpenSearch indexing request size, default is set to 10MiB
 
 ### Audit: Unify NXQLPredicate and MemAuditBackend's Log Entry Evaluators, Add Extended Support
