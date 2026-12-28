@@ -42,7 +42,7 @@ Boolean composition follows the SQL ternary truth table: a clause mixing UNKNOWN
 
 The in-memory audit backend, a test double wired only by test contributions, now applies NXQL's three-valued logic to comparisons against a null field instead of its previous ad-hoc Java semantics. `STARTSWITH`, `<>`, `NOT IN`, `>` and `>=` evaluate to UNKNOWN rather than true or false, and `BETWEEN` returns UNKNOWN instead of throwing. `=` and `IN` against an object-valued `extended` field also evaluate to UNKNOWN, while `IS NULL` and `IS NOT NULL` still see such a field as present. No production backend is affected.
 
-### Blob.ConcatenatePDFs Throws NPE for Valid Non-File-Backed Blobs on LTS 2025
+### Blob.ConcatenatePDFs triggers an NPE for Valid Non-File-Backed Blobs on LTS 2025
 
 Non-file-backed blobs are now properly handled by PDF utilities
 
