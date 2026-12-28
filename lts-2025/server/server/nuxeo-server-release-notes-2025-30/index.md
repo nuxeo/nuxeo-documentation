@@ -55,7 +55,7 @@ On a directory cache miss, for example right after a cache invalidation or entry
 
 Added thundering herd protection to Nuxeo Drive and LiveConnect cache loading.
 
-On a cache miss, for example right after a cache invalidation or entry expiration, concurrent requests for the same Nuxeo Drive synchronization roots, collection synchronization root members, LiveConnect files or Google Drive API responses now load them only once: `NuxeoDriveManagerImpl` and `AbstractLiveConnectBlobProvider` rely on the single-flight `Cache#computeIfAbsent` API, and the other requests wait for the result. This reduces repository queries and external API calls under concurrency. LiveConnect blob providers can use the new `AbstractLiveConnectBlobProvider#computeIfAbsentInCache(String, IOSupplier)` helper for their own cached calls.
+On a cache miss, for example, right after a cache invalidation or entry expiration, concurrent requests for the same Nuxeo Drive synchronization roots, collection synchronization root members, LiveConnect files or Google Drive API responses now load them only once: `NuxeoDriveManagerImpl` and `AbstractLiveConnectBlobProvider` rely on the single-flight `Cache#computeIfAbsent` API, and the other requests wait for the result. This reduces repository queries and external API calls under concurrency. LiveConnect blob providers can use the new `AbstractLiveConnectBlobProvider#computeIfAbsentInCache(String, IOSupplier)` helper for their own cached calls.
 
 ### Security Fixes
 
