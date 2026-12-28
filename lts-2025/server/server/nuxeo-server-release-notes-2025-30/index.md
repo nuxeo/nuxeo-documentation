@@ -21,7 +21,7 @@ User search, group search, and the group member filter (`/user/search`, `/group/
 
 No more Unknown dependency warnings for conflicting packages when installing packages offline.
 
-When running `nuxeoctl mp-install` in offline mode, packages referenced as conflicts by installed packages but not available locally (e.g. `nuxeo-audit-opensearch1` and `nuxeo-search-client-opensearch1`, conflicting with the installed `opensearch2` packages) are no longer reported as `Unknown dependency` warnings, but logged at debug level. Unknown dependencies, and unknown conflicts in online mode, are still logged as warnings.
+When running `nuxeoctl mp-install` in offline mode, packages referenced as conflicts by installed packages but not available locally (for example, `nuxeo-audit-opensearch1` and `nuxeo-search-client-opensearch1`, conflicting with the installed `opensearch2` packages) are no longer reported as `Unknown dependency` warnings, but logged at debug level. Unknown dependencies, and unknown conflicts in online mode, are still logged as warnings.
 
 ### Overriding a @WebObject by Type Name Is No Longer Deterministic in LTS 2025 (Web Types Collected in a HashSet): ClassCastException and Ignored Overrides
 
