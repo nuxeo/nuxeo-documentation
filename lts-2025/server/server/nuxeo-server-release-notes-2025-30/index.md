@@ -29,7 +29,7 @@ Restored deterministic WebEngine web type registration order.
 
 WebEngine registers the web types of a module (`@WebObject`, `@WebAdapter`) following the bundle entries order again and keeps the first class declaring a given type, so the class serving the requests no longer changes between server starts.
 
-A fragment bundle overrides a web type of its host when the host bundle declares the `Nuxeo-AllowOverride: true` manifest header, otherwise the host class wins and the ignored fragment class is logged at `WARN` level.
+A fragment bundle overrides a web type of its host when the host bundle declares the `Nuxeo-AllowOverride: true` manifest header. Otherwise, the host class wins and the ignored fragment class is logged at `WARN` level.
 
 ### Fix S3 Direct Upload for Big Files With Unknown MIME Type
 
