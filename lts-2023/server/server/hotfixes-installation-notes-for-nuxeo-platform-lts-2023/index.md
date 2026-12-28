@@ -153,7 +153,7 @@ Repository change tokens must be enabled (`nuxeo.changetoken.enabled=true`, the 
 
 When enabled, reindexing a document and its children (`Elasticsearch.Index` on a document) no longer removes index entries for documents that no longer exist under it.
 
-This setting only fixes write ordering. It does not prevent indexing from reading stale document data (the separate  cache fix is not part of this hotfix).
+This setting only fixes write ordering. It does not prevent indexing from reading stale document data (the separate cache fix is not part of this hotfix).
 
 ## Hotfix 55
 
