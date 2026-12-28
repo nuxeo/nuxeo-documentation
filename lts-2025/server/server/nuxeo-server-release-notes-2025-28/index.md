@@ -139,7 +139,7 @@ S3 blob providers now check the bucket's versioning status only when using the d
 
 ### Nuxeo LTS 2025 Logs a Native-Access Warning at Startup on JDK 24 and Later
 
-A new `nuxeo.conf` property, `nuxeo.server.apr.enabled` (default `true`), can be set to `false` to disable Tomcat's APR lifecycle listener and remove the native-access warning  logged at startup on JDK 24 and later.
+A new `nuxeo.conf` property, `nuxeo.server.apr.enabled` (default `true`), can be set to `false` to disable Tomcat's APR lifecycle listener and remove the native-access warning logged at startup on JDK 24 and later.
 
 ### Security Fixes
 
