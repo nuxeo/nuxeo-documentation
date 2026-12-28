@@ -1,0 +1,224 @@
+name: workflow-startup-audit
+
+on:
+  workflow_run:
+    workflows: ["governance-lite", "editorial-review", "metadata-validation"]
+    types: [completed]
+
+permissions:
+  actions: read
+  contents: read
+  pull-requests: write
+
+jobs:
+  startup-audit:
+    if: github.event.workflow_run.conclusion == 'failure' || github.event.workflow_run.conclusion == 'cancelled' || github.event.workflow_run.conclusion == 'timed_out'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Collect workflow run metadata
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const run = context.payload.workflow_run;
+            const jobs = await github.paginate(github.rest.actions.listJobsForWorkflowRun, {
+              ...context.repo,
+              run_id: run.id,
+              per_page: 100
+            });
+
+            const fs = require("fs");
+            fs.writeFileSync("run_metadata.json", JSON.stringify({
+              repository: `${context.repo.owner}/${context.repo.repo}`,
+              workflow_name: run.name,
+              run_id: run.id,
+              run_number: run.run_number,
+              run_attempt: run.run_attempt,
+              html_url: run.html_url,
+              event: run.event,
+              actor: run.actor?.login || "",
+              head_branch: run.head_branch,
+              head_sha: run.head_sha,
+              conclusion: run.conclusion,
+              created_at: run.created_at,
+              updated_at: run.updated_at,
+              pull_requests: run.pull_requests || [],
+              jobs: jobs.map(j => ({
+                id: j.id,
+                name: j.name,
+                html_url: j.html_url,
+                status: j.status,
+                conclusion: j.conclusion,
+                started_at: j.started_at,
+                completed_at: j.completed_at,
+                steps: (j.steps || []).map((s, idx) => ({
+                  index: idx,
+                  name: s.name,
+                  status: s.status,
+                  conclusion: s.conclusion,
+                  started_at: s.started_at,
+                  completed_at: s.completed_at
+                }))
+              }))
+            }, null, 2));
+
+      - name: Download failed workflow logs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p logs
+          curl -sSL \
+            -H "Authorization: Bearer ${{ github.token }}" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/runs/${{ github.event.workflow_run.id }}/logs" \
+            -o logs.zip
+          unzip -q logs.zip -d logs || true
+
+      - name: Analyze startup failure causes
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json
+          import pathlib
+          import re
+
+          metadata = json.loads(pathlib.Path("run_metadata.json").read_text(encoding="utf-8"))
+          logs_dir = pathlib.Path("logs")
+
+          patterns = [
+              ("missing_governance_token", re.compile(r"Missing GOVERNANCE_TOKEN secret", re.IGNORECASE)),
+              ("team_lookup_failed", re.compile(r"Unable to read team '|Failed initializing org-team checks|Team membership checks produced no members", re.IGNORECASE)),
+              ("unregistered_ai_author", re.compile(r"Unregistered or inactive AI agent author", re.IGNORECASE)),
+              ("missing_required_approval", re.compile(r"Missing required approval from editorial-reviewers or admins-documentation", re.IGNORECASE)),
+              ("missing_admin_deletion_approval", re.compile(r"Deletion PR by editorial/AI requires approval", re.IGNORECASE)),
+              ("checkout_or_fetch_error", re.compile(r"fatal:|couldn't find remote ref|Repository not found|Permission denied", re.IGNORECASE)),
+              ("python_runtime_error", re.compile(r"Traceback \\(most recent call last\\)|ModuleNotFoundError|SyntaxError", re.IGNORECASE)),
+              ("action_runtime_error", re.compile(r"##\\[error\\]|Error:", re.IGNORECASE)),
+          ]
+
+          evidence = []
+          for file in sorted(logs_dir.rglob("*.txt")):
+              try:
+                  text = file.read_text(encoding="utf-8", errors="ignore")
+              except Exception:
+                  continue
+              for line in text.splitlines():
+                  if "##[error]" in line or "Error:" in line or "fatal:" in line or "Missing GOVERNANCE_TOKEN secret" in line:
+                      evidence.append({"file": file.as_posix(), "line": line.strip()})
+
+          matched_category = "unknown"
+          matched_line = ""
+          for item in evidence:
+              for category, pattern in patterns:
+                  if pattern.search(item["line"]):
+                      matched_category = category
+                      matched_line = item["line"]
+                      break
+              if matched_category != "unknown":
+                  break
+
+          startup_failures = []
+          for job in metadata.get("jobs", []):
+              steps = job.get("steps", [])
+              failed_step = None
+              for step in steps:
+                  if step.get("conclusion") in {"failure", "cancelled", "timed_out"}:
+                      failed_step = step
+                      break
+              if failed_step:
+                  startup_failures.append({
+                      "job_name": job.get("name"),
+                      "job_url": job.get("html_url"),
+                      "failed_step_name": failed_step.get("name"),
+                      "failed_step_index": failed_step.get("index"),
+                      "startup_phase_failure": failed_step.get("index", 99) <= 1
+                  })
+
+          summary_lines = [
+              "## 🚨 Workflow Startup Audit",
+              "",
+              f"- Workflow: `{metadata.get('workflow_name')}`",
+              f"- Run: [#{metadata.get('run_number')} attempt {metadata.get('run_attempt')}]({metadata.get('html_url')})",
+              f"- Conclusion: `{metadata.get('conclusion')}`",
+              f"- Trigger event: `{metadata.get('event')}`",
+              f"- Branch: `{metadata.get('head_branch')}`",
+              "",
+              "### Root Cause Classification",
+              f"- Category: `{matched_category}`",
+              f"- Evidence: `{matched_line or 'No explicit error line matched. See artifact logs.'}`",
+              "",
+              "### Startup Failure Signals",
+          ]
+
+          if startup_failures:
+              for f in startup_failures:
+                  summary_lines.append(
+                      f"- Job `{f['job_name']}` failed at step #{f['failed_step_index'] + 1} `{f['failed_step_name']}`"
+                      + (" (startup phase)" if f["startup_phase_failure"] else "")
+                  )
+          else:
+              summary_lines.append("- No failed step metadata found in job payload.")
+
+          summary_lines.extend([
+              "",
+              "### Audit Artifact",
+              "- Download `workflow-startup-audit` artifact from this run for full metadata + extracted error lines."
+          ])
+
+          audit_payload = {
+              "metadata": metadata,
+              "root_cause_category": matched_category,
+              "root_cause_evidence": matched_line,
+              "startup_failures": startup_failures,
+              "error_evidence": evidence[:200]
+          }
+
+          pathlib.Path("startup-audit.json").write_text(json.dumps(audit_payload, indent=2), encoding="utf-8")
+          pathlib.Path("startup-audit.md").write_text("\n".join(summary_lines) + "\n", encoding="utf-8")
+          PY
+
+      - name: Publish run summary
+        shell: bash
+        run: cat startup-audit.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload startup audit artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: workflow-startup-audit
+          path: |
+            startup-audit.json
+            startup-audit.md
+            run_metadata.json
+            logs
+          if-no-files-found: warn
+
+      - name: Comment audit on PR
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            const marker = "<!-- workflow-startup-audit-comment -->";
+            const body = fs.readFileSync("startup-audit.md", "utf8");
+            const finalBody = `${marker}\n${body}`;
+
+            const pr = context.payload.workflow_run.pull_requests?.[0];
+            if (!pr) return;
+
+            const { owner, repo } = context.repo;
+            const issue_number = pr.number;
+
+            const comments = await github.paginate(github.rest.issues.listComments, {
+              owner, repo, issue_number, per_page: 100
+            });
+            const existing = comments.find(
+              c => c.user?.type === "Bot" && c.body?.includes(marker)
+            );
+
+            if (existing) {
+              await github.rest.issues.updateComment({
+                owner, repo, comment_id: existing.id, body: finalBody
+              });
+            } else {
+              await github.rest.issues.createComment({
+                owner, repo, issue_number, body: finalBody
+              });
+            }
