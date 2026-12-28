@@ -18,7 +18,7 @@ User and group search match each word of a multi-word keyword.
 
 User search, group search, and the group member filter (`/user/search`, `/group/search`, `/group/{id}/@users?q=`, and the Web UI Users & Groups page) now also find entries where each word of the keyword matches one of the search fields, in any order. For example, John Doe and Doe John both find John Doe.
 
-- Results found today are still found: the whole keyword still matches as before, for instance, Van Damme or Human Resources.
+- Matching follows the directory's `substringMatchType`. With the default subinitial, each word must match the start of a field.
 - Matching follows the directory's substringMatchType. With the default subinitial, each word must match the start of a field.
 - Repeated words are ignored. Beyond 5 distinct words, only the whole keyword is matched, which limits the load on the directory backend.
 - Works with SQL, MongoDB, LDAP, and multiple directories.
