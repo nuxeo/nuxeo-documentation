@@ -84,7 +84,7 @@ VCS (SQL) repositories compile NXQL to SQL and were never affected.
 
 ### Allow a Dedicated Fulltext Blob Location for Azure and GCP
 
-Fulltext blobs can now be stored under a seperate prefix in Azure and GCP storages.
+Fulltext blobs can now be stored under a separate prefix in Azure and GCP storages.
 
 Added `nuxeo.storage.azure.fulltext.storeInBlob.prefix` and `nuxeo.gcp.fulltext.storeInBlob.bucket_prefix` properties, letting Azure and GCP store fulltext blobs (`nuxeo.fulltext.storedInBlob=true`) under a separate key prefix, matching existing S3 support. Both default to empty, so behavior is unchanged unless configured.
 
