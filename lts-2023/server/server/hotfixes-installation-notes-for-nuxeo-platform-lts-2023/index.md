@@ -137,7 +137,7 @@ Once the external id is enabled with `nuxeo.user.group.externalid.enabled`:
 - `ManagementBaseTest#httpClient` and `RestTestRule#httpClient` are deprecated, subclasses should use the new `ManagementBaseTest#client` and `RestTestRule#client` fields, typed with the moved `HttpClientTestRule`.
 - `RestTestRule#MapHandler` is deprecated, subclasses should use the new `RestTestRule#JsonMapHandler`.
 - Apart from the `HttpResponse`/`CloseableHttpResponse` constructors taking an Apache `CloseableHttpResponse`, the protected internals of the former classes are not kept by the facades.
-- `nuxeo-common-test` is managed with `test` scope, which overrides the `compile` scope it transitively gets from `nuxeo-features-test`. Any `src/main` code using the HTTP test client, including through the deprecated `org.nuxeo.http.test` classes, stops compiling (e.g. `class file for org.nuxeo.common.test.http.handler.AbstractStatusCodeHandler not found`) until it declares `nuxeo-common-test` with `compile` scope (same as other `nuxeo-*-test` modules).
+- `nuxeo-common-test` is managed with `test` scope, which overrides the `compile` scope it transitively gets from `nuxeo-features-test`. Any `src/main` code using the HTTP test client, including through the deprecated `org.nuxeo.http.test` classes, stops compiling (for example, `class file for org.nuxeo.common.test.http.handler.AbstractStatusCodeHandler not found`) until it declares `nuxeo-common-test` with `compile` scope (same as other `nuxeo-*-test` modules).
 
 ### Document Updates Are Sometimes Not Applied to Elasticsearch in a Multi-Node Cluster
 
