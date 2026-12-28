@@ -10,7 +10,7 @@
 Studio now includes a "No support" option when setting service support levels, providing the flexibility to distinguish between trial accounts and customer accounts without assigning a specific support tier.
 
 **What Changed:**
-The service support level dropdown previously only offered "Trial" and customer support tiers (Gold, Silver, etc.), leaving no option for accounts that do not require support. The "No support" option has been restored to match the JSF interface, giving organizations more granular control over how they categorize and manage their customer relationships.
+The service support level dropdown previously only offered "Trial" and customer support tiers (Gold, Silver, and so on), leaving no option for accounts that do not require support. The "No support" option has been restored to match the JSF interface, giving organizations more granular control over how they categorize and manage their customer relationships.
 
 **Impact:**
 Account teams can now accurately reflect the support status of customers and presales environments. Organizations no longer have to misclassify accounts or use workarounds to track deals and trials that fall outside the standard support tier structure.
