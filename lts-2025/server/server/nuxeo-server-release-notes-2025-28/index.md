@@ -129,7 +129,7 @@ Bulk action parameters that are not a valid JSON object are now rejected with an
 
 ### Move HttpClientTestRule to Nuxeo-Common-Test
 
-HttpClientTestRule moved to nuxeo-common-test, making it usable in the tests of low-level modules
+`HttpClientTestRule` moved to nuxeo-common-test, making it usable in the tests of low-level modules.
 
 The `HttpClientTestRule` HTTP test client and its handlers moved from `org.nuxeo.http.test` in `nuxeo-features-test` to `org.nuxeo.common.test.http` in `nuxeo-common-test`. Modules that don't depend on `nuxeo-features-test`, such as `nuxeo-platform-web-common`, can now use it in their tests instead of duplicating HTTP request builders. The former classes are kept as deprecated facades. See the upgrade notes to migrate.
 
