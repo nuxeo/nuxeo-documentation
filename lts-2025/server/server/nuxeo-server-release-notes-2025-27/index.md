@@ -96,7 +96,7 @@ The `RuntimeKeyValueStoreFeature` test feature now correctly honors the cleanup 
 
 ### Descriptor.merge(List) Keeps a Remove="true" Nested Descriptor When No Prior Contribution Exists for Its Id
 
-Fixed Descriptor.merge incorrectly keeping a removed nested contribution when no prior contribution existed for its id.
+Fixed `Descriptor.merge` incorrectly keeping a removed nested contribution when no prior contribution existed for its id.
 
 Fixed a bug in `Descriptor.merge(List, List)` and `Descriptor.merge(Map, Map)` where a nested descriptor marked with `remove="true"` was incorrectly kept in the merged result instead of being dropped when there was no prior contribution registered for its id.
 
