@@ -99,7 +99,7 @@ To support this migration, the bulk migration framework has been made repository
 
 New nuxeo.storage.azure.endpoint to target an Azure Storage emulator or a compatible gateway
 
-`AzureBlobProvider` now offers the `nuxeo.storage.azure.endpoint` property. It allows to define the blob service endpoint, container excluded (default is `https://<nuxeo.storage.azure.account.name>.blob.core.windows.net`).
+`AzureBlobProvider` now offers the `nuxeo.storage.azure.endpoint` property. It allows you to define the blob service endpoint, container excluded (default is `https://<nuxeo.storage.azure.account.name>.blob.core.windows.net`).
 
 Set it to target an Azure Storage emulator or a compatible gateway, for example `http://127.0.0.1:10000/devstoreaccount1`.
 
