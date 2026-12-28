@@ -18,7 +18,7 @@ There is now a `nuxeo.search.indexing.bulk.size.max` property to limit the OpenS
 
 Audit route predicates can now query `extended` info fields, including nested keys.
 
-Audit route predicates can now query `extended` info fields, so routing and purge conditions are no longer limited to the fixed log entry fields:
+Audit route predicates can now query `extended` info fields, including nested keys, so routing and purge conditions are no longer limited to the fixed log entry fields:
 
 - A nested key is addressed by path, for example, `extended/device/os = 'Linux'`.
 - A nested key is addressed by path, e.g. `extended/device/os = 'Linux'`.
