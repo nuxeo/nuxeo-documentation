@@ -16,7 +16,6 @@ There is now a `nuxeo.search.indexing.bulk.size.max` property to limit the OpenS
 
 ### Audit: Unify NXQLPredicate and MemAuditBackend's Log Entry Evaluators, Add Extended Support
 
-Audit route predicates can now query `extended` info fields, including nested keys.
 
 Audit route predicates can now query `extended` info fields, including nested keys, so routing and purge conditions are no longer limited to the fixed log entry fields:
 
