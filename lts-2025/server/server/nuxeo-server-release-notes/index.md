@@ -12,7 +12,7 @@ This page relates to the release notes of Nuxeo Server and related addons for LT
 
 ## What's New in LTS 2025.30 / LTS 2025-HF30
 
-### User and Group Search Find Nothing When the Keyword Has Several Words
+### User and Group Searches Find Nothing When the Keyword Has Several Words
 
 User and group search match each word of a multi-word keyword.
 
