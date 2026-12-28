@@ -167,7 +167,7 @@ Behavior changes to be aware of:
 - `Domain` no longer declares `CommentRoot` as an allowed subtype. That declaration was tied to the Relation-based comment implementation, deprecated since LTS 2019, and is removed along with it; `CommentRoot` creation for the active comment managers now relies on the subtype restriction bypass in `TreeCommentManager` instead.
 - Custom code or contributions that create `TaskRoot`, `UserWorkspaceRoot`, `CommentRoot`, `SavedSearchesRoot` or `UserProfile` documents outside of the platform's own factories/services and that enable `nuxeo.subtype.restriction.enabled=true` may need to set `CoreSession.DISABLE_SUBTYPE_RESTRICTION` context data on the document model before calling `createDocument`, or declare the type as an allowed subtype.
 
-### SAML Logout Throws an Exception Instead of Being Gracefully Skipped When IdP Only Exposes HTTP-POST for Single Logout
+### SAML Logout triggers an Exception Instead of Being Gracefully Skipped When IdP Only Exposes HTTP-POST for Single Logout
 
 Prior to this fix, SAML logout threw an exception (`The IDP doesn't support the outbound binding: HTTP_REDIRECT`) when the IdP metadata only exposed an `HTTP-POST` `SingleLogoutService` binding. This is now handled gracefully:
 
