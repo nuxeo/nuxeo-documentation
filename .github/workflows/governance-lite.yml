@@ -24,26 +24,40 @@ jobs:
             const pr = context.payload.pull_request;
             if (!pr) return;
 
-            const author = pr.user.login.toLowerCase();
+            const author = (pr.user?.login || "").toLowerCase();
             const errors = [];
+            const fail = (msg) => errors.push(msg);
 
             if (!process.env.ORG_TOKEN) {
-              core.setFailed("Missing GOVERNANCE_TOKEN secret (requires read:org for team membership checks).");
-              return;
+              fail("Missing GOVERNANCE_TOKEN secret. Create a repo/org secret named GOVERNANCE_TOKEN with read:org scope.");
             }
 
-            const api = github.getOctokit(process.env.ORG_TOKEN);
-            const members = async (slug) => {
-              const data = await api.paginate(api.rest.teams.listMembersInOrg, {
-                org,
-                team_slug: slug,
-                per_page: 100
-              });
-              return data.map(m => m.login.toLowerCase());
-            };
+            let editorial = [];
+            let admins = [];
+            if (process.env.ORG_TOKEN) {
+              try {
+                const api = github.getOctokit(process.env.ORG_TOKEN);
+                const members = async (slug) => {
+                  try {
+                    const data = await api.paginate(api.rest.teams.listMembersInOrg, {
+                      org,
+                      team_slug: slug,
+                      per_page: 100
+                    });
+                    return data.map(m => m.login.toLowerCase());
+                  } catch (e) {
+                    const status = e?.status ? ` (HTTP ${e.status})` : "";
+                    fail(`Unable to read team '${slug}'${status}. Verify team slug and GOVERNANCE_TOKEN permissions.`);
+                    return [];
+                  }
+                };
 
-            const editorial = await members("editorial-reviewers");
-            const admins = await members("admins-documentation");
+                editorial = await members("editorial-reviewers");
+                admins = await members("admins-documentation");
+              } catch (e) {
+                fail(`Failed initializing org-team checks: ${e.message}`);
+              }
+            }
             const editorialOrAdmin = new Set([...editorial, ...admins]);
 
             const readFile = async (path, ref) => {
@@ -79,11 +93,11 @@ jobs:
             const matchedAgent = registry.find(a => a.github_actor === author);
             const isRegisteredActiveAi = !!(matchedAgent && matchedAgent.type === "ai" && matchedAgent.status === "active");
 
-            const isBotAuthor = (pr.user.type || "").toLowerCase() === "bot" || author.endsWith("[bot]");
+            const isBotAuthor = (pr.user?.type || "").toLowerCase() === "bot" || author.endsWith("[bot]");
             const authorIsEditorial = editorial.includes(author);
 
             if (isBotAuthor && !isRegisteredActiveAi) {
-              errors.push(`Unregistered or inactive AI agent author: ${pr.user.login}`);
+              fail(`Unregistered or inactive AI agent author: ${pr.user.login}`);
             }
 
             const files = await github.paginate(github.rest.pulls.listFiles, {
@@ -107,16 +121,20 @@ jobs:
             }
 
             const approvers = Object.keys(latest).filter(u => latest[u] === "APPROVED" && u !== author);
-            const hasEditorialOrAdminApproval = approvers.some(u => editorialOrAdmin.has(u));
-            if (!hasEditorialOrAdminApproval) {
-              errors.push("Missing required approval from editorial-reviewers or admins-documentation.");
-            }
+            if (editorialOrAdmin.size === 0) {
+              fail("Team membership checks produced no members. Verify team slugs and GOVERNANCE_TOKEN.");
+            } else {
+              const hasEditorialOrAdminApproval = approvers.some(u => editorialOrAdmin.has(u));
+              if (!hasEditorialOrAdminApproval) {
+                fail("Missing required approval from editorial-reviewers or admins-documentation.");
+              }
 
-            const requiresAdminForDeletion = hasDeletion && (authorIsEditorial || isRegisteredActiveAi);
-            if (requiresAdminForDeletion) {
-              const hasAdminApproval = approvers.some(u => admins.includes(u));
-              if (!hasAdminApproval) {
-                errors.push("Deletion PR by editorial/AI requires approval from admins-documentation.");
+              const requiresAdminForDeletion = hasDeletion && (authorIsEditorial || isRegisteredActiveAi);
+              if (requiresAdminForDeletion) {
+                const hasAdminApproval = approvers.some(u => admins.includes(u));
+                if (!hasAdminApproval) {
+                  fail("Deletion PR by editorial/AI requires approval from admins-documentation.");
+                }
               }
             }
 
