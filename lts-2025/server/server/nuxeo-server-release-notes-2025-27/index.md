@@ -90,7 +90,7 @@ Added `nuxeo.storage.azure.fulltext.storeInBlob.prefix` and `nuxeo.gcp.fulltext.
 
 ### RuntimeKeyValueStoreFeature Does Not Take Into Account the RepositoryInit#cleanup Value
 
-Fixed RuntimeKeyValueStoreFeature not honoring the legacy RepositoryConfig#cleanup() granularity.
+Fixed `RuntimeKeyValueStoreFeature` not honoring the legacy `RepositoryConfig#cleanup()` granularity.
 
 The `RuntimeKeyValueStoreFeature` test feature now correctly honors the cleanup granularity resolved by `CoreFeature`, including the one configured via the legacy `@RepositoryConfig(cleanup=...)` attribute, instead of only looking at `@Cleanup` directly. A related bug in `CoreFeature` that could silently downgrade a class-level cleanup granularity back to method-level was also fixed.
 
