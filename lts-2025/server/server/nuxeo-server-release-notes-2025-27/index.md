@@ -64,7 +64,7 @@ HTTP sessions now get the configured session.timeout applied after login. Previo
 
 ### AbstractUserMapper Cannot Persist System-Schema Attributes Returned by resolveAttributes - JIT Create Throws NPE, Update Throws PropertyNotFoundException
 
-Fixed an issue where AbstractUserMapper could not persist System-Schema attributes returned by resolveAttributes.
+Fixed an issue where AbstractUserMapper could not persist System-Schema attributes returned by `resolveAttributes`.
 
 ### Make ExpressionEvaluator Ternary AND/OR Order-Independent and Drop the Audit Override
 
