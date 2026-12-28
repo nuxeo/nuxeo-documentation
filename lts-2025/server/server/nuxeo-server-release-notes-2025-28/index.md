@@ -125,7 +125,7 @@ Concurrent writes to Azure are now handled gracefully.
 
 ### BulkParameters.paramsToMap Silently Yields No Parameters for a Non-Object Payload
 
-Bulk action parameters that are not valid JSON object are now rejected with HTTP Bad Request (400) status code.
+Bulk action parameters that are not a valid JSON object are now rejected with an HTTP Bad Request (400) status code.
 
 ### Move HttpClientTestRule to Nuxeo-Common-Test
 
