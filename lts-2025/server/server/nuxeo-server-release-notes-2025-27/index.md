@@ -20,7 +20,7 @@ Audit route predicates can now query `extended` info fields, including nested ke
 
 Audit route predicates can now query `extended` info fields, so routing and purge conditions are no longer limited to the fixed log entry fields:
 
-- A top-level key is addressed as `extended/<key>`, e.g. `extended/app = 'Drive'`.
+- A nested key is addressed by path, for example, `extended/device/os = 'Linux'`.
 - A nested key is addressed by path, e.g. `extended/device/os = 'Linux'`.
 
 Values are normalized before comparison, so numbers decoded from JSON content and `java.time` values compare correctly against NXQL literals.
