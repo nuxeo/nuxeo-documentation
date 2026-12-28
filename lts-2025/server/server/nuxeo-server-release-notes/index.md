@@ -14,7 +14,7 @@ This page relates to the release notes of Nuxeo Server and related addons for LT
 
 ### User and Group Searches Find Nothing When the Keyword Has Several Words
 
-User and group search match each word of a multi-word keyword.
+User and group searches match each word of a multi-word keyword.
 
 User search, group search, and the group member filter (`/user/search`, `/group/search`, `/group/{id}/@users?q=`, and the Web UI Users & Groups page) now also find entries where each word of the keyword matches one of the search fields, in any order. For example, John Doe and Doe John both find John Doe.
 
