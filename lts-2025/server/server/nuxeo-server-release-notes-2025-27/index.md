@@ -48,7 +48,7 @@ Non-file-backed blobs are now properly handled by PDF utilities
 
 ### Fix Database Initialization With nuxeo.subtype.restriction.enabled=true
 
-Fixed repository startup failures and subtype restriction errors for several system document types when nuxeo.subtype.restriction.enabled=true.
+Fixed repository startup failures and subtype restriction errors for several system document types when `nuxeo.subtype.restriction.enabled=true`.
 
 When `nuxeo.subtype.restriction.enabled=true` was set, repository startup could fail because several system container document types (`TaskRoot`, `UserWorkspaceRoot`, `CommentRoot`, `SavedSearchesRoot` and `UserProfile`) were not declared as allowed subtypes of their parent containers. These document types are now either declared as allowed subtypes, or explicitly bypass the subtype restriction check at creation time, so the platform starts correctly and features relying on these containers (personal workspace, favorites, collections, tasks, workflows, comments, saved searches, user profile) work as expected.
 
