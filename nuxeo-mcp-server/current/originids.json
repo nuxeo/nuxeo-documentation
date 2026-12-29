@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "version": "Current",
+  "version-id": "current",
+  "documents": [
+    {
+      "path": "authentication/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nuxeo-mcp-server_authentication_index",
+      "source": null
+    },
+    {
+      "path": "connecting-a-client/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nuxeo-mcp-server_connecting-a-client_index",
+      "source": null
+    },
+    {
+      "path": "deployment/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nuxeo-mcp-server_deployment_index",
+      "source": null
+    },
+    {
+      "path": "hardening/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nuxeo-mcp-server_hardening_index",
+      "source": null
+    },
+    {
+      "path": "index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nuxeo-mcp-server_index",
+      "source": null
+    },
+    {
+      "path": "overview/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nuxeo-mcp-server_overview_index",
+      "source": null
+    },
+    {
+      "path": "release-notes/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nuxeo-mcp-server_release-notes_index",
+      "source": null
+    },
+    {
+      "path": "tools-and-resources/index.md",
+      "old_origin_id": null,
+      "origin_id": "nuxeo_nuxeo-mcp-server_tools-and-resources_index",
+      "source": null
+    }
+  ]
+}
