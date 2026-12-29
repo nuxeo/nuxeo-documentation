@@ -1,0 +1,10 @@
+name: Startup Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Runner started successfully"
