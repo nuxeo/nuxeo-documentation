@@ -26,15 +26,15 @@ Nuxeo Drive proposes 3 main features:
 <tbody>
 <tr>
 <td>Release</td>
-<td><a href="https://community.nuxeo.com/static/drive-updates/release/?C=M;O=D">7.0.1</a></td>
+<td><a href="https://community.nuxeo.com/static/drive-updates/release/?C=M;O=D">8.0.0</a></td>
 </tr>
 <tr>
 <td>Beta</td>
-<td><a href="https://community.nuxeo.com/static/drive-updates/beta/?C=M;O=D">8.0.0</a></td>
+<td><a href="https://community.nuxeo.com/static/drive-updates/beta/?C=M;O=D">NA</a></td>
 </tr>
 <tr>
 <td>Alpha</td>
-<td><a href="https://community.nuxeo.com/static/drive-updates/alpha/?C=M;O=D">7.0.x</a></td>
+<td><a href="https://community.nuxeo.com/static/drive-updates/alpha/?C=M;O=D">8.0.x</a></td>
 </tr>
 </tbody>
 </table>
