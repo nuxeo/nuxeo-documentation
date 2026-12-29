@@ -143,6 +143,7 @@ toc:
               - filepath: "several-document-types-vs-one-document-type-with-a-nature-metadata/index.md"
           - filepath: "nuxeo-studio-release-notes/index.md"
             children:
+              - filepath: "studio-updates-2026-12/index.md"
               - filepath: "studio-updates-2026-11/index.md"
               - filepath: "studio-updates-2026-10/index.md"
               - filepath: "studio-updates-2026-09/index.md"
