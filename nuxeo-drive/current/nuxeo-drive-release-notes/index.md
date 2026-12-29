@@ -6,7 +6,7 @@
 
 Welcome to the Release Notes for **Nuxeo Drive 8.0.0**
 
-**Status**: **Beta** <br> &#8594; [Changelog](https://github.com/nuxeo/nuxeo-drive/blob/master/docs/changes/8.0.0.md)
+**Status**: **Release** <br> &#8594; [Changelog](https://github.com/nuxeo/nuxeo-drive/blob/master/docs/changes/8.0.0.md)
 
 ## What's New:
 
@@ -56,6 +56,6 @@ Switching accounts now shows only the selected account’s files and sync activi
 
 ## Download Links
 
-- [GNU/Linux binary](https://community.nuxeo.com/static/drive-updates/beta/nuxeo-drive-8.0.0-x86_64.AppImage)
-- [macOS](https://community.nuxeo.com/static/drive-updates/beta/nuxeo-drive-8.0.0.dmg)
-- [Windows](https://community.nuxeo.com/static/drive-updates/beta/nuxeo-drive-8.0.0.exe)
+- [GNU/Linux binary](https://community.nuxeo.com/static/drive-updates/release/nuxeo-drive-8.0.0-x86_64.AppImage)
+- [macOS](https://community.nuxeo.com/static/drive-updates/release/nuxeo-drive-8.0.0.dmg)
+- [Windows](https://community.nuxeo.com/static/drive-updates/release/nuxeo-drive-8.0.0.exe)
